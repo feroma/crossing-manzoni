@@ -3,7 +3,8 @@
 
   <a :href="'https://www.crossingcondotti.it/'+currentLang" class="rome-banner">
 
-    <img :src="ImageBaseUrl+'/roma.jpg'" class="img-fluid">
+    <img :src="ImageBaseUrl+'/roma.jpg'" class="img-fluid"
+         :alt="imgAlt({ alt: { it: 'Camera di Crossing Condotti a Roma', en: 'Room at Crossing Condotti in Rome' } })">
     <span class="rome-link text-center">
           <span class="_text-small d-block">Visit our property in Rome</span>
           <span class="text-serif h4">Crossing Condotti</span>

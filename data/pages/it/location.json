@@ -122,7 +122,8 @@
                                         "html": "<p><strong>L’Aeroporto di Milano Malpensa </strong> dista circa 50 km dal centro città. Per raggiungere il Crossing Manzoni avete diverse opzioni:</p>\r\n<ul>\r\n<li><strong>Auto con autista privato </strong><br>inviateci la richiesta con qualche giorno di anticipo e prenoteremo questo servizio per voi. </li>\r\n<li><strong>Taxi</strong><br>la tariffa è di 110,00 euro – tempo di percorrenza da 45 minuti a 1 ora.</li>\r\n<li><strong>Trasporto pubblico</strong><br>c'è un treno chiamato Malpensa Express che parte dall'aeroporto per la \r\nstazione centrale di Milano. Parte ogni 30 minuti dalle 5:43 alle 22:43. Il costo è di 13 euro a persona (tempo di viaggio 55 minuti). Dalla stazione centrale, prendete la linea metropolitana gialla per San Donato e \r\nscendete alla stazione Montenapoleone, che si trova a 300 metri dal Crossing Manzoni. Il biglietto della metropolitana costa 2,20 euro.</li>\r\n</ul><p><strong>L’Aeroporto di Milano Linate </strong>dista 8 km dal centro città. Per raggiungere il Crossing Manzoni avete diverse opzioni:</p>\r\n<ul>\r\n<li><strong>Auto con autista privato </strong><br>inviateci la richiesta con qualche giorno di anticipo e prenoteremo questo servizio per voi. </li>\r\n<li><strong>Taxi</strong><br>il prezzo è di 30/40 euro – tempo di percorrenza da 20 a 30 minuti.</li>\r\n<li><strong>Trasporto pubblico</strong><br>prendete la linea metropolitana blu per San Babila e scendete alla stazione San Babila, che si trova a 600 metri dal Crossing Manzoni. Il biglietto della metropolitana costa 2,20 euro.</li>\r\n</ul><p><strong>L’Aeroporto di Bergamo Orio al Serio</strong> \r\ndista 50 km dal centro città. Per raggiungere il Crossing Manzoni avete diverse opzioni:</p>\r\n<ul>\r\n<li><strong>Auto con autista privato </strong><br>inviateci la richiesta con qualche giorno di anticipo e prenoteremo questo servizio per voi. </li>\r\n<li><strong>Taxi</strong><br>la tariffa è di 122 euro – tempo di percorrenza da 50 a 70 minuti.</li>\r\n<li><strong>Trasporto pubblico</strong><br>prendete l'autobus per la stazione centrale di Milano (costa circa 10 euro) \r\nquindi prendete la linea metropolitana gialla per San Donato e scendete alla stazione Montenapoleone, \r\nche si trova a 300 metri dal Crossing Manzoni. Il biglietto della metropolitana costa 2,20 euro.</li>\r\n</ul>"
                                     }
                                 }
-                            ]
+                            ],
+                            "icon_alt": "Icona di un aereo"
                         },
                         {
                             "title": "In treno",
@@ -143,7 +144,8 @@
                                         "html": "<p>Per raggiungere il Crossing Manzoni dalla Stazione Centrale di Milano, che dista 2,5 km, avete diverse opzioni:</p>\r\n<ul>\r\n<li><strong>Auto con autista privato </strong><br>inviateci la richiesta con qualche giorno di anticipo e prenoteremo questo servizio per voi. </li>\r\n<li><strong>Taxi</strong><br>il costo è compreso tra 15 e 20 euro.</li>\r\n<li><strong>Trasporto pubblico</strong><br>prendete la linea metropolitana gialla per San Donato e scendete alla stazione Montenapoleone, \r\nche si trova a 300 metri dal Crossing Manzoni. Il biglietto della metropolitana costa 2,20 euro.</li>\r\n</ul>"
                                     }
                                 }
-                            ]
+                            ],
+                            "icon_alt": "Icona di un treno"
                         },
                         {
                             "title": "In auto",
@@ -164,7 +166,8 @@
                                         "html": "<p>Il Crossing Manzoni si trova in una zona a traffico limitato (Area C, attiva dalle 7:30 alle 19:30 - il ticket costa 7,50 euro). È possibile raggiungere la nostra struttura in auto ma non è consentito parcheggiare in strada. Il parcheggio più vicino è il \r\n<strong>\"Parcheggio Piazza Meda Duomo\"</strong> situato in Piazza Meda, a 150 metri dal Crossing Manzoni. Il costo giornaliero è di 35 euro.</p>"
                                     }
                                 }
-                            ]
+                            ],
+                            "icon_alt": "Icona di un’auto"
                         }
                     ]
                 }

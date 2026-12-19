@@ -10,7 +10,7 @@
       <source media="(min-width: 1024px)" :srcset="largeSource">
 
       <img
-        :alt="clearDesc(item.description)"
+        :alt="imgAlt(item, clearDesc(item.description))"
         :title="clearDesc(item.description)"
         src="~/assets/images/fallback.png"
         @load="imageLoaded"

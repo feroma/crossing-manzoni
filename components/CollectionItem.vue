@@ -6,7 +6,7 @@
           text-center
           text-gray-5 hover-brick">
     <img
-      :alt="item.title+' '+item.description"
+      :alt="imgAlt(item, item.title+' '+item.description)"
       :title="item.title+' '+item.description"
       :src="ImageBaseUrl+'/'+item.filename"
       class="full-rounded mb-1 d-inline-block img-fluid"

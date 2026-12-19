@@ -352,7 +352,8 @@
                                         }
                                     }
                                 }
-                            ]
+                            ],
+                            "icon_alt": "Eat & drink icon"
                         },
                         {
                             "title": "Shopping",
@@ -570,7 +571,8 @@
                                         }
                                     }
                                 }
-                            ]
+                            ],
+                            "icon_alt": "Shopping icon"
                         },
                         {
                             "title": "Art & Design",
@@ -786,7 +788,8 @@
                                         }
                                     }
                                 }
-                            ]
+                            ],
+                            "icon_alt": "Art & culture icon"
                         }
                     ]
                 }

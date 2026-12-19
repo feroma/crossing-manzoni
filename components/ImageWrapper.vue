@@ -2,7 +2,7 @@
   <div class="image-frame">
     <picture style="opacity: 0">
       <img
-        :alt="clearDesc(item.description)"
+        :alt="imgAlt(item, clearDesc(item.description))"
         :title="clearDesc(item.description)"
         :src="ImageBaseUrl+'/gallery/'+item.filename"
         @load="imageLoaded"

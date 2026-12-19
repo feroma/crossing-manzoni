@@ -5,7 +5,7 @@
         <div class="row align-items-center justify-content-between py-2">
           <div class="logo d-none d-sm-block">
             <nuxt-link :to="items[0].slug" class="d-block">
-              <img src="~/assets/images/crossing_manzoni_LOGO_1x.png" class="img-fluid">
+              <img src="~/assets/images/crossing_manzoni_LOGO_1x.png" class="img-fluid" alt="Crossing Manzoni">
             </nuxt-link>
           </div>
           <div class="footer-menu flex-grow-1 pl-lg-5">
@@ -72,9 +72,9 @@
             <div class="col-12 border-top py-2">
               <p class="text-gray-1 text-center mb-1 d-block">{{ footer_labels[2] }}</p>
               <p class="d-flex flex-column flex-sm-row  align-items-center justify-content-center">
-                <img src="~/assets/images/mr_mrs_smith.png" class="img-fluid m-1">
-                <img src="~/assets/images/XO-logo-sRGB_0.png" class="img-fluid m-1">
-                <img src="~/assets/images/aficionados.png" class="img-fluid m-1">
+                <img src="~/assets/images/mr_mrs_smith.png" class="img-fluid m-1" alt="Mr &amp; Mrs Smith">
+                <img src="~/assets/images/XO-logo-sRGB_0.png" class="img-fluid m-1" alt="XO Private">
+                <img src="~/assets/images/aficionados.png" class="img-fluid m-1" alt="The Aficionados">
               </p>
             </div>
 
