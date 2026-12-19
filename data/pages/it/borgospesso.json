@@ -124,7 +124,8 @@
                     "description": "Borgospesso | MATRIMONIALE SUPERIOR"
                 },
                 {
-                    "html": "Il bagno, dalle tonalità cremose e perlacee, si distingue per la sua modernità.\r\n\t\t\t Lo specchio è una colonna riflettente che conferisce ulteriore profondità e luminosità."
+                    "html": "Il bagno, dalle tonalità cremose e perlacee, si distingue per la sua modernità.\r\n\t\t\t Lo specchio è una colonna riflettente che conferisce ulteriore profondità e luminosità.",
+                    "class": "sentence-wrapper bordered-bottom"
                 },
                 {
                     "filename": "borgospesso_06.jpg",

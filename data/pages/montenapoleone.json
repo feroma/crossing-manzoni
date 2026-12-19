@@ -137,7 +137,8 @@
                     "description": "Montenapoleone. DOUBLE TWIN DELUXE."
                 },
                 {
-                    "html": "The bathroom is delight for the senses with a truly striking designer radiator in the shape of a planet and a hammam shower with chromotherapy."
+                    "html": "The bathroom is delight for the senses with a truly striking designer radiator in the shape of a planet and a hammam shower with chromotherapy.",
+                    "class": "sentence-wrapper bordered-bottom"
                 }
             ]
         },

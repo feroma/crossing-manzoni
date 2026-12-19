@@ -129,7 +129,8 @@
                     "description": "Manzoni | Double Superior"
                 },
                 {
-                    "html": "The bathroom is reminiscent of old-world architecture with geometric angles in the layout and iron panelling."
+                    "html": "The bathroom is reminiscent of old-world architecture with geometric angles in the layout and iron panelling.",
+                    "class": "sentence-wrapper bordered-bottom"
                 },
                 {
                     "filename": "manzoni_07.jpg",

@@ -128,7 +128,8 @@
                     "description": "Spiga | MATRIMONIALE / TWIN DELUXE"
                 },
                 {
-                    "html": "I dettagli della camera sono particolarmente raffinati e si abbinano\r\n\t\t\t perfettamente al bagno con le sue tonalità cremose ed eteree. \r\n\t\t\t Il comfort qui è fondamentale e questo bagno include una doccia <em>hammam</em> con cromoterapia."
+                    "html": "I dettagli della camera sono particolarmente raffinati e si abbinano\r\n\t\t\t perfettamente al bagno con le sue tonalità cremose ed eteree. \r\n\t\t\t Il comfort qui è fondamentale e questo bagno include una doccia <em>hammam</em> con cromoterapia.",
+                    "class": "sentence-wrapper bordered-bottom"
                 },
                 {
                     "filename": "spiga_07.jpg",

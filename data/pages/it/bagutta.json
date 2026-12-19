@@ -122,7 +122,8 @@
                     "description": "Bagutta | MATRIMONIALE SUPERIOR"
                 },
                 {
-                    "html": "Il bagno è semplice e funzionale, ma sullo stile non scende a compromessi (non dimenticare che\r\nstai soggiornando in una proprietà Crossing, dopotutto!). La tonalità calda del legno connota una\r\nsuperficie disegnata e realizzata per creare una texture piacevole agli occhi e al tatto."
+                    "html": "Il bagno è semplice e funzionale, ma sullo stile non scende a compromessi (non dimenticare che\r\nstai soggiornando in una proprietà Crossing, dopotutto!). La tonalità calda del legno connota una\r\nsuperficie disegnata e realizzata per creare una texture piacevole agli occhi e al tatto.",
+                    "class": "sentence-wrapper bordered-bottom"
                 },
                 {
                     "filename": "bagutta_06.jpg",

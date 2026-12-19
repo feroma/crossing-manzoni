@@ -124,7 +124,8 @@
                     "description": "Borgospesso | Double Superior"
                 },
                 {
-                    "html": "The bathroom is distinctly modern and grounded in tones of buttery, pearly cream surfaces. The mirror is a reflective column giving additional depth and brightness.  "
+                    "html": "The bathroom is distinctly modern and grounded in tones of buttery, pearly cream surfaces. The mirror is a reflective column giving additional depth and brightness.  ",
+                    "class": "sentence-wrapper bordered-bottom"
                 },
                 {
                     "filename": "borgospesso_06.jpg",

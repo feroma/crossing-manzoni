@@ -133,7 +133,8 @@
                     "description": "Venezia | Double Deluxe Room"
                 },
                 {
-                    "html": "This bathroom for two has bold tones, beautiful lines and beautifully plump lights with a roomy shower featuring chronotherapy and hammam functions."
+                    "html": "This bathroom for two has bold tones, beautiful lines and beautifully plump lights with a roomy shower featuring chronotherapy and hammam functions.",
+                    "class": "sentence-wrapper bordered-bottom"
                 },
                 {
                     "filename": "venezia_08.jpg",

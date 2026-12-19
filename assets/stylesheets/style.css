@@ -6548,11 +6548,11 @@ a.text-dark:hover, a.text-dark:focus {
     .slick-dots li button:before {
       opacity: .5;
       background-color: transparent;
-      border: solid 2px #adb5bd; }
+      border: solid 2px #80352D; }
     .slick-dots li.slick-active button:before {
       opacity: 1;
-      background-color: #D37B65;
-      border-color: #D37B65; }
+      background-color: #80352D;
+      border-color: #80352D; }
 
 .custom-arrow {
   position: absolute;
@@ -7382,9 +7382,7 @@ h4, .h4 {
   top: 0;
   width: 100vw;
   background-color: rgba(0, 0, 0, 0.1);
-  /*
-
-  .language-switcher {
+  /*.language-switcher {
     display: flex;
     justify-content: flex-end;
 
@@ -7415,9 +7413,7 @@ h4, .h4 {
     @include media-breakpoint-up(xl) {
       font-size: 24px;
     }
-  }
-
-  */ }
+  }*/ }
   .header > .container {
     padding-top: 15px;
     padding-bottom: 15px;
@@ -7718,6 +7714,10 @@ h4, .h4 {
   position: relative;
   width: 100%;
   height: 100%; }
+  .picture-wrapper.patina-3 {
+    background-color: #403F3C; }
+    .picture-wrapper.patina-3 img {
+      opacity: 0.75; }
   .picture-wrapper picture {
     display: block;
     width: 100%;
@@ -7771,6 +7771,9 @@ h4, .h4 {
       font-weight: bold;
       text-transform: uppercase; }
 
+.intro-section .item-layout-hero .picture-wrapper picture {
+  height: 100vh; }
+
 .col-small .item-layout-hero .picture-wrapper picture {
   height: 100%; }
 
@@ -7818,8 +7821,21 @@ h4, .h4 {
     border-top: none;
     border-left: solid 1px #403F3C; } }
 
-.sentence {
-  border-bottom: solid 1px #403F3C; }
+@media (min-width: 680px) {
+  .sentence-wrapper.half-height {
+    height: 45vh;
+    max-height: 485px; } }
+
+.sentence-wrapper {
+  height: 100%; }
+  @media (min-width: 680px) {
+    .sentence-wrapper.bordered-top .sentence {
+      border-top: solid 1px #403F3C; }
+    .sentence-wrapper.bordered-bottom .sentence {
+      border-bottom: solid 1px #403F3C; } }
+
+.sentence-no-border .sentence {
+  border-bottom: none; }
 
 .bordered-list {
   border: solid 1px #403F3C;
@@ -7888,6 +7904,12 @@ h4, .h4 {
     transform: translateX(-50%);
     top: 0;
     z-index: 1; }
+
+.no-bg-col .map-col > .container {
+  padding-top: 0px;
+  padding-bottom: 0px; }
+  .no-bg-col .map-col > .container:before {
+    display: none; }
 
 .full-rounded {
   border-radius: 50%; }
@@ -8135,7 +8157,7 @@ h4, .h4 {
     height: 34px;
     padding: 7px 15px 7px 40px;
     border: solid 1px #E5E5E5;
-    opacity: 0.5;
+    opacity: 0.7;
     text-align: right;
     display: flex;
     align-items: center;
@@ -8153,6 +8175,8 @@ h4, .h4 {
       opacity: 1;
       background-color: #80352D;
       border-color: #80352D !important; }
+    .arrow-label:hover .arrow-right path {
+      stroke: white; }
 
 .contact-item .icon {
   max-width: 96px;
@@ -8204,6 +8228,8 @@ h4, .h4 {
       .room-teaser .room-info .p {
         font-size: 12px !important;
         line-height: 14px !important; } }
+  .room-teaser .picture-wrapper {
+    background-color: black; }
   .room-teaser img {
     transition: all 0.4s; }
   .room-teaser:hover img {
@@ -8477,25 +8503,25 @@ section {
     #booking-row .d-flex:hover, #booking-row .phrase:hover {
       opacity: 1; }
   #booking-row .book-link {
-   /* @extend .bg-brick;
-    @extend .text-gray-1;
+    /* @extend .bg-brick;
+     @extend .text-gray-1;
 
-    display: inline-block;
-    text-align: center;
-    letter-spacing: 0.3em;
-    @extend .h5;
-    line-height: 1 !important;
-    padding: 20px 60px 12px;
-    border-radius: 60px;
-    transition: all 0.4s;
-    &:hover {
-      text-decoration: none;
-      @extend .bg-gray-1;
-      @extend .text-brick
-    }
-    .header & {
-      @extend .base_font_size;
-    }*/
+     display: inline-block;
+     text-align: center;
+     letter-spacing: 0.3em;
+     @extend .h5;
+     line-height: 1 !important;
+     padding: 20px 60px 12px;
+     border-radius: 60px;
+     transition: all 0.4s;
+     &:hover {
+       text-decoration: none;
+       @extend .bg-gray-1;
+       @extend .text-brick
+     }
+     .header & {
+       @extend .base_font_size;
+     }*/
     letter-spacing: 0;
     height: 100%; }
 

@@ -137,7 +137,8 @@
                     "description": "Montenapoleone. MATRIMONIALE / TWIN DELUXE."
                 },
                 {
-                    "html": "Il bagno è un piacere per i sensi, con un termosifone dal design altamente scultoreo a forma di pianeta e una doccia hammam con cromoterapia."
+                    "html": "Il bagno è un piacere per i sensi, con un termosifone dal design altamente scultoreo a forma di pianeta e una doccia hammam con cromoterapia.",
+                    "class": "sentence-wrapper bordered-bottom"
                 }
             ]
         },

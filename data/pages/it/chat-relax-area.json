@@ -109,7 +109,7 @@
                 },
                 {
                     "html": "La pausa caffè non è mai stata così chic!",
-                    "class": "text-center"
+                    "class": "sentence-wrapper bordered-bottom text-center"
                 },
                 {
                     "filename": "chat_04.jpg",

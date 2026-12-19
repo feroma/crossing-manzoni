@@ -129,7 +129,8 @@
                     "description": "Manzoni | MATRIMONIALE SUPERIOR"
                 },
                 {
-                    "html": "Il bagno ricorda l'architettura industriale , con una disposizione geometricamente simmetrica e grandi quinte in ferro."
+                    "html": "Il bagno ricorda l'architettura industriale , con una disposizione geometricamente simmetrica e grandi quinte in ferro.",
+                    "class": "sentence-wrapper bordered-bottom"
                 },
                 {
                     "filename": "manzoni_07.jpg",

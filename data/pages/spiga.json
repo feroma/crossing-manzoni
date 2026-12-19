@@ -128,7 +128,8 @@
                     "description": "Spiga | Double Deluxe Room"
                 },
                 {
-                    "html": "The trimmings are effortlessly chic and are complimented perfectly by the \r\n\t\t\tbathroom with its ethereal creamy tones and natural stone. Comfort is key and this bathroom includes a hammam shower with chromotherapy."
+                    "html": "The trimmings are effortlessly chic and are complimented perfectly by the \r\n\t\t\tbathroom with its ethereal creamy tones and natural stone. Comfort is key and this bathroom includes a hammam shower with chromotherapy.",
+                    "class": "sentence-wrapper bordered-bottom"
                 },
                 {
                     "filename": "spiga_07.jpg",

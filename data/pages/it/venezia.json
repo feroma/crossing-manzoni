@@ -133,7 +133,8 @@
                     "description": "Venezia | MATRIMONIALE / TWIN DELUXE"
                 },
                 {
-                    "html": "Il bagno per due ha colori audaci, linee eleganti e luci piene che ti faranno sentire coccolato, e la\r\ndoccia spaziosa offre anche funzioni speciali come la cromoterapia e l'hammam."
+                    "html": "Il bagno per due ha colori audaci, linee eleganti e luci piene che ti faranno sentire coccolato, e la\r\ndoccia spaziosa offre anche funzioni speciali come la cromoterapia e l'hammam.",
+                    "class": "sentence-wrapper bordered-bottom"
                 },
                 {
                     "filename": "venezia_08.jpg",

@@ -122,7 +122,8 @@
                     "description": "Bagutta | Double Superior"
                 },
                 {
-                    "html": "The bathroom is simple and functional without compromising on style (let’s not forget, you’ll be staying at a Crossing property after all!). \r\n\t\t\tThe warm hues of dark wood have been expertly engineered into a corrugated surface creating a satisfying texture."
+                    "html": "The bathroom is simple and functional without compromising on style (let’s not forget, you’ll be staying at a Crossing property after all!). \r\n\t\t\tThe warm hues of dark wood have been expertly engineered into a corrugated surface creating a satisfying texture.",
+                    "class": "sentence-wrapper bordered-bottom"
                 },
                 {
                     "filename": "bagutta_06.jpg",
