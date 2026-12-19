@@ -1,0 +1,200 @@
+{
+    "sections": [
+        {
+            "layout": "default",
+            "tag": "section",
+            "class": [
+                "intro-section"
+            ],
+            "items": [
+                {
+                    "layout": "hero",
+                    "tag": "div",
+                    "column": "col-12 col-sm-6 col-lg-4",
+                    "title": {
+                        "tag": "h1",
+                        "class": "text-white text-center mb-0",
+                        "content": "Siamo proprio nel cuore del centro di Milano."
+                    },
+                    "body": {
+                        "class": "text-white text-center",
+                        "html": ""
+                    },
+                    "image": {
+                        "filename": "dove-siamo.jpg",
+                        "description": "",
+                        "class": "patina-1"
+                    },
+                    "class": [
+                        "mobile-bottom-arrow"
+                    ]
+                }
+            ]
+        },
+        {
+            "layout": "default",
+            "tag": "section",
+            "class": [
+                "description-section bg-white  py-3 _py-sm-5"
+            ],
+            "items": [
+                {
+                    "layout": "default",
+                    "tag": "div",
+                    "column": "col-12 col-sm-6",
+                    "title": {
+                        "tag": "h2",
+                        "class": "h2 text-center text-gray-5 mb-3 mb-md-4",
+                        "content": "Tra Fashion e Patrimoni culturali."
+                    },
+                    "body": {
+                        "class": "text-center text-gray-5",
+                        "html": "<p>Il Crossing Manzoni è ospitato in uno storico palazzo, con tutti gli stores che potete desiderare da un lato e \r\ni migliori ristoranti, locali e botteghe che si trovano proprio in questa stessa area, denominata Quadrilatero della Moda. <br><br>\r\nI viaggiatori in cerca di storia, architettura e arte potranno raggiungere tutti i luoghi più iconici, \r\nfacendo una semplice passeggiata di pochi minuti. Per coloro che desiderano aggiornare il proprio guardaroba, non c'è posto migliore del Quadrilatero!</p>"
+                    }
+                }
+            ]
+        },
+        {
+            "layout": "map",
+            "tag": "section",
+            "class": [
+                "photo-section bg-white d-none d-sm-block"
+            ],
+            "image": {
+                "filename": "mappa.jpg",
+                "description": "Milano è una città molto ben collegata, ecco tutte le opzioni su come raggiungerci."
+            }
+        },
+        {
+            "layout": "gallery1",
+            "tag": "section",
+            "class": [
+                "gallery-section bg-gray-6 d-sm-none pt-3 mb-3"
+            ],
+            "title": "On the map",
+            "items": [
+                {
+                    "filename": "mappa.jpg",
+                    "description": "Milano è una città molto ben collegata, ecco tutte le opzioni su come raggiungerci.",
+                    "class": "gal-height"
+                }
+            ]
+        },
+        {
+            "layout": "default",
+            "tag": "section",
+            "title": {
+                "tag": "h2",
+                "class": "text-gray-5 text-center mb-2",
+                "content": "Milano è una città molto ben collegata, ecco tutte le opzioni su come raggiungerci:"
+            },
+            "class": [
+                "where-section bg-white py-3 _py-lg-5"
+            ],
+            "items": [
+                {
+                    "layout": "default",
+                    "tag": "div",
+                    "column": "col-12 col-sm-6",
+                    "title": {
+                        "tag": "h2",
+                        "class": "h2 text-center text-gray-5 mb-3 mb-md-4",
+                        "content": "Milano è una città molto ben collegata, ecco tutte le opzioni su come raggiungerci."
+                    },
+                    "body": {
+                        "class": "text-center text-gray-5",
+                        "html": ""
+                    }
+                },
+                {
+                    "layout": "accordion",
+                    "items": [
+                        {
+                            "title": "In aereo",
+                            "icon": "icons/where_icon_1.svg",
+                            "open": false,
+                            "content": [
+                                {
+                                    "layout": "default",
+                                    "tag": "div",
+                                    "column": "col-12",
+                                    "title": {
+                                        "tag": "h2",
+                                        "class": "h3 text-gray-5 mb-3 mb-md-4",
+                                        "content": ""
+                                    },
+                                    "body": {
+                                        "class": "text-gray-5",
+                                        "html": "<p><strong>L’Aeroporto di Milano Malpensa </strong> dista circa 50 km dal centro città. Per raggiungere il Crossing Manzoni avete diverse opzioni:</p>\r\n<ul>\r\n<li><strong>Auto con autista privato </strong><br>inviateci la richiesta con qualche giorno di anticipo e prenoteremo questo servizio per voi. </li>\r\n<li><strong>Taxi</strong><br>la tariffa è di 110,00 euro – tempo di percorrenza da 45 minuti a 1 ora.</li>\r\n<li><strong>Trasporto pubblico</strong><br>c'è un treno chiamato Malpensa Express che parte dall'aeroporto per la \r\nstazione centrale di Milano. Parte ogni 30 minuti dalle 5:43 alle 22:43. Il costo è di 13 euro a persona (tempo di viaggio 55 minuti). Dalla stazione centrale, prendete la linea metropolitana gialla per San Donato e \r\nscendete alla stazione Montenapoleone, che si trova a 300 metri dal Crossing Manzoni. Il biglietto della metropolitana costa 2,20 euro.</li>\r\n</ul><p><strong>L’Aeroporto di Milano Linate </strong>dista 8 km dal centro città. Per raggiungere il Crossing Manzoni avete diverse opzioni:</p>\r\n<ul>\r\n<li><strong>Auto con autista privato </strong><br>inviateci la richiesta con qualche giorno di anticipo e prenoteremo questo servizio per voi. </li>\r\n<li><strong>Taxi</strong><br>il prezzo è di 30/40 euro – tempo di percorrenza da 20 a 30 minuti.</li>\r\n<li><strong>Trasporto pubblico</strong><br>prendete la linea metropolitana blu per San Babila e scendete alla stazione San Babila, che si trova a 600 metri dal Crossing Manzoni. Il biglietto della metropolitana costa 2,20 euro.</li>\r\n</ul><p><strong>L’Aeroporto di Bergamo Orio al Serio</strong> \r\ndista 50 km dal centro città. Per raggiungere il Crossing Manzoni avete diverse opzioni:</p>\r\n<ul>\r\n<li><strong>Auto con autista privato </strong><br>inviateci la richiesta con qualche giorno di anticipo e prenoteremo questo servizio per voi. </li>\r\n<li><strong>Taxi</strong><br>la tariffa è di 122 euro – tempo di percorrenza da 50 a 70 minuti.</li>\r\n<li><strong>Trasporto pubblico</strong><br>prendete l'autobus per la stazione centrale di Milano (costa circa 10 euro) \r\nquindi prendete la linea metropolitana gialla per San Donato e scendete alla stazione Montenapoleone, \r\nche si trova a 300 metri dal Crossing Manzoni. Il biglietto della metropolitana costa 2,20 euro.</li>\r\n</ul>"
+                                    }
+                                }
+                            ]
+                        },
+                        {
+                            "title": "In treno",
+                            "icon": "icons/where_icon_2.svg",
+                            "open": false,
+                            "content": [
+                                {
+                                    "layout": "default",
+                                    "tag": "div",
+                                    "column": "col-12",
+                                    "title": {
+                                        "tag": "h2",
+                                        "class": "h3 text-gray-5 mb-3 mb-md-4",
+                                        "content": ""
+                                    },
+                                    "body": {
+                                        "class": "text-gray-5",
+                                        "html": "<p>Per raggiungere il Crossing Manzoni dalla Stazione Centrale di Milano, che dista 2,5 km, avete diverse opzioni:</p>\r\n<ul>\r\n<li><strong>Auto con autista privato </strong><br>inviateci la richiesta con qualche giorno di anticipo e prenoteremo questo servizio per voi. </li>\r\n<li><strong>Taxi</strong><br>il costo è compreso tra 15 e 20 euro.</li>\r\n<li><strong>Trasporto pubblico</strong><br>prendete la linea metropolitana gialla per San Donato e scendete alla stazione Montenapoleone, \r\nche si trova a 300 metri dal Crossing Manzoni. Il biglietto della metropolitana costa 2,20 euro.</li>\r\n</ul>"
+                                    }
+                                }
+                            ]
+                        },
+                        {
+                            "title": "In auto",
+                            "icon": "icons/where_icon_3.svg",
+                            "open": false,
+                            "content": [
+                                {
+                                    "layout": "default",
+                                    "tag": "div",
+                                    "column": "col-12",
+                                    "title": {
+                                        "tag": "h2",
+                                        "class": "h3 text-gray-5 mb-3 mb-md-4",
+                                        "content": ""
+                                    },
+                                    "body": {
+                                        "class": "text-gray-5",
+                                        "html": "<p>Il Crossing Manzoni si trova in una zona a traffico limitato (Area C, attiva dalle 7:30 alle 19:30 - il ticket costa 7,50 euro). È possibile raggiungere la nostra struttura in auto ma non è consentito parcheggiare in strada. Il parcheggio più vicino è il \r\n<strong>\"Parcheggio Piazza Meda Duomo\"</strong> situato in Piazza Meda, a 150 metri dal Crossing Manzoni. Il costo giornaliero è di 35 euro.</p>"
+                                    }
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "layout": "default",
+            "tag": "section",
+            "class": [
+                "googlemaps-section bg-white py-3"
+            ],
+            "items": [
+                {
+                    "layout": "default",
+                    "tag": "div",
+                    "column": "col-12",
+                    "cta": {
+                        "label": "GUARDATE LA GOOGLE MAP",
+                        "href": "https://www.google.com/maps/place/Via+Gerolamo+Morone,+6,+20121+Milano+MI/@45.4683436,9.1924316,17z/data=!3m1!4b1!4m6!3m5!1s0x4786c6b1ea692f47:0x56f70fe97b711acb!8m2!3d45.4683436!4d9.1924316!16s%2Fg%2F11c3q4klvl?entry=ttu",
+                        "class": "text-center",
+                        "target": "_blank"
+                    }
+                }
+            ]
+        }
+    ]
+}

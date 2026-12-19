@@ -1,0 +1,190 @@
+{
+    "sections": [
+        {
+            "layout": "default",
+            "tag": "section",
+            "class": [
+                "intro-section"
+            ],
+            "items": [
+                {
+                    "layout": "hero",
+                    "tag": "div",
+                    "column": "col-12 col-sm-6 col-lg-4",
+                    "title": {
+                        "tag": "h1",
+                        "class": "text-white text-center mb-0",
+                        "content": "Ins & Outs del nostro non-hotel."
+                    },
+                    "body": {
+                        "class": "text-white text-center",
+                        "html": ""
+                    },
+                    "image": {
+                        "filename": "servizi.jpg",
+                        "description": "",
+                        "class": "patina-1"
+                    },
+                    "class": [
+                        "mobile-bottom-arrow"
+                    ]
+                }
+            ]
+        },
+        {
+            "layout": "default",
+            "tag": "section",
+            "class": [
+                "description-section bg-white  py-3 pt-lg-4"
+            ],
+            "items": [
+                {
+                    "layout": "default",
+                    "tag": "div",
+                    "column": "col-12 col-sm-6",
+                    "title": {
+                        "tag": "h2",
+                        "class": "h3 text-sans text-center text-gray-5 mb-2 mb-md-3",
+                        "content": "Questo Non È un Hotel."
+                    },
+                    "body": {
+                        "class": "text-center text-gray-5",
+                        "html": "<p>Non siamo un hotel e non abbiamo alcuna ambizione di esserlo. \r\nLa nostra proprietà è una boutique <em>guesthouse</em>, un approccio che amiamo e conosciamo bene, \r\nda quando nel 2008 abbiamo realizzato il nostro primo progetto a Roma, in una parallela di \r\nVia dei Condotti (il Crossing Condotti). Non abbiamo una palestra, un ristorante, il servizio \r\nin camera o un centro business. <br><br>\r\nQuello che offriamo ai nostri ospiti sono sistemazioni ispirate \r\ne arricchite dall'arte contemporanea, dal design classico e moderno, da sofisticate decorazioni murali e palette cromatiche ricercate. \r\nI nostri Concierge sono grandi appassionati di Milano, con un unico obiettivo: \r\naiutarvi a vivere al meglio il vostro soggiorno nella capitale della moda e del design.</p>"
+                    }
+                }
+            ]
+        },
+        {
+            "layout": "container",
+            "tag": "section",
+            "class": [
+                "service-intro-section",
+                "py-1",
+                "py-lg-3"
+            ],
+            "items": [
+                {
+                    "layout": "hero",
+                    "tag": "div",
+                    "column": "col-12 col-sm-6 col-lg-4",
+                    "title": {
+                        "tag": "h2",
+                        "class": "text-white text-center mb-0",
+                        "content": "Ecco come funziona."
+                    },
+                    "body": {
+                        "class": "text-white text-center",
+                        "html": ""
+                    },
+                    "image": {
+                        "filename": "facilities.jpg",
+                        "description": "",
+                        "class": "patina-1"
+                    },
+                    "class": [
+                        "no-arrow"
+                    ]
+                }
+            ]
+        },
+        {
+            "layout": "container",
+            "tag": "section",
+            "class": [
+                "description-section bg-white   py-1 py-sm-3"
+            ],
+            "items": [
+                {
+                    "layout": "default",
+                    "tag": "div",
+                    "column": "col-12 col-sm-6",
+                    "title": {
+                        "tag": "h2",
+                        "class": "h3 text-sans text-center text-gray-5 mb-2 mb-md-3",
+                        "content": ""
+                    },
+                    "body": {
+                        "class": "text-center text-gray-5",
+                        "html": "<p>Suonate il campanello (non abbiamo un ingresso principale direttamente sulla strada)  e il nostro team sarà lì pronto ad accogliervi!</p>"
+                    }
+                }
+            ]
+        },
+        {
+            "layout": "default",
+            "tag": "section",
+            "class": [
+                "service-table-section bg-white  py-1 py-sm-3 pb-3"
+            ],
+            "items": [
+                {
+                    "layout": "table",
+                    "items": [
+                        {
+                            "title": "Siamo qui per darvi il benvenuto!",
+                            "body": "<p>Check-in dalle 14:00 </p>\r\n<p>Check-out entro le 11:00</p> \r\n<p>Su richiesta, early check-in e late check-out quando possibile (chi non ama dormire un po' di più?).</p>"
+                        },
+                        {
+                            "title": "Bagagli",
+                            "body": "<p>Qualunque sia l'orario del vostro arrivo, saremo lieti di custodire i \r\nvostri bagagli fino a quando la camera non sarà pronta o successivamente al check-out, \r\nfino al momento della vostra partenza. Vogliamo che possiate godere al massimo del vostro soggiorno milanese, senza dovervi trascinare le valigie!</p>"
+                        },
+                        {
+                            "title": "Reception & Concierge",
+                            "body": "<p>Il nostro team è composto da esperti di <em>lifestyle</em> milanese, ricchi di consigli e suggerimenti su dove andare, \r\ndove mangiare e cosa non perdersi assolutamente in città. \r\nIl personale rimane a disposizione, in lounge, tutti i giorni, dalle 8:30 alle 18:30 \r\ne telefonicamente, oltre tale orario. </p>\r\n<p>Garantire che il vostro soggiorno rispetti appieno le vostre aspettative è la loro priorità, dunque, sentitevi liberi di \r\nchiedere la loro assistenza per ogni genere di necessità. <p>\r\n<p>In caso di check-in oltre l’orario è sufficiente avvisare con qualche giorno di anticipo il team che si organizzerà per accogliervi al vostro arrivo.</p>"
+                        },
+                        {
+                            "title": "Bevande & Snacks ",
+                            "body": "<p>Non disponiamo di un ristorante o di un bar ma abbiamo pensato ad una <em>kitchenette</em>, \r\nin <em>lounge</em>, riccamente fornita di bibite, bevande calde e snacks dolci, sempre a vostra disposizione, \r\n24 ore su 24: il tutto, rifornito gratuitamente e quotidianamente. Tutte le camere hanno poi un vassoio \r\ncortesia con bollitore, una selezione di tè, tisane e biscottini anche questi\r\n riforniti gratuitamente e giornalmente.</p>\r\n <p>La Family Suite Scala è dotata di una propria <em>kitchenette</em> per un extra comfort.</p>"
+                        },
+                        {
+                            "title": "Servizio di Pulizia ",
+                            "body": "<p>Il personale addetto alle pulizie, particolarmente discreto, pulisce l'intera <em>property</em>, \r\nstanza per stanza, ogni giorno. Gli asciugamani vengono cambiati quotidianamente mentre le lenzuola ogni due giorni. </p>"
+                        },
+                        {
+                            "title": "Supporti Tecnologici ",
+                            "body": "<p>Wi-Fi gratuito ovunque. Smart TV Philips di ultima generazione da 50 pollici in ogni camera, così non perderete nemmeno un episodio delle vostre serie TV preferite!</p>"
+                        },
+                        {
+                            "title": "Regole della Casa ",
+                            "body": "<p>Culle: possono essere aggiunte in qualsiasi tipo di camera senza costi aggiuntivi. </p>\r\n<p>Terzi letti: sono disponibili solo nelle Camere Deluxe. </p>\r\n<p>Animali domestici di piccola taglia: sono ammessi su richiesta. </p>\r\n<p>Non è consentito fumare. </p>"
+                        },
+                        {
+                            "title": "Family Friendly",
+                            "body": "<p>I viaggi in famiglia sono i più memorabili ma tutti abbiamo bisogno dei nostri spazi! \r\nIl Crossing Manzoni è stato progettato per offrire diverse tipologie di camere: \r\nal secondo piano, la camera Superior Borgospesso e la camera Deluxe Spiga sono comunicanti \r\n(hanno una porta a due battenti che le separa dal resto della struttura) e insieme possono ospitare fino a cinque persone.<br>\r\n Al primo piano, la camera Superior Bagutta e la camera Deluxe Venezia, se prenotate insieme, formano una Suite (denominata Scala) \r\n che include una kitchenette privata, attrezzata con frigorifero completamente fornito di bevande gratuite, forno microonde e\r\n  piano cottura ad induzione Fabita, lavandino, macchina Nespresso per caffè-cappuccino e snacks dolci. La Suite Scala offre agli \r\n  ospiti la privacy e il comfort di un appartamento ed è ideale per famiglie fino ad un massimo di sei persone.</p>"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "layout": "amenities",
+            "class": [
+                "amenities-section bg-white  py-2 py-sm-5"
+            ],
+            "tag": "section",
+            "title": "Dotazioni",
+            "items1": [
+                "Letto matrimoniale/due letti singoli",
+                "Divano letto singolo*",
+                "Materasso e cuscini anallergici Simmons",
+                "Asse e ferro da stiro",
+                "TV LCD 50” con SKY canali sport e cinema",
+                "Telefono con linea esterna diretta",
+                "Cassaforte per computer portatile"
+            ],
+            "items2": [
+                "Accesso gratuito a internet Wi-Fi",
+                "Riscaldamento e aria condizionata con regolazione autonoma",
+                "Cabina doccia con <em>hammam</em> e cromoterapia*",
+                "Linea cortesia Diptyque",
+                "Accappatoi",
+                "Ciabatte",
+                "Asciugacapelli"
+            ],
+            "body": {
+                "class": "text-gray-5 text-center",
+                "html": "<p>Vassoio cortesia in camera con bollitore, una selezione di tè, tisane e biscottini riforniti giornalmente e gratuitamente. </p>\r\n<p>Accesso alla <em>kitchenette</em>, accessoriata con macchina Nespresso per caffé e cappuccino, frigorifero rifornito di bevande analcoliche,\r\n da cui servirsi liberamente, unitamente a snacks dolci di selezionati produttori artigianali.</p>\r\n\r\n<p>*Solo le camere Deluxe hanno un divano letto singolo e una doccia <em>hammam</em> con cromoterapia. \r\nLa Family Suite dispone di una zona living con divano letto singolo + una <em>kitchenette</em> privata attrezzata \r\ncon frigorifero completamente fornito di bevande gratuite, forno a microonde, piano cottura ad induzione Fabita, \r\nlavandino, macchina Nespresso per caffè-cappuccino e snacks dolci + doccia <em>hammam</em> con cromoterapia.</p>"
+            }
+        }
+    ]
+}

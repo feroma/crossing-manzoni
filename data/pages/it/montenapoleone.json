@@ -1,0 +1,273 @@
+{
+    "options": {
+        "hideCollection": true
+    },
+    "sections": [
+        {
+            "layout": "default",
+            "tag": "section",
+            "class": [
+                "intro-section"
+            ],
+            "items": [
+                {
+                    "layout": "hero",
+                    "tag": "div",
+                    "column": "col-12 col-sm-6 col-lg-4",
+                    "title": {
+                        "tag": "h1",
+                        "class": "text-white text-center mb-2",
+                        "content": "Montenapoleone"
+                    },
+                    "body": {
+                        "class": "h5 text-center text-white text-uppercase",
+                        "html": "<p>MATRIMONIALE / TWIN DELUXE</p>"
+                    },
+                    "image": {
+                        "filename": "4b-Montenapoleone-Double-Twin-Deluxe--4_Crossing_Manzoni_0408.jpg",
+                        "description": "Montenapoleone. MATRIMONIALE / TWIN DELUXE.",
+                        "class": "patina-1"
+                    },
+                    "book_row": true
+                }
+            ]
+        },
+        {
+            "layout": "container",
+            "tag": "section",
+            "class": [
+                "description-section bg-white  py-3 py-sm-5"
+            ],
+            "items": [
+                {
+                    "layout": "default",
+                    "tag": "div",
+                    "column": "col-12 col-sm-6",
+                    "title": {
+                        "tag": "h2",
+                        "class": "h2 text-center text-gray-5 mb-3 mb-md-4",
+                        "content": "Nei colori della tempesta."
+                    },
+                    "body": {
+                        "class": "text-center text-gray-5",
+                        "html": "<p>Questa stanza è uno spazio reso elegante dalle tonalità scure dell’inchiostro e dagli affascinanti motivi geometrici. Le opere d’arte sono sculture che si sono servite della natura per plasmare l’uomo. \r\n Il cabinet e i comodini realizzati in legno su disegno contribuiscono a creare una calda atmosfera.</p>"
+                    }
+                }
+            ]
+        },
+        {
+            "layout": "grid1",
+            "tag": "section",
+            "class": [
+                "photo-section bg-white _d-none _d-sm-block"
+            ],
+            "items": [
+                {
+                    "filename": "montenapoleone_03.jpg",
+                    "description": "Montenapoleone. MATRIMONIALE / TWIN DELUXE.",
+                    "class": "full-height"
+                },
+                {
+                    "filename": "montenapoleone_02.jpg",
+                    "description": "Montenapoleone. MATRIMONIALE / TWIN DELUXE.",
+                    "class": "pb-gutter half-height"
+                },
+                {
+                    "filename": "montenapoleone_01.jpg",
+                    "description": "Montenapoleone. MATRIMONIALE / TWIN DELUXE.",
+                    "class": "pt-gutter half-height"
+                }
+            ]
+        },
+        {
+            "layout": "features",
+            "tag": "section",
+            "class": [
+                "features-section bg-white "
+            ],
+            "items": [
+                {
+                    "title": "Ospiti",
+                    "html": "<p>2 Adulti + 1 Baby</p>"
+                },
+                {
+                    "title": "Dimensioni",
+                    "html": "<p>22 mq</p>"
+                },
+                {
+                    "title": "Always Free",
+                    "html": "<p>Bevande, Snacks, Wi-Fi</p>"
+                },
+                {
+                    "title": "Plus",
+                    "html": "<p>Doccia Wellness e <em>Hammam</em> completo di luci LED per la cromoterapia</p>"
+                }
+            ]
+        },
+        {
+            "layout": "grid2",
+            "tag": "section",
+            "class": [
+                "photo-section bg-white py-sm-gutter _d-none _d-sm-block"
+            ],
+            "items": [
+                {
+                    "filename": "montenapoleone_07.jpg",
+                    "description": "Montenapoleone. MATRIMONIALE / TWIN DELUXE."
+                },
+                {
+                    "filename": "montenapoleone_08.jpg",
+                    "description": "Montenapoleone. MATRIMONIALE / TWIN DELUXE."
+                }
+            ]
+        },
+        {
+            "layout": "grid3",
+            "tag": "section",
+            "class": [
+                "photo-section bg-white py-sm-gutter _d-none _d-sm-block"
+            ],
+            "items": [
+                {
+                    "filename": "montenapoleone_06.jpg",
+                    "description": "Montenapoleone. MATRIMONIALE / TWIN DELUXE."
+                },
+                {
+                    "filename": "montenapoleone_05.jpg",
+                    "description": "Montenapoleone. MATRIMONIALE / TWIN DELUXE."
+                },
+                {
+                    "html": "Il bagno è un piacere per i sensi, con un termosifone dal design altamente scultoreo a forma di pianeta e una doccia hammam con cromoterapia."
+                }
+            ]
+        },
+        {
+            "layout": "default",
+            "tag": "section",
+            "class": [
+                "planimetry-section bg-white py-3"
+            ],
+            "items": [
+                {
+                    "layout": "default",
+                    "tag": "div",
+                    "column": "col-12",
+                    "cta": {
+                        "label": "Planimetria",
+                        "href": "/planimetrie/Montenapoleone Deluxe Room - Floor Plan.jpg",
+                        "class": "text-center",
+                        "target": "_blank"
+                    }
+                }
+            ]
+        },
+        {
+            "layout": "furnitures",
+            "tag": "section",
+            "class": [
+                "furniture-section bg-white  py-2 py-sm-5"
+            ],
+            "title": "In questa stanza",
+            "items_class": "d-flex p-1 p-sm-2 p-xl-3 flex-sm-column align-items-center justify-content-sm-center",
+            "img_class": "pr-2  pr-sm-0 pb-sm-1",
+            "p_class": "text-sm-center mb-0",
+            "items": [
+                {
+                    "id": "1",
+                    "filename": "furniture_05.svg",
+                    "description": "Bernard Schottlander<br>Lampada da parete Mantis BS5<br>(1951)"
+                },
+                {
+                    "id": "2",
+                    "filename": "furniture_04.svg",
+                    "description": "Wunderkammern Art Gallery<br>Lampada da parete <br>(1970s)"
+                },
+                {
+                    "id": "3",
+                    "filename": "furniture_03.svg",
+                    "description": "Divano in legno<br>realizzato su disegno"
+                },
+                {
+                    "id": "4",
+                    "filename": "furniture_02.svg",
+                    "description": "James Bassant<br>Lampada da parete Zeppo<br>(2018)"
+                },
+                {
+                    "id": "5",
+                    "filename": "furniture_01.svg",
+                    "description": "Andrea Parisio & Giuseppe Pezzano<br>Specchio Ovale <br>(2020)"
+                }
+            ]
+        },
+        {
+            "layout": "art",
+            "class": [
+                "py-3"
+            ],
+            "tag": "section",
+            "title": {
+                "tag": "h2",
+                "class": "text-gray-5 mb-2",
+                "html": "<em>Mater terra</em> di Alessio Barchitta"
+            },
+            "body": {
+                "class": "text-gray-5",
+                "html": "<p>Artista emergente, nato in Sicilia, formatosi proprio qui a Milano, all'Accademia di Belle Arti di Brera. \r\nLe due sculture rappresentano il suo stesso volto ed esplorano temi legati all'autenticità e alla sostenibilità. \r\nL'artista ha sperimentato materiali e tonalità differenti per i due calchi: \r\nil primo è realizzato con polvere di mattoni mentre il secondo è realizzato con polvere di pietra di tufo.</p>"
+            },
+            "image": {
+                "filename": "montenapoleone_04.jpg",
+                "description": "Mater terra by Alessio Barchitta",
+                "class": ""
+            }
+        },
+        {
+            "layout": "amenities",
+            "class": [
+                "amenities-section bg-white  py-2 py-sm-5"
+            ],
+            "tag": "section",
+            "title": "Dotazioni",
+            "items1": [
+                "Letto matrimoniale (180cm)/Due letti singoli",
+                "Divano letto singolo",
+                "Materasso e cuscini anallergici Simmons",
+                "Asse e ferro da stiro",
+                "TV LCD 50” con SKY canali sport e cinema",
+                "Telefono con linea esterna diretta",
+                "Cassaforte per computer portatile"
+            ],
+            "items2": [
+                "Accesso gratuito a internet Wi-Fi",
+                "Riscaldamento e aria condizionata con regolazione autonoma",
+                "Cabina doccia con <em>hammam</em> e cromoterapia",
+                "Linea cortesia Diptyque",
+                "Accappatoi e Ciabatte",
+                "Asciugacapelli",
+                "Scaldasalviette"
+            ],
+            "body": {
+                "class": "text-gray-5 text-center",
+                "html": "<p>Vassoio cortesia in camera con bollitore, una selezione di tè, tisane e biscottini riforniti giornalmente e gratuitamente</p>\r\n<p>Accesso alla <em>kitchenette</em>, accessoriata con macchina Nespresso per caffé e cappuccino, frigorifero rifornito di bevande analcoliche, da cui servirsi liberamente, unitamente a snacks dolci di selezionati produttori artigianali. </p>"
+            }
+        },
+        {
+            "layout": "room-list",
+            "class": [
+                "room-list-section bg-white py-2"
+            ],
+            "tag": "section",
+            "title": "Vorresti qualcos'altro?",
+            "body": "Esplora un'altra camera"
+        }
+    ],
+    "title": "Our Rooms | Montenapoleone | Crossing Manzoni",
+    "meta": {
+        "image": "crossing_manzoni_montenapoleone.jpg",
+        "image_width": 1200,
+        "image_height": 627,
+        "description": "Questa stanza è uno spazio reso elegante dalle tonalità scure dell’inchiostro e dagli affascinanti motivi geometrici. Le opere d’arte sono sculture che si sono servite della natura per plasmare l’uomo. \r\n Il cabinet e i comodini realizzati in legno su disegno contribuiscono a creare una calda atmosfera.",
+        "og:title": "Our Rooms | Montenapoleone | Crossing Manzoni",
+        "og:image": "crossing_manzoni_montenapoleone.jpg",
+        "og:description": "Questa stanza è uno spazio reso elegante dalle tonalità scure dell’inchiostro e dagli affascinanti motivi geometrici. Le opere d’arte sono sculture che si sono servite della natura per plasmare l’uomo. \r\n Il cabinet e i comodini realizzati in legno su disegno contribuiscono a creare una calda atmosfera."
+    }
+}

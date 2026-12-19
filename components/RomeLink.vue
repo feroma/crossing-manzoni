@@ -28,9 +28,8 @@ export default {
 
     },
     ImageBaseUrl () {
-      let development = process.env.NODE_ENV !== 'production'
-      let base = development ? '/' : '/crossing-manzoni/'
-      return base + development ? 'https://www.stage72.info/crossing-manzoni/photos' : '/photos'
+      // definito in nuxt.config.js (env.imageBaseUrl)
+      return process.env.imageBaseUrl
     },
   },
   methods:{

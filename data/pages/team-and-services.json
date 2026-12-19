@@ -1,0 +1,190 @@
+{
+    "sections": [
+        {
+            "layout": "default",
+            "tag": "section",
+            "class": [
+                "intro-section"
+            ],
+            "items": [
+                {
+                    "layout": "hero",
+                    "tag": "div",
+                    "column": "col-12 col-sm-6 col-lg-4",
+                    "title": {
+                        "tag": "h1",
+                        "class": "text-white text-center mb-0",
+                        "content": "The Ins and Outs of our non-hotel."
+                    },
+                    "body": {
+                        "class": "text-white text-center",
+                        "html": ""
+                    },
+                    "image": {
+                        "filename": "servizi.jpg",
+                        "description": "",
+                        "class": "patina-1"
+                    },
+                    "class": [
+                        "mobile-bottom-arrow"
+                    ]
+                }
+            ]
+        },
+        {
+            "layout": "default",
+            "tag": "section",
+            "class": [
+                "description-section bg-white  py-3 pt-lg-4"
+            ],
+            "items": [
+                {
+                    "layout": "default",
+                    "tag": "div",
+                    "column": "col-12 col-sm-6",
+                    "title": {
+                        "tag": "h2",
+                        "class": "h3 text-sans text-center text-gray-5 mb-2 mb-md-3",
+                        "content": "This Is Not a Hotel."
+                    },
+                    "body": {
+                        "class": "text-center text-gray-5",
+                        "html": "<p>Our property is a boutique guesthouse which is a methodology that we know and love. \r\nWe don’t have a gym, a restaurant, room service or a business centre. <br><br>\r\nWhat we offer guests is lodgings inspired by, and filled with, contemporary art, classic and modern design, antiques and family heirlooms, \r\nand sophisticated wallcoverings and colour pallets. <br><br>\r\nOur concierge are not just problem solvers but Milanese enthusiasts, excited to help you get the most out of your trip to Milan. \r\nWhile we don’t have a business centre if you need something printed or scanned, the lifestyle team will happily assist. </p>"
+                    }
+                }
+            ]
+        },
+        {
+            "layout": "container",
+            "tag": "section",
+            "class": [
+                "service-intro-section",
+                "py-1",
+                "py-lg-3"
+            ],
+            "items": [
+                {
+                    "layout": "hero",
+                    "tag": "div",
+                    "column": "col-12 col-sm-6 col-lg-4",
+                    "title": {
+                        "tag": "h2",
+                        "class": "text-white text-center mb-0",
+                        "content": "Here’s how it works."
+                    },
+                    "body": {
+                        "class": "text-white text-center",
+                        "html": ""
+                    },
+                    "image": {
+                        "filename": "facilities.jpg",
+                        "description": "",
+                        "class": "patina-1"
+                    },
+                    "class": [
+                        "no-arrow"
+                    ]
+                }
+            ]
+        },
+        {
+            "layout": "container",
+            "tag": "section",
+            "class": [
+                "description-section bg-white   py-1 py-sm-3"
+            ],
+            "items": [
+                {
+                    "layout": "default",
+                    "tag": "div",
+                    "column": "col-12 col-sm-6",
+                    "title": {
+                        "tag": "h2",
+                        "class": "h3 text-sans text-center text-gray-5 mb-2 mb-md-3",
+                        "content": ""
+                    },
+                    "body": {
+                        "class": "text-center text-gray-5",
+                        "html": "<p>Ring the bell (we do not have a main entrance that opens directly onto the main street) and our concierge team will let you in and greet you right away!</p>"
+                    }
+                }
+            ]
+        },
+        {
+            "layout": "default",
+            "tag": "section",
+            "class": [
+                "service-table-section bg-white  py-1 py-sm-3 pb-3"
+            ],
+            "items": [
+                {
+                    "layout": "table",
+                    "items": [
+                        {
+                            "title": "We’re here to welcome you and see you off",
+                            "body": "<p>Check-in from 2pm</p>\r\n<p>Check-out by 11am</p>\r\n<p>Early check-in and late check-out gladly granted on request when available (who doesn’t love a sleep in?).</p>"
+                        },
+                        {
+                            "title": "Bags & Luggage",
+                            "body": "<p>Whatever time you arrive we are more than happy to store your bags until your room is ready or keep them after check-out until it’s time for your departure. We want you to take your time to get the most out of your stay in Milan without having to drag your suitcase behind you!</p>"
+                        },
+                        {
+                            "title": "Reception & Concierge",
+                            "body": "<p>Our lifestyle management team are local Milanese gurus brimming with hot tips and hints about where \r\nto go, what to eat and who to look out for. \r\nThe team are available onsite in person from 8:30am – 6:30pm and by phone afterhours. \r\nEnsuring your trip goes to plan is their priority, so apart from check in and check out, feel free to ask for help with booking any transport, \r\ntickets or reservations throughout your stay.</p>\r\n<p>In case of afterhours check-in you simply need to warn the team ahead of time and they will organize to be there to greet you upon arrival.</p>"
+                        },
+                        {
+                            "title": "Drinks & Snacks",
+                            "body": "<p>Crossing Manzoni is all about you having the trip that you want. We don’t have a restaurant or a café,\r\n but we do have a 24/7 kitchenette always fully stocked with soft drinks, hot drinks, coffee and sweet snacks. \r\n All items are complimentary and replenished daily. Guests can help themselves any time on the house. If you’re jetlagged or \r\n just fancy a soft drink and a piece of tart, the kitchenette is always open. All rooms have a complimentary refreshment tray with a kettle, \r\n a variety of tea bags and biscuits.</p>\r\n<p>The Scala Family Suite is equipped with its own kitchenette for extra convenience.</p>"
+                        },
+                        {
+                            "title": "Housekeeping",
+                            "body": "<p>The housekeepers are discrete and clean the entire property room by room each day. \r\nTowels are changed daily while bedlinens are changed every second day. </p>"
+                        },
+                        {
+                            "title": "Tech Extras",
+                            "body": "<p>We offer free WI-FI throughout the property and guest rooms are equipped with a latest model Philips 50-inch smart TV so that you don’t fall behind on your favourite TV series!</p>"
+                        },
+                        {
+                            "title": "House Rules",
+                            "body": "<p>Cots can be added to any room type at no additional cost.</p>\r\n<p>Extra beds are available in Deluxe Rooms.</p>\r\n<p>Small pets are allowed on request.</p>\r\n<p>Crossing Manzoni is a smoke free environment.</p>"
+                        },
+                        {
+                            "title": "Family Friendly",
+                            "body": "<p>Family trips are the best, but we all need our space sometimes which is why Crossing Manzoni was planned to allow for a range of room types. \r\nBorgospesso and Spiga on the second floor are interconnecting (they actually have their own little wing with a door that closes them off from the rest of the property) \r\nand together sleep up to five adults. <br>\r\nOn the first floor the Venezia and Bagutta rooms can be combined to create a two-bedroom Family Suite named Scala which includes a private kitchenette equipped with a fully stocked fridge, microwave, \r\nFabita induction hob, sink, Nespresso coffee-cappuccino machine and sweet snacks. \r\nBooking Scala is good for groups of up to six and offers guests the privacy and convenience of an apartment.</p>"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "layout": "amenities",
+            "class": [
+                "amenities-section bg-white  py-2 py-sm-5"
+            ],
+            "tag": "section",
+            "title": "Features and Amenities",
+            "items1": [
+                "Queen/twin size beds ",
+                "Single sofa bed*",
+                "Non-Allergenic Simmons mattress and pillows",
+                "Flat iron/ironing board",
+                "50’’ LCD TV with SKY sports and movie channels",
+                "Direct telephone line",
+                "Laptop safe"
+            ],
+            "items2": [
+                "Free Wi-Fi",
+                "Individual air-conditioning and heating control",
+                "Hammam shower with chromotherapy*",
+                "Diptyque toiletry amenities",
+                "Slippers",
+                "Bathrobes",
+                "Hairdryer"
+            ],
+            "body": {
+                "class": "text-gray-5 text-center",
+                "html": "<p>In-room complimentary refreshment tray with a kettle, a variety of tea bags and biscuits</p>\r\n<p>Free use of the shared kitchenette with sweet snacks, Nespresso coffee/cappuccino machine, \r\nfridge that is always fully stocked with soft drinks</p>\r\n\r\n<p>*Only the Deluxe Rooms have single sofa bed and hammam shower with chromotherapy while the Family Suite has a living room with single sofa bed + \r\na private kitchenette equipped with a fully stocked fridge, microwave, Fabita induction hob, sink, Nespresso coffee-cappuccino \r\nmachine and sweet snacks + hammam shower with chromotherapy</p>"
+            }
+        }
+    ]
+}

@@ -1,0 +1,276 @@
+{
+    "options": {
+        "hideCollection": true
+    },
+    "sections": [
+        {
+            "layout": "default",
+            "tag": "section",
+            "class": [
+                "intro-section"
+            ],
+            "items": [
+                {
+                    "layout": "hero",
+                    "tag": "div",
+                    "column": "col-12 col-sm-6 col-lg-4",
+                    "title": {
+                        "tag": "h1",
+                        "class": "text-white text-center mb-2",
+                        "content": "Venezia"
+                    },
+                    "body": {
+                        "class": "h5 text-center text-white text-uppercase",
+                        "html": "<p>DOUBLE TWIN DELUXE</p>"
+                    },
+                    "image": {
+                        "filename": "venezia_01.jpg",
+                        "description": "Venezia | Double Deluxe Room",
+                        "class": "patina-1"
+                    },
+                    "book_row": true
+                }
+            ]
+        },
+        {
+            "layout": "container",
+            "tag": "section",
+            "class": [
+                "description-section bg-white  py-3 py-sm-5"
+            ],
+            "items": [
+                {
+                    "layout": "default",
+                    "tag": "div",
+                    "column": "col-12 col-sm-6",
+                    "title": {
+                        "tag": "h2",
+                        "class": "h2 text-center text-gray-5 mb-3 mb-md-4",
+                        "content": "Buttery Monochrome."
+                    },
+                    "body": {
+                        "class": "text-center text-gray-5",
+                        "html": "<p>The warmth of this space englobes you immediately with its caramel hues offset by delicate hints of gold and brass. Velvety and shiny, this space reflects off itself with exquisitely designed mirrors and lights. A delightfully luxe environment awaits you, accented with hints of rust colours.</p>"
+                    }
+                }
+            ]
+        },
+        {
+            "layout": "grid1",
+            "tag": "section",
+            "class": [
+                "photo-section bg-white _d-none _d-sm-block"
+            ],
+            "items": [
+                {
+                    "filename": "venezia_02.jpg",
+                    "description": "Venezia | Double Deluxe Room",
+                    "class": "full-height"
+                },
+                {
+                    "filename": "venezia_03.jpg",
+                    "description": "Venezia | Double Deluxe Room",
+                    "class": "pb-gutter half-height"
+                },
+                {
+                    "filename": "venezia_04.jpg",
+                    "description": "Venezia | Double Deluxe Room",
+                    "class": "pb-gutter half-height"
+                }
+            ]
+        },
+        {
+            "layout": "features",
+            "tag": "section",
+            "class": [
+                "features-section bg-white "
+            ],
+            "items": [
+                {
+                    "title": "Guests",
+                    "html": "<p>2 Adults + 1 Child</p>"
+                },
+                {
+                    "title": "Room Size",
+                    "html": "<p>26sqm</p>"
+                },
+                {
+                    "title": "Always Free",
+                    "html": "<p>Drinks, Snacks, Wi-Fi</p>"
+                },
+                {
+                    "title": "Plus",
+                    "html": "<p>Wellness Shower and Hammam complete with LED lights for chromotherapy</p>"
+                }
+            ]
+        },
+        {
+            "layout": "grid5",
+            "tag": "section",
+            "class": [
+                "photo-section bg-white py-gutter _d-none _d-sm-block"
+            ],
+            "items": [
+                {
+                    "filename": "venezia_05.jpg",
+                    "description": "Venezia | Double Deluxe Room"
+                },
+                {
+                    "filename": "venezia_06.jpg",
+                    "description": "Venezia | Double Deluxe Room"
+                }
+            ]
+        },
+        {
+            "layout": "grid3",
+            "tag": "section",
+            "class": [
+                "photo-section bg-white py-gutter _d-none _d-sm-block"
+            ],
+            "items": [
+                {
+                    "filename": "venezia_07.jpg",
+                    "description": "Venezia | Double Deluxe Room"
+                },
+                {
+                    "html": "This bathroom for two has bold tones, beautiful lines and beautifully plump lights with a roomy shower featuring chronotherapy and hammam functions."
+                },
+                {
+                    "filename": "venezia_08.jpg",
+                    "description": "Venezia | Double Deluxe Room"
+                }
+            ]
+        },
+        {
+            "layout": "default",
+            "tag": "section",
+            "class": [
+                "planimetry-section bg-white py-3"
+            ],
+            "items": [
+                {
+                    "layout": "default",
+                    "tag": "div",
+                    "column": "col-12",
+                    "cta": {
+                        "label": "Floor plan",
+                        "href": "/planimetrie/Venezia Deluxe-Room-Floor-Plan.jpg",
+                        "class": "text-center",
+                        "target": "_blank"
+                    }
+                }
+            ]
+        },
+        {
+            "layout": "furnitures",
+            "tag": "section",
+            "class": [
+                "furniture-section bg-white  py-2 py-sm-5"
+            ],
+            "title": "In this room",
+            "items_class": "d-flex p-1 p-sm-2 p-xl-3 flex-sm-column align-items-center justify-content-sm-center",
+            "img_class": "pr-2  pr-sm-0 pb-sm-1",
+            "p_class": "text-sm-center mb-0",
+            "items": [
+                {
+                    "id": "1",
+                    "filename": "furniture_n04_05.svg",
+                    "description": "Marie Michielssen<br>Earth Table Lamps<br>(2020)"
+                },
+                {
+                    "id": "2",
+                    "filename": "furniture_n04_06.svg",
+                    "description": "A.Castiglioni/P.Manzù<br>Suspension Parentesi<br>(1971) "
+                },
+                {
+                    "id": "3",
+                    "filename": "furniture_n04_07.svg",
+                    "description": "Jacques Adnet<br>Wall Mirror<br>(1950)"
+                },
+                {
+                    "id": "4",
+                    "filename": "furniture_n04_08.svg",
+                    "description": "Mathieu Matégot<br>Coat Rack<br>(1956)"
+                },
+                {
+                    "id": "5",
+                    "filename": "furniture_n04_09.svg",
+                    "description": "Renzo Serafini<br>Wall Lamp<br>Sole"
+                },
+                {
+                    "id": "6",
+                    "filename": "furniture_n04_10.svg",
+                    "description": "Saggia & Sommella<br>Kushi Suspension<br>(2015) "
+                }
+            ]
+        },
+        {
+            "layout": "art",
+            "class": [
+                "py-3"
+            ],
+            "tag": "section",
+            "title": {
+                "tag": "h2",
+                "class": "text-gray-5 mb-2",
+                "html": "<em>Antique family heirloom prints</em>"
+            },
+            "image": {
+                "filename": "venezia_09.jpg",
+                "description": "Antique family heirloom prints",
+                "class": ""
+            }
+        },
+        {
+            "layout": "amenities",
+            "class": [
+                "amenities-section bg-white  py-2 py-sm-5"
+            ],
+            "tag": "section",
+            "title": "Room features and amenities",
+            "items1": [
+                "Queen (180cm)/twin size beds",
+                "Single sofa bed",
+                "Non-Allergenic Simmons mattress and pillows",
+                "Flat iron/ironing board",
+                "50’’ LCD TV with SKY sports and movie channels",
+                "Direct telephone line",
+                "Laptop safe",
+                "Walk-in wardrobe"
+            ],
+            "items2": [
+                "Free Wi-Fi",
+                "Individual air-conditioning and heating control",
+                "Hammam shower with chromotherapy",
+                "Diptyque toiletry amenities",
+                "Slippers",
+                "Bathrobes",
+                "Hairdryer",
+                "Heated towel radiator"
+            ],
+            "body": {
+                "class": "text-gray-5 text-center",
+                "html": "<p>In-room complimentary refreshment tray with a kettle, a variety of tea bags and biscuits</p>\r\n<p>Free use of the shared kitchenette with sweet snacks, Nespresso coffee/cappuccino machine, fridge that is always fully stocked with soft drinks </p>"
+            }
+        },
+        {
+            "layout": "room-list",
+            "class": [
+                "room-list-section bg-white py-2"
+            ],
+            "tag": "section",
+            "title": "Looking for something else?",
+            "body": "Try another room"
+        }
+    ],
+    "title": "Our Rooms | Venezia | Crossing Manzoni",
+    "meta": {
+        "image": "crossing_manzoni_venezia.jpg",
+        "image_width": 1200,
+        "image_height": 627,
+        "description": "Buttery Monochrome. The warmth of this space englobes you immediately with its caramel hues offset by delicate hints of gold and brass. Velvety and shiny, this space reflects off itself with exquisitely designed mirrors and lights. A delightfully luxe environment awaits you, accented with hints of rust colours.",
+        "og:title": "Our Rooms | Venezia | Crossing Manzoni",
+        "og:image": "crossing_manzoni_venezia.jpg",
+        "og:description": "Buttery Monochrome. The warmth of this space englobes you immediately with its caramel hues offset by delicate hints of gold and brass. Velvety and shiny, this space reflects off itself with exquisitely designed mirrors and lights. A delightfully luxe environment awaits you, accented with hints of rust colours."
+    }
+}

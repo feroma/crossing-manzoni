@@ -1,0 +1,40 @@
+{
+    "it": [
+        "/it",
+        "/it/location",
+        "/it/la-nostra-milano-da-non-perdere",
+        "/it/team-e-servizi",
+        "/it/dicono-di-noi",
+        "/it/gallery",
+        "/it/contatti",
+        "/it/stampa",
+        "/it/privacy",
+        "/it/le-camere",
+        "/it/montenapoleone",
+        "/it/spiga",
+        "/it/venezia",
+        "/it/borgospesso",
+        "/it/manzoni",
+        "/it/bagutta",
+        "/it/chat-relax-area"
+    ],
+    "en": [
+        "/",
+        "/location",
+        "/our-milanese-favourites",
+        "/team-and-services",
+        "/about-us",
+        "/gallery",
+        "/contact-us",
+        "/press",
+        "/privacy",
+        "/rooms",
+        "/montenapoleone",
+        "/spiga",
+        "/venezia",
+        "/borgospesso",
+        "/manzoni",
+        "/bagutta",
+        "/chat-relax-area"
+    ]
+}

@@ -1,0 +1,271 @@
+{
+    "options": {
+        "hideCollection": true
+    },
+    "sections": [
+        {
+            "layout": "default",
+            "tag": "section",
+            "class": [
+                "intro-section"
+            ],
+            "items": [
+                {
+                    "layout": "hero",
+                    "tag": "div",
+                    "column": "col-12 col-sm-6 col-lg-4",
+                    "title": {
+                        "tag": "h1",
+                        "class": "text-white text-center mb-2",
+                        "content": "Spiga"
+                    },
+                    "body": {
+                        "class": "h5 text-center text-white text-uppercase",
+                        "html": "<p>DOUBLE TWIN DELUXE</p>"
+                    },
+                    "image": {
+                        "filename": "spiga_00.jpg",
+                        "description": "Spiga | Double Deluxe Room",
+                        "class": "patina-1"
+                    },
+                    "book_row": true
+                }
+            ]
+        },
+        {
+            "layout": "container",
+            "tag": "section",
+            "class": [
+                "description-section bg-white  py-3 py-sm-5"
+            ],
+            "items": [
+                {
+                    "layout": "default",
+                    "tag": "div",
+                    "column": "col-12 col-sm-6",
+                    "title": {
+                        "tag": "h2",
+                        "class": "h2 text-center text-gray-5 mb-3 mb-md-4",
+                        "content": "Intensely Plush."
+                    },
+                    "body": {
+                        "class": "text-center text-gray-5",
+                        "html": "<p>Chalky grey meets rich earthy brown in an amalgam of textures, illumination, umbrae and mediums. Spiga is a room to take in one surface at a time. The wallpaper is a woven fabric which runs around the wall like a faux crown moulding that has slipped down to rest above the doorframe. </p>"
+                    }
+                }
+            ]
+        },
+        {
+            "layout": "grid4",
+            "tag": "section",
+            "class": [
+                "photo-section bg-white _d-none _d-sm-block"
+            ],
+            "items": [
+                {
+                    "filename": "spiga_02.jpg",
+                    "description": "Spiga | Double Deluxe Room",
+                    "class": "full-height"
+                },
+                {
+                    "filename": "spiga_03.jpg",
+                    "description": "Spiga | Double Deluxe Room",
+                    "class": "full-height"
+                }
+            ]
+        },
+        {
+            "layout": "features",
+            "tag": "section",
+            "class": [
+                "features-section bg-white "
+            ],
+            "items": [
+                {
+                    "title": "Guests",
+                    "html": "<p>2 Adults + 1 Child</p>"
+                },
+                {
+                    "title": "Room Size",
+                    "html": "<p>22sqm</p>"
+                },
+                {
+                    "title": "Always Free",
+                    "html": "<p>Drinks, Snacks, Wi-Fi</p>"
+                },
+                {
+                    "title": "Plus",
+                    "html": "<p>Wellness Shower and Hammam complete with LED lights for chromotherapy</p>"
+                }
+            ]
+        },
+        {
+            "layout": "grid4",
+            "tag": "section",
+            "class": [
+                "photo-section bg-white py-gutter _d-none _d-sm-block"
+            ],
+            "items": [
+                {
+                    "filename": "spiga_04.jpg",
+                    "description": "Spiga | Double Deluxe Room"
+                },
+                {
+                    "filename": "spiga_05.jpg",
+                    "description": "Spiga | Double Deluxe Room"
+                }
+            ]
+        },
+        {
+            "layout": "grid3",
+            "tag": "section",
+            "class": [
+                "photo-section bg-white py-gutter _d-none _d-sm-block"
+            ],
+            "items": [
+                {
+                    "filename": "spiga_06.jpg",
+                    "description": "Spiga | Double Deluxe Room"
+                },
+                {
+                    "html": "The trimmings are effortlessly chic and are complimented perfectly by the \r\n\t\t\tbathroom with its ethereal creamy tones and natural stone. Comfort is key and this bathroom includes a hammam shower with chromotherapy."
+                },
+                {
+                    "filename": "spiga_07.jpg",
+                    "description": "Spiga | Double Deluxe Room"
+                }
+            ]
+        },
+        {
+            "layout": "default",
+            "tag": "section",
+            "class": [
+                "planimetry-section bg-white py-3"
+            ],
+            "items": [
+                {
+                    "layout": "default",
+                    "tag": "div",
+                    "column": "col-12",
+                    "cta": {
+                        "label": "Floor plan",
+                        "href": "/planimetrie/Spiga Deluxe Room - Floor Plan.jpg",
+                        "class": "text-center",
+                        "target": "_blank"
+                    }
+                }
+            ]
+        },
+        {
+            "layout": "furnitures",
+            "tag": "section",
+            "class": [
+                "furniture-section bg-white  py-2 py-sm-5"
+            ],
+            "title": "In this room",
+            "items_class": "d-flex p-1 p-sm-2 p-xl-3 flex-sm-column align-items-center justify-content-sm-center",
+            "img_class": "pr-2  pr-sm-0 pb-sm-1",
+            "p_class": "text-sm-center mb-0",
+            "items": [
+                {
+                    "id": "1",
+                    "filename": "furniture2_06.svg",
+                    "description": "Lars Tornøe<br>Kizu Table Lamps<br>(2015)"
+                },
+                {
+                    "id": "2",
+                    "filename": "furniture2_03.svg",
+                    "description": "Molto Luce<br>Anio W Wall Lamps <br>(2020) "
+                },
+                {
+                    "id": "3",
+                    "filename": "furniture2_01.svg",
+                    "description": "Wooden sofa bed made to measure and upholstered in<br>Colefax and Fowler velvet<br>(since 1930)"
+                },
+                {
+                    "id": "4",
+                    "filename": "furniture2_04.svg",
+                    "description": "Hvidt & Mølgaard <br>Tripod HM8 Floor Lamp<br>(1953)"
+                },
+                {
+                    "id": "5",
+                    "filename": "furniture2_05.svg",
+                    "description": "House Doctor<br>Stool in woven rattan and iron"
+                },
+                {
+                    "id": "6",
+                    "filename": "furniture2_02.svg",
+                    "description": "Esben Klint <br>EK61 Opal Pendant <br>(Designed in 1961)"
+                }
+            ]
+        },
+        {
+            "layout": "art",
+            "class": [
+                "py-3"
+            ],
+            "tag": "section",
+            "title": {
+                "tag": "h2",
+                "class": "text-gray-5 mb-2",
+                "html": "<em>Florally Radiant</em>"
+            },
+            "image": {
+                "filename": "spiga_08.jpg",
+                "description": "Florally Radiant",
+                "class": ""
+            }
+        },
+        {
+            "layout": "amenities",
+            "class": [
+                "amenities-section bg-white  py-2 py-sm-5"
+            ],
+            "tag": "section",
+            "title": "Room features and amenities",
+            "items1": [
+                "Queen (180cm)/twin size beds",
+                "Single sofa bed",
+                "Non-Allergenic Simmons mattress and pillows",
+                "Flat iron/ironing board",
+                "50’’ LCD TV with SKY sports and movie channels",
+                "Direct telephone line",
+                "Laptop safe",
+                "Desk work space"
+            ],
+            "items2": [
+                "Free Wi-Fi",
+                "Individual air-conditioning and heating control",
+                "Hammam shower with chromotherapy",
+                "Diptyque toiletry amenities",
+                "Slippers",
+                "Bathrobes",
+                "Hairdryer",
+                "Heated towel radiator"
+            ],
+            "body": {
+                "class": "text-gray-5 text-center",
+                "html": "<p>In-room complimentary refreshment tray with a kettle, a variety of tea bags and biscuits</p>\r\n<p>Free use of the shared kitchenette with sweet snacks, Nespresso coffee/cappuccino machine, fridge that is always fully stocked with soft drinks \r\n</p>"
+            }
+        },
+        {
+            "layout": "room-list",
+            "class": [
+                "room-list-section bg-white py-2"
+            ],
+            "tag": "section",
+            "title": "Looking for something else?",
+            "body": "Try another room"
+        }
+    ],
+    "title": "Our Rooms | Spiga | Crossing Manzoni",
+    "meta": {
+        "image": "crossing_manzoni_spiga.jpg",
+        "image_width": 1200,
+        "image_height": 627,
+        "description": "Chalky grey meets rich earthy brown in an amalgam of textures, illumination, umbrae and mediums. Spiga is a room to take in one surface at a time. The wallpaper is a woven fabric which runs around the wall like a faux crown moulding that has slipped down to rest above the doorframe. ",
+        "og:title": "Our Rooms | Spiga | Crossing Manzoni",
+        "og:image": "crossing_manzoni_spiga.jpg",
+        "og:description": "Chalky grey meets rich earthy brown in an amalgam of textures, illumination, umbrae and mediums. Spiga is a room to take in one surface at a time. The wallpaper is a woven fabric which runs around the wall like a faux crown moulding that has slipped down to rest above the doorframe. "
+    }
+}

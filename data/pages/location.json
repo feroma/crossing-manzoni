@@ -1,0 +1,200 @@
+{
+    "sections": [
+        {
+            "layout": "default",
+            "tag": "section",
+            "class": [
+                "intro-section"
+            ],
+            "items": [
+                {
+                    "layout": "hero",
+                    "tag": "div",
+                    "column": "col-12 col-sm-6 col-lg-4",
+                    "title": {
+                        "tag": "h1",
+                        "class": "text-white text-center mb-0",
+                        "content": "Dive into Milano, we’re slap bang in the middle."
+                    },
+                    "body": {
+                        "class": "text-white text-center",
+                        "html": ""
+                    },
+                    "image": {
+                        "filename": "dove-siamo.jpg",
+                        "description": "",
+                        "class": "patina-1"
+                    },
+                    "class": [
+                        "mobile-bottom-arrow"
+                    ]
+                }
+            ]
+        },
+        {
+            "layout": "default",
+            "tag": "section",
+            "class": [
+                "description-section bg-white  py-3 _py-sm-5"
+            ],
+            "items": [
+                {
+                    "layout": "default",
+                    "tag": "div",
+                    "column": "col-12 col-sm-6",
+                    "title": {
+                        "tag": "h2",
+                        "class": "h2 text-center text-gray-5 mb-3 mb-md-4",
+                        "content": "Betwixt Fashion and Heritage."
+                    },
+                    "body": {
+                        "class": "text-center text-gray-5",
+                        "html": "<p>Crossing Manzoni is housed within a dreamy antique palazzo with all the \r\nshopping you could hope for on the one side and the best sites, restaurants and local hangouts just down the street. <br><br>\r\nTravellers in search of history, architecture and art can take a stroll and visit all the iconic spots on foot. \r\nFor those hoping to update their wardrobe, look no further than the Quadrilatero della Moda.</p>"
+                    }
+                }
+            ]
+        },
+        {
+            "layout": "map",
+            "tag": "section",
+            "class": [
+                "photo-section bg-white d-none d-sm-block"
+            ],
+            "image": {
+                "filename": "mappa.jpg",
+                "description": "Milano is a well-connected little city, see options on how to get to us below."
+            }
+        },
+        {
+            "layout": "gallery1",
+            "tag": "section",
+            "class": [
+                "gallery-section bg-gray-6 d-sm-none pt-3 mb-3"
+            ],
+            "title": "On the map",
+            "items": [
+                {
+                    "filename": "mappa.jpg",
+                    "description": "Milano is a well-connected little city, see options on how to get to us below.",
+                    "class": "gal-height"
+                }
+            ]
+        },
+        {
+            "layout": "default",
+            "tag": "section",
+            "title": {
+                "tag": "h2",
+                "class": "text-gray-5 text-center mb-2",
+                "content": "Milano is a well-connected little city, see options on how to get to us below."
+            },
+            "class": [
+                "where-section bg-white py-3 _py-lg-5"
+            ],
+            "items": [
+                {
+                    "layout": "default",
+                    "tag": "div",
+                    "column": "col-12 col-sm-6",
+                    "title": {
+                        "tag": "h2",
+                        "class": "h2 text-center text-gray-5 mb-3 mb-md-4",
+                        "content": "Milano is a well-connected little city, see options on how to get to us below."
+                    },
+                    "body": {
+                        "class": "text-center text-gray-5",
+                        "html": ""
+                    }
+                },
+                {
+                    "layout": "accordion",
+                    "items": [
+                        {
+                            "title": "By flight",
+                            "icon": "icons/where_icon_1.svg",
+                            "open": false,
+                            "content": [
+                                {
+                                    "layout": "default",
+                                    "tag": "div",
+                                    "column": "col-12",
+                                    "title": {
+                                        "tag": "h2",
+                                        "class": "h3 text-gray-5 mb-3 mb-md-4",
+                                        "content": ""
+                                    },
+                                    "body": {
+                                        "class": "text-gray-5",
+                                        "html": "<p><strong>Milan’s Malpensa Airport</strong> is 50 km from the city center. To get to Crossing Manzoni your options include:</p>\r\n<ul>\r\n<li><strong>Car with private driver</strong><br>We can book this service for you if you send us the request in advance of your arrival.</li>\r\n<li><strong>Taxi</strong><br>There is a fixed rate of 110.00 euros – travel time: 45 minutes to 1 hour.</li>\r\n<li><strong>Public Transport</strong><br>There is an airport train called Malpensa Express\r\n that runs from the airport to Milan’s central station. It departs every 30 minutes from 5:43 to 22:43 and is 13 euros per person (travel time 55 minutes).<br> \r\n Then take the yellow metro line to San Donato and get off at Montenapoleone station, \r\nwhich comes out 300 meters from Crossing Manzoni. Metro tickets are 2.20 euros each.</li>\r\n</ul><p><strong>Milan’s Linate Airport</strong> is 8km away from the city center. To get to Crossing Manzoni your options include:</p>\r\n<ul>\r\n<li><strong>Car with private driver</strong><br>We can book this service for you if you send us the request in advance of your arrival.</li>\r\n<li><strong>Taxi</strong><br>The price is 30/40 euros – travel time: 20 to 30 minutes.</li>\r\n<li><strong>Public Transport</strong><br>Take the blue metro line to San Babila and get off in San Babila station, \r\nwhich comes out 600 meters from Crossing Manzoni. Metro tickets are 2.20 euros each.</li>\r\n</ul><p><strong>Bergamo’s Orio al Serio Airport</strong> is 50km away from Milan’s city center. To get to Crossing Manzoni your options include:</p>\r\n<ul>\r\n<li><strong>Car with private driver</strong><br>We can book this service for you if you send us the request in advance of your arrival.</li>\r\n<li><strong>Taxi</strong><br>The price is 122 euros – travel time: 50 to 70 minutes.</li>\r\n<li><strong>Public Transport</strong><br>Bus to Milan’s Central Station (should be around 10 euros) then take the yellow metro line to San Donato and get off at \r\nMontenapoleone station which comes out 300 meters from Crossing Manzoni. Metro tickets are 2.20 euros each.</li>\r\n</ul>"
+                                    }
+                                }
+                            ]
+                        },
+                        {
+                            "title": "By train",
+                            "icon": "icons/where_icon_2.svg",
+                            "open": false,
+                            "content": [
+                                {
+                                    "layout": "default",
+                                    "tag": "div",
+                                    "column": "col-12",
+                                    "title": {
+                                        "tag": "h2",
+                                        "class": "h3 text-gray-5 mb-3 mb-md-4",
+                                        "content": ""
+                                    },
+                                    "body": {
+                                        "class": "text-gray-5",
+                                        "html": "<p>How to get to Crossing Manzoni from Milan’s Central Station which is 2.5km away from Crossing Manzoni:</p>\r\n<ul>\r\n<li><strong>Car with private driver</strong><br>We can book this service for you if you send us the request in advance of your arrival.</li>\r\n<li><strong>Taxi</strong><br>The cost should be between 15-20 euros.</li>\r\n<li><strong>Public Transport</strong><br>Take the yellow metro line to San Donato and get off at Montenapoleone station, \r\nwhich comes out 300 meters from Crossing Manzoni. Metro tickets are 2.20 euros each.</li>\r\n</ul>"
+                                    }
+                                }
+                            ]
+                        },
+                        {
+                            "title": "By car",
+                            "icon": "icons/where_icon_3.svg",
+                            "open": false,
+                            "content": [
+                                {
+                                    "layout": "default",
+                                    "tag": "div",
+                                    "column": "col-12",
+                                    "title": {
+                                        "tag": "h2",
+                                        "class": "h3 text-gray-5 mb-3 mb-md-4",
+                                        "content": ""
+                                    },
+                                    "body": {
+                                        "class": "text-gray-5",
+                                        "html": "<p>Crossing Manzoni is located in a restricted area (Area C, active from 7:30 am to 7:30 pm – ticket is 7.50 euros). \r\nYou can reach our property by car but you cannot park on the street. The nearest parking is <strong>“Parcheggio Piazza Meda Duomo”</strong>\r\n located in Piazza Meda and is located 150 meters from Crossing Manzoni. \r\nThe price per day is 35 euros.</p>"
+                                    }
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "layout": "default",
+            "tag": "section",
+            "class": [
+                "googlemaps-section bg-white py-3"
+            ],
+            "items": [
+                {
+                    "layout": "default",
+                    "tag": "div",
+                    "column": "col-12",
+                    "cta": {
+                        "label": "Open Google Map",
+                        "href": "https://www.google.com/maps/place/Via+Gerolamo+Morone,+6,+20121+Milano+MI/@45.4683436,9.1924316,17z/data=!3m1!4b1!4m6!3m5!1s0x4786c6b1ea692f47:0x56f70fe97b711acb!8m2!3d45.4683436!4d9.1924316!16s%2Fg%2F11c3q4klvl?entry=ttu",
+                        "class": "text-center",
+                        "target": "_blank"
+                    }
+                }
+            ]
+        }
+    ]
+}

@@ -70,7 +70,7 @@ export default {
     }
   },
   head(){
-    return this.thisMetas
+    return Object.assign({ htmlAttrs: { lang: this.currentLang || 'en' } }, this.thisMetas)
 
   },
   watch: {

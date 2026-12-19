@@ -1,0 +1,298 @@
+{
+    "tree": [
+        {
+            "id": "rc1",
+            "tid": "rc2",
+            "label": "Le Camere",
+            "lang": "it",
+            "desc": "",
+            "image": "",
+            "child": [
+                {
+                    "slug": "/it/le-camere",
+                    "id": "rm1",
+                    "tid": "rm2",
+                    "label": "Tutte le Camere",
+                    "lang": "it",
+                    "cat": "rc1",
+                    "type": "rooms"
+                }
+            ]
+        },
+        {
+            "id": "rc2",
+            "tid": "rc1",
+            "label": "Rooms",
+            "lang": "en",
+            "desc": "",
+            "image": "",
+            "child": [
+                {
+                    "slug": "/rooms",
+                    "id": "rm2",
+                    "tid": "rm1",
+                    "label": "View all",
+                    "lang": "en",
+                    "cat": "rc2",
+                    "type": "rooms"
+                }
+            ]
+        },
+        {
+            "id": "rc7",
+            "tid": "rc8",
+            "label": "Matrimoniale Twin Deluxe",
+            "lang": "it",
+            "desc": "2 Adulti + 1 Baby",
+            "image": "double_twin_deluxe.jpg",
+            "child": [
+                {
+                    "slug": "/it/montenapoleone",
+                    "id": "rm11",
+                    "tid": "rm12",
+                    "label": "Montenapoleone",
+                    "lang": "it",
+                    "cat": "rc7",
+                    "thumb": {
+                        "class": "patina-1",
+                        "filename": "thumb_montenapoleone.jpg",
+                        "description": "Montenapoleone"
+                    },
+                    "type": "rooms"
+                },
+                {
+                    "slug": "/it/spiga",
+                    "id": "rm13",
+                    "tid": "rm14",
+                    "label": "Spiga",
+                    "lang": "it",
+                    "cat": "rc7",
+                    "thumb": {
+                        "class": "patina-1",
+                        "filename": "thumb_spiga.jpg",
+                        "description": "Spiga"
+                    },
+                    "type": "rooms"
+                },
+                {
+                    "slug": "/it/venezia",
+                    "id": "rm15",
+                    "tid": "rm16",
+                    "label": "Venezia",
+                    "lang": "it",
+                    "cat": "rc7",
+                    "thumb": {
+                        "class": "patina-1",
+                        "filename": "thumb_venezia.jpg",
+                        "description": "Venezia"
+                    },
+                    "type": "rooms"
+                }
+            ]
+        },
+        {
+            "id": "rc8",
+            "tid": "rc7",
+            "label": "Double Twin Deluxe",
+            "lang": "en",
+            "desc": "2 Adults + 1 Child",
+            "image": "double_twin_deluxe.jpg",
+            "child": [
+                {
+                    "slug": "/montenapoleone",
+                    "id": "rm12",
+                    "tid": "rm11",
+                    "label": "Montenapoleone",
+                    "lang": "en",
+                    "cat": "rc8",
+                    "thumb": {
+                        "class": "patina-1",
+                        "filename": "thumb_montenapoleone.jpg",
+                        "description": "Montenapoleone"
+                    },
+                    "type": "rooms"
+                },
+                {
+                    "slug": "/spiga",
+                    "id": "rm14",
+                    "tid": "rm13",
+                    "label": "Spiga",
+                    "lang": "en",
+                    "cat": "rc8",
+                    "thumb": {
+                        "class": "patina-1",
+                        "filename": "thumb_spiga.jpg",
+                        "description": "Spiga"
+                    },
+                    "type": "rooms"
+                },
+                {
+                    "slug": "/venezia",
+                    "id": "rm16",
+                    "tid": "rm15",
+                    "label": "Venezia",
+                    "lang": "en",
+                    "cat": "rc8",
+                    "thumb": {
+                        "class": "patina-1",
+                        "filename": "thumb_venezia.jpg",
+                        "description": "Venezia"
+                    },
+                    "type": "rooms"
+                }
+            ]
+        },
+        {
+            "id": "rc5",
+            "tid": "rc6",
+            "label": "Matrimoniale Superior",
+            "lang": "it",
+            "desc": "2 Adulti + 1 Cot",
+            "image": "double_superior.jpg",
+            "child": [
+                {
+                    "slug": "/it/borgospesso",
+                    "id": "rm7",
+                    "tid": "rm8",
+                    "label": "Borgospesso",
+                    "lang": "it",
+                    "cat": "rc5",
+                    "thumb": {
+                        "class": "patina-1",
+                        "filename": "thumb_borgospesso.jpg",
+                        "description": "Borgospesso"
+                    },
+                    "type": "rooms"
+                },
+                {
+                    "slug": "/it/manzoni",
+                    "id": "rm5",
+                    "tid": "rm6",
+                    "label": "Manzoni",
+                    "lang": "it",
+                    "cat": "rc5",
+                    "thumb": {
+                        "class": "patina-1",
+                        "filename": "thumb_manzoni.jpg",
+                        "description": "Manzoni"
+                    },
+                    "type": "rooms"
+                },
+                {
+                    "slug": "/it/bagutta",
+                    "id": "rm9",
+                    "tid": "rm10",
+                    "label": "Bagutta",
+                    "lang": "it",
+                    "cat": "rc5",
+                    "thumb": {
+                        "class": "patina-1",
+                        "filename": "thumb_bagutta.jpg",
+                        "description": "Bagutta"
+                    },
+                    "type": "rooms"
+                }
+            ]
+        },
+        {
+            "id": "rc6",
+            "tid": "rc5",
+            "label": "Double Superior",
+            "lang": "en",
+            "desc": "2 Adults + 1 Cot",
+            "image": "double_superior.jpg",
+            "child": [
+                {
+                    "slug": "/borgospesso",
+                    "id": "rm8",
+                    "tid": "rm7",
+                    "label": "Borgospesso",
+                    "lang": "en",
+                    "cat": "rc6",
+                    "thumb": {
+                        "class": "patina-1",
+                        "filename": "thumb_borgospesso.jpg",
+                        "description": "Borgospesso"
+                    },
+                    "type": "rooms"
+                },
+                {
+                    "slug": "/manzoni",
+                    "id": "rm6",
+                    "tid": "rm5",
+                    "label": "Manzoni",
+                    "lang": "en",
+                    "cat": "rc6",
+                    "thumb": {
+                        "class": "patina-1",
+                        "filename": "thumb_manzoni.jpg",
+                        "description": "Manzoni"
+                    },
+                    "type": "rooms"
+                },
+                {
+                    "slug": "/bagutta",
+                    "id": "rm10",
+                    "tid": "rm9",
+                    "label": "Bagutta",
+                    "lang": "en",
+                    "cat": "rc6",
+                    "thumb": {
+                        "class": "patina-1",
+                        "filename": "thumb_bagutta.jpg",
+                        "description": "Bagutta"
+                    },
+                    "type": "rooms"
+                }
+            ]
+        },
+        {
+            "id": "rc3",
+            "tid": "rc4",
+            "label": "Aree Comuni",
+            "lang": "it",
+            "desc": "",
+            "image": "chat_relax.jpg",
+            "child": [
+                {
+                    "slug": "/it/chat-relax-area",
+                    "id": "rm3",
+                    "tid": "rm4",
+                    "label": "Chat & Relax Area",
+                    "lang": "it",
+                    "cat": "rc3",
+                    "thumb": {
+                        "class": "patina-1",
+                        "filename": "thumb_relax.jpg",
+                        "description": "Chat & Relax Area"
+                    },
+                    "type": "rooms"
+                }
+            ]
+        },
+        {
+            "id": "rc4",
+            "tid": "rc3",
+            "label": "Guest Areas",
+            "lang": "en",
+            "desc": "",
+            "image": "chat_relax.jpg",
+            "child": [
+                {
+                    "slug": "/chat-relax-area",
+                    "id": "rm4",
+                    "tid": "rm3",
+                    "label": "Chat & Relax Area",
+                    "lang": "en",
+                    "cat": "rc4",
+                    "thumb": {
+                        "class": "patina-1",
+                        "filename": "thumb_relax.jpg",
+                        "description": "Chat & Relax Area"
+                    },
+                    "type": "rooms"
+                }
+            ]
+        }
+    ]
+}

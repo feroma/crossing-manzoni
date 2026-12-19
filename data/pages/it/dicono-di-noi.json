@@ -1,0 +1,263 @@
+{
+    "sections": [
+        {
+            "layout": "default",
+            "tag": "section",
+            "class": [
+                "intro-section"
+            ],
+            "items": [
+                {
+                    "layout": "hero",
+                    "tag": "div",
+                    "column": "col-12 col-sm-6 col-lg-4",
+                    "title": {
+                        "tag": "h1",
+                        "class": "text-white text-center mb-0",
+                        "content": "Cosa dicono di noi…"
+                    },
+                    "body": {
+                        "class": "text-white text-center",
+                        "html": ""
+                    },
+                    "image": {
+                        "filename": "dicono-di-noi.jpg",
+                        "description": "",
+                        "class": "patina-1"
+                    },
+                    "class": [
+                        "mobile-bottom-arrow"
+                    ]
+                }
+            ]
+        },
+        {
+            "layout": "carousel",
+            "tag": "section",
+            "class": [
+                "review-section",
+                "py-2",
+                "py-lg-5"
+            ],
+            "titleBlock": {
+                "layout": "bordered-title",
+                "title": {
+                    "tag": "h3",
+                    "content": "LA PAROLA AI NOSTRI STIMATI OSPITI",
+                    "class": "h4 text-uppercase text-brick-light mb-0"
+                },
+                "class": "mt-3 mb-2"
+            },
+            "items": [
+                {
+                    "layout": "review",
+                    "author": "Pierluigi",
+                    "body": "Posizione fantastica. Struttura stupenda. Staff spettacolare",
+                    "class": "py-3"
+                },
+                {
+                    "layout": "review",
+                    "author": "Emanuela",
+                    "body": "Location perfetta, in pieno centro ma lontano dal frastuono. ……. Tanto gusto e raffinatezza, stanza comoda ed ampia ed ogni dettaglio estremamente curato. Personale molto disponibile (mi hanno risolto un piccolo inconveniente con un abito)",
+                    "class": "py-3"
+                },
+                {
+                    "layout": "review",
+                    "author": "Marco",
+                    "body": "Ho trovato tutto perfetto, dal gusto per l'arredamento, alla gentilezza dello staff e alla \r\nposizione. Complimenti a tutti!",
+                    "class": "py-3"
+                }
+            ]
+        },
+        {
+            "layout": "container",
+            "tag": "section",
+            "class": [
+                "intro-section"
+            ],
+            "items": [
+                {
+                    "layout": "bordered-title",
+                    "title": {
+                        "tag": "h3",
+                        "content": "COSA DICONO “GLI ESPERTI” DELLA CROSSING COLLECTION",
+                        "class": "h4 text-uppercase text-brick-light mb-0"
+                    },
+                    "class": "mt-3 mb-2"
+                },
+                {
+                    "layout": "ratings",
+                    "items": [
+                        {
+                            "title": "Tripadvisor",
+                            "body": "Eccellente",
+                            "image": {
+                                "id": "1",
+                                "filename": "tripadvisor-rating.svg",
+                                "description": "Tripadvisor Excellent 5 stars"
+                            }
+                        },
+                        {
+                            "title": "Booking",
+                            "body": "Eccezionale",
+                            "image": {
+                                "id": "2",
+                                "filename": "booking-rating.svg",
+                                "description": "Booking Exceptional 9.8"
+                            }
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "layout": "flex-grid",
+            "tag": "section",
+            "class": [
+                "press-logo-inner-section",
+                "py-3",
+                "pt-0"
+            ],
+            "items": [
+                {
+                    "layout": "simple-image",
+                    "filename": "/press_logo/The_Guardian.png",
+                    "description": "Vai alla pagina stampa",
+                    "class": "img-fluid",
+                    "link_class": "press-logo",
+                    "cta": {
+                        "href": "/it/stampa",
+                        "link": true
+                    }
+                },
+                {
+                    "layout": "simple-image",
+                    "filename": "/press_logo/ultratravel-Black_01.png",
+                    "description": "Vai alla pagina stampa",
+                    "class": "img-fluid",
+                    "link_class": "press-logo",
+                    "cta": {
+                        "href": "/it/stampa",
+                        "link": true
+                    }
+                },
+                {
+                    "layout": "simple-image",
+                    "filename": "/press_logo/departureslogo.png",
+                    "description": "Vai alla pagina stampa",
+                    "class": "img-fluid",
+                    "link_class": "press-logo",
+                    "cta": {
+                        "href": "/it/stampa",
+                        "link": true
+                    }
+                },
+                {
+                    "layout": "simple-image",
+                    "filename": "/press_logo/sophisticatedliving.png",
+                    "description": "Vai alla pagina stampa",
+                    "class": "img-fluid",
+                    "link_class": "press-logo",
+                    "cta": {
+                        "href": "/it/stampa",
+                        "link": true
+                    }
+                },
+                {
+                    "layout": "simple-image",
+                    "filename": "/press_logo/thenytimes_travel.png",
+                    "description": "Vai alla pagina stampa",
+                    "class": "img-fluid",
+                    "link_class": "press-logo",
+                    "cta": {
+                        "href": "/it/stampa",
+                        "link": true
+                    }
+                },
+                {
+                    "layout": "simple-image",
+                    "filename": "/press_logo/T-L_MASTER_LOGO.png",
+                    "description": "Vai alla pagina stampa",
+                    "class": "img-fluid",
+                    "link_class": "press-logo",
+                    "cta": {
+                        "href": "/it/stampa",
+                        "link": true
+                    }
+                },
+                {
+                    "layout": "simple-image",
+                    "filename": "/press_logo/The_Telegraph_logo.png",
+                    "description": "Vai alla pagina stampa",
+                    "class": "img-fluid",
+                    "link_class": "press-logo",
+                    "cta": {
+                        "href": "/it/stampa",
+                        "link": true
+                    }
+                },
+                {
+                    "layout": "simple-image",
+                    "filename": "/press_logo/louisvuitton.png",
+                    "description": "Vai alla pagina stampa",
+                    "class": "img-fluid",
+                    "link_class": "press-logo",
+                    "cta": {
+                        "href": "/it/stampa",
+                        "link": true
+                    }
+                },
+                {
+                    "layout": "simple-image",
+                    "filename": "/press_logo/ELLE.png",
+                    "description": "Vai alla pagina stampa",
+                    "class": "img-fluid",
+                    "link_class": "press-logo",
+                    "cta": {
+                        "href": "/it/stampa",
+                        "link": true
+                    }
+                },
+                {
+                    "layout": "simple-image",
+                    "filename": "/press_logo/TBAF_RVB.png",
+                    "description": "Vai alla pagina stampa",
+                    "class": "img-fluid",
+                    "link_class": "press-logo",
+                    "cta": {
+                        "href": "/it/stampa",
+                        "link": true
+                    }
+                },
+                {
+                    "layout": "simple-image",
+                    "filename": "/press_logo/national-geographic-traveler.png",
+                    "description": "Vai alla pagina stampa",
+                    "class": "img-fluid",
+                    "link_class": "press-logo",
+                    "cta": {
+                        "href": "/it/stampa",
+                        "link": true
+                    }
+                },
+                {
+                    "layout": "simple-image",
+                    "filename": "/press_logo/Conde_Nast_Traveler_logo.png",
+                    "description": "Vai alla pagina stampa",
+                    "class": "img-fluid",
+                    "link_class": "press-logo",
+                    "cta": {
+                        "href": "/it/stampa",
+                        "link": true
+                    }
+                }
+            ],
+            "cta": {
+                "label": "Leggete gli articoli qui",
+                "href": "/it/stampa",
+                "class": "text-center",
+                "link": true
+            }
+        }
+    ]
+}

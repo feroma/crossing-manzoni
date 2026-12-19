@@ -1,0 +1,200 @@
+{
+    "options": {
+        "hideCollection": true
+    },
+    "sections": [
+        {
+            "layout": "default",
+            "tag": "section",
+            "class": [
+                "intro-section"
+            ],
+            "items": [
+                {
+                    "layout": "hero",
+                    "tag": "div",
+                    "column": "col-12 col-sm-6 col-lg-4",
+                    "title": {
+                        "tag": "h1",
+                        "class": "text-white text-center mb-2",
+                        "content": "A common room"
+                    },
+                    "body": {
+                        "class": "h5 text-center text-white text-uppercase",
+                        "html": "<p>That’s anything but common</p>"
+                    },
+                    "image": {
+                        "filename": "chat_00.jpg",
+                        "description": "Chat & Relax Area",
+                        "class": "patina-1"
+                    },
+                    "book_row": true
+                }
+            ]
+        },
+        {
+            "layout": "container",
+            "tag": "section",
+            "class": [
+                "description-section bg-white  py-3 py-sm-5"
+            ],
+            "items": [
+                {
+                    "layout": "default",
+                    "tag": "div",
+                    "column": "col-12 col-sm-6",
+                    "title": {
+                        "tag": "h2",
+                        "class": "h2 text-center text-gray-5 mb-3 mb-md-4",
+                        "content": "Take your time, catch your breath, make yourself at home."
+                    },
+                    "body": {
+                        "class": "text-center text-gray-5",
+                        "html": "<p>The common room has a kitchenette masterfully disguised behind floor to ceiling cabinetry. \r\nThe lounge area and kitchenette facilities are complimentary and available to guests any time for a snack, a cold drink, a hot drink or a good strong coffee. </p>"
+                    }
+                }
+            ]
+        },
+        {
+            "layout": "grid1",
+            "tag": "section",
+            "class": [
+                "photo-section bg-white _d-none _d-sm-block"
+            ],
+            "items": [
+                {
+                    "filename": "chat_06.jpg",
+                    "description": "Chat and relax area",
+                    "class": "full-height"
+                },
+                {
+                    "filename": "chat_07.jpg",
+                    "description": "Chat and relax area",
+                    "class": "pb-gutter half-height"
+                },
+                {
+                    "filename": "chat_08.jpg",
+                    "description": "Chat and relax area",
+                    "class": "pt-sm-gutter half-height"
+                }
+            ]
+        },
+        {
+            "layout": "grid5",
+            "tag": "section",
+            "class": [
+                "photo-section bg-white py-sm-gutter _d-none _d-sm-block"
+            ],
+            "items": [
+                {
+                    "filename": "chat_02.jpg",
+                    "description": "Chat and relax area"
+                },
+                {
+                    "filename": "chat_05.jpg",
+                    "description": "Chat and relax area"
+                }
+            ]
+        },
+        {
+            "layout": "grid3",
+            "tag": "section",
+            "class": [
+                "photo-section bg-white py-sm-gutter _d-none _d-sm-block"
+            ],
+            "items": [
+                {
+                    "filename": "chat_01.jpg",
+                    "description": "Chat and relax area"
+                },
+                {
+                    "html": "A coffee break never felt so chic!",
+                    "class": "text-center"
+                },
+                {
+                    "filename": "chat_04.jpg",
+                    "description": "Chat and relax area"
+                }
+            ]
+        },
+        {
+            "layout": "furnitures",
+            "tag": "section",
+            "class": [
+                "furniture-section bg-white  py-2 py-sm-5"
+            ],
+            "title": "In this room",
+            "items_class": "d-flex p-1 p-sm-2 p-xl-3 flex-sm-column align-items-center justify-content-sm-center",
+            "img_class": "pr-2  pr-sm-0 pb-sm-1",
+            "p_class": "text-sm-center mb-0",
+            "items": [
+                {
+                    "id": "1",
+                    "filename": "furniture5_04.svg",
+                    "description": "Ferm LIVING<br>Rico Sofa and Pouf"
+                },
+                {
+                    "id": "2",
+                    "filename": "furniture5_06.svg",
+                    "description": "Vilhelm Lauritzen <br>VL38 Table Lamp <br>(1930s)"
+                },
+                {
+                    "id": "3",
+                    "filename": "furniture5_05.svg",
+                    "description": "Antonio Facco <br>Olo Coffee-Tables<br>(2020)"
+                },
+                {
+                    "id": "4",
+                    "filename": "furniture5_02.svg",
+                    "description": "Morten Gøttler <br>MG501 Paper cord Cuba Chair <br>(1997)"
+                },
+                {
+                    "id": "5",
+                    "filename": "furniture5_03.svg",
+                    "description": "Jean-Louis Frechin <br>Lampe Frechin<br>(2021)"
+                },
+                {
+                    "id": "6",
+                    "filename": "furniture5_01.svg",
+                    "description": "Vittoriano Viganò<br>VV Cinquanta Twin<br>Wall Lamp (1951)"
+                }
+            ]
+        },
+        {
+            "layout": "art",
+            "class": [
+                "py-3"
+            ],
+            "tag": "section",
+            "title": {
+                "tag": "h2",
+                "class": "text-gray-5 mb-2",
+                "html": "<em>Pensive, to a fault</em>"
+            },
+            "image": {
+                "filename": "chat_03.jpg",
+                "description": "Pensive, to a fault",
+                "class": ""
+            }
+        },
+        {
+            "layout": "room-list",
+            "class": [
+                "room-list-section bg-white py-2"
+            ],
+            "tag": "section",
+            "title": "Looking for something else?",
+            "body": "Try another room"
+        }
+    ],
+    "title": "Our Rooms | Chat Relax Area | Crossing Manzoni",
+    "meta": {
+        "image": "crossing_manzoni_relax_area.jpg",
+        "image_width": 1200,
+        "image_height": 627,
+        "description": "The common room has a kitchenette masterfully disguised behind floor to ceiling cabinetry. \r\nThe lounge area and kitchenette facilities are complimentary and available to guests any time for a snack, a cold drink, a hot drink or a good strong coffee. ",
+        "og:title": "Our Rooms | Chat Relax Area | Crossing Manzoni",
+        "og:image": "crossing_manzoni_relax_area.jpg",
+        "og:description": "The common room has a kitchenette masterfully disguised behind floor to ceiling cabinetry. \r\nThe lounge area and kitchenette facilities are complimentary and available to guests any time for a snack, a cold drink, a hot drink or a good strong coffee. "
+    }
+}

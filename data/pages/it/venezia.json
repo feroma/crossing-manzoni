@@ -1,0 +1,276 @@
+{
+    "options": {
+        "hideCollection": true
+    },
+    "sections": [
+        {
+            "layout": "default",
+            "tag": "section",
+            "class": [
+                "intro-section"
+            ],
+            "items": [
+                {
+                    "layout": "hero",
+                    "tag": "div",
+                    "column": "col-12 col-sm-6 col-lg-4",
+                    "title": {
+                        "tag": "h1",
+                        "class": "text-white text-center mb-2",
+                        "content": "Venezia"
+                    },
+                    "body": {
+                        "class": "h5 text-center text-white text-uppercase",
+                        "html": "<p>MATRIMONIALE / TWIN DELUXE</p>"
+                    },
+                    "image": {
+                        "filename": "venezia_01.jpg",
+                        "description": "Venezia | MATRIMONIALE / TWIN DELUXE",
+                        "class": "patina-1"
+                    },
+                    "book_row": true
+                }
+            ]
+        },
+        {
+            "layout": "container",
+            "tag": "section",
+            "class": [
+                "description-section bg-white  py-3 py-sm-5"
+            ],
+            "items": [
+                {
+                    "layout": "default",
+                    "tag": "div",
+                    "column": "col-12 col-sm-6",
+                    "title": {
+                        "tag": "h2",
+                        "class": "h2 text-center text-gray-5 mb-3 mb-md-4",
+                        "content": "Monocromia burrosa."
+                    },
+                    "body": {
+                        "class": "text-center text-gray-5",
+                        "html": "<p>Il calore di questo spazio ti avvolge immediatamente con le sue tonalità caramello con tocchi\r\ndelicati d&#39;oro e di ottone. Venezia è una stanza vellutata, con specchi e luci ben disposti che si\r\nriflettono e si inseguono tra loro.</p>"
+                    }
+                }
+            ]
+        },
+        {
+            "layout": "grid1",
+            "tag": "section",
+            "class": [
+                "photo-section bg-white _d-none _d-sm-block"
+            ],
+            "items": [
+                {
+                    "filename": "venezia_02.jpg",
+                    "description": "Venezia | MATRIMONIALE / TWIN DELUXE",
+                    "class": "full-height"
+                },
+                {
+                    "filename": "venezia_03.jpg",
+                    "description": "Venezia | MATRIMONIALE / TWIN DELUXE",
+                    "class": "pb-gutter half-height"
+                },
+                {
+                    "filename": "venezia_04.jpg",
+                    "description": "Venezia | MATRIMONIALE / TWIN DELUXE",
+                    "class": "pb-gutter half-height"
+                }
+            ]
+        },
+        {
+            "layout": "features",
+            "tag": "section",
+            "class": [
+                "features-section bg-white "
+            ],
+            "items": [
+                {
+                    "title": "Ospiti",
+                    "html": "<p>2 Adulti + 1 Baby</p>"
+                },
+                {
+                    "title": "Dimensioni",
+                    "html": "<p>26 mq</p>"
+                },
+                {
+                    "title": "Always Free",
+                    "html": "<p>Bevande, Snacks, Wi-Fi</p>"
+                },
+                {
+                    "title": "Plus",
+                    "html": "<p>Doccia Wellness e Hammam completo di luci LED per la cromoterapia</p>"
+                }
+            ]
+        },
+        {
+            "layout": "grid5",
+            "tag": "section",
+            "class": [
+                "photo-section bg-white py-gutter _d-none _d-sm-block"
+            ],
+            "items": [
+                {
+                    "filename": "venezia_05.jpg",
+                    "description": "Venezia | MATRIMONIALE / TWIN DELUXE"
+                },
+                {
+                    "filename": "venezia_06.jpg",
+                    "description": "Venezia | MATRIMONIALE / TWIN DELUXE"
+                }
+            ]
+        },
+        {
+            "layout": "grid3",
+            "tag": "section",
+            "class": [
+                "photo-section bg-white py-gutter _d-none _d-sm-block"
+            ],
+            "items": [
+                {
+                    "filename": "venezia_07.jpg",
+                    "description": "Venezia | MATRIMONIALE / TWIN DELUXE"
+                },
+                {
+                    "html": "Il bagno per due ha colori audaci, linee eleganti e luci piene che ti faranno sentire coccolato, e la\r\ndoccia spaziosa offre anche funzioni speciali come la cromoterapia e l'hammam."
+                },
+                {
+                    "filename": "venezia_08.jpg",
+                    "description": "Venezia | MATRIMONIALE / TWIN DELUXE"
+                }
+            ]
+        },
+        {
+            "layout": "default",
+            "tag": "section",
+            "class": [
+                "planimetry-section bg-white py-3"
+            ],
+            "items": [
+                {
+                    "layout": "default",
+                    "tag": "div",
+                    "column": "col-12",
+                    "cta": {
+                        "label": "Planimetria",
+                        "href": "/planimetrie/Venezia Deluxe-Room-Floor-Plan.jpg",
+                        "class": "text-center",
+                        "target": "_blank"
+                    }
+                }
+            ]
+        },
+        {
+            "layout": "furnitures",
+            "tag": "section",
+            "class": [
+                "furniture-section bg-white  py-2 py-sm-5"
+            ],
+            "title": "In questa stanza",
+            "items_class": "d-flex p-1 p-sm-2 p-xl-3 flex-sm-column align-items-center justify-content-sm-center",
+            "img_class": "pr-2  pr-sm-0 pb-sm-1",
+            "p_class": "text-sm-center mb-0",
+            "items": [
+                {
+                    "id": "1",
+                    "filename": "furniture_n04_05.svg",
+                    "description": "Marie Michielssen<br>Lampade da tavolo Earth<br>(2020)"
+                },
+                {
+                    "id": "2",
+                    "filename": "furniture_n04_06.svg",
+                    "description": "A.Castiglioni/P.Manzù<br>Sospensione Parentesi<br>(1971) "
+                },
+                {
+                    "id": "3",
+                    "filename": "furniture_n04_07.svg",
+                    "description": "Jacques Adnet<br>Specchio<br>(1950)"
+                },
+                {
+                    "id": "4",
+                    "filename": "furniture_n04_08.svg",
+                    "description": "Mathieu Matégot<br>Appendiabiti<br>(1956)"
+                },
+                {
+                    "id": "5",
+                    "filename": "furniture_n04_09.svg",
+                    "description": "Renzo Serafini<br>Lampada a parete<br>Sole"
+                },
+                {
+                    "id": "6",
+                    "filename": "furniture_n04_10.svg",
+                    "description": "Saggia & Sommella<br>Sospensioni Kushi<br>(2015) "
+                }
+            ]
+        },
+        {
+            "layout": "art",
+            "class": [
+                "py-3"
+            ],
+            "tag": "section",
+            "title": {
+                "tag": "h2",
+                "class": "text-gray-5 mb-2",
+                "html": "<em>Stampe d'epoca, antichi cimeli di famiglia.</em>"
+            },
+            "image": {
+                "filename": "venezia_09.jpg",
+                "description": "Stampe d'epoca, antichi cimeli di famiglia.",
+                "class": ""
+            }
+        },
+        {
+            "layout": "amenities",
+            "class": [
+                "amenities-section bg-white  py-2 py-sm-5"
+            ],
+            "tag": "section",
+            "title": "Dotazioni",
+            "items1": [
+                "Letto matrimoniale (180cm)/Due letti singoli",
+                "Divano letto singolo",
+                "Materasso e cuscini anallergici Simmons",
+                "Asse e ferro da stiro",
+                "TV LCD 50” con SKY canali sport e cinema",
+                "Telefono con linea esterna diretta",
+                "Cassaforte per computer portatile",
+                "Cabina armadio"
+            ],
+            "items2": [
+                "Accesso gratuito a internet Wi-Fi",
+                "Riscaldamento e aria condizionata con regolazione autonoma",
+                "Cabina doccia con <em>hammam</em> e cromoterapia",
+                "Linea cortesia Diptyque",
+                "Accappatoi",
+                "Ciabatte",
+                "Asciugacapelli",
+                "Scaldasalviette"
+            ],
+            "body": {
+                "class": "text-gray-5 text-center",
+                "html": "<p>Vassoio cortesia in camera con bollitore, una selezione di tè, tisane e biscottini riforniti giornalmente e gratuitamente</p>\r\n<p>Accesso alla <em>kitchenette</em>, accessoriata con macchina Nespresso per caffé e cappuccino, frigorifero rifornito di bevande analcoliche, da cui servirsi liberamente, unitamente a snacks dolci di selezionati produttori artigianali. </p>"
+            }
+        },
+        {
+            "layout": "room-list",
+            "class": [
+                "room-list-section bg-white py-2"
+            ],
+            "tag": "section",
+            "title": "Vorresti qualcos'altro?",
+            "body": "Esplora un'altra camera"
+        }
+    ],
+    "title": "Our Rooms | Venezia | Crossing Manzoni",
+    "meta": {
+        "image": "crossing_manzoni_venezia.jpg",
+        "image_width": 1200,
+        "image_height": 627,
+        "description": "Il calore di questo spazio ti avvolge immediatamente con le sue tonalità caramello con tocchi\r\ndelicati d&#39;oro e di ottone. Venezia è una stanza vellutata, con specchi e luci ben disposti che si\r\nriflettono e si inseguono tra loro.",
+        "og:title": "Our Rooms | Venezia | Crossing Manzoni",
+        "og:image": "crossing_manzoni_venezia.jpg",
+        "og:description": "Il calore di questo spazio ti avvolge immediatamente con le sue tonalità caramello con tocchi\r\ndelicati d&#39;oro e di ottone. Venezia è una stanza vellutata, con specchi e luci ben disposti che si\r\nriflettono e si inseguono tra loro."
+    }
+}

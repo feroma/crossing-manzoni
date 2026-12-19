@@ -1,0 +1,537 @@
+{
+    "sections": [
+        {
+            "layout": "default",
+            "tag": "section",
+            "class": [
+                "welcome-section"
+            ],
+            "items": [
+                {
+                    "layout": "hero",
+                    "tag": "div",
+                    "column": "col-12 col-sm-6 col-lg-4",
+                    "title": {
+                        "tag": "h1",
+                        "class": "text-white text-center mb-2",
+                        "content": "Boutique lodgings,<br>Milanese flair."
+                    },
+                    "image": {
+                        "filename": "5b-Chat-&-Relax-Area-Crossing_Manzoni_64220.jpg",
+                        "description": "Welcome to Crossing Manzoni. Boutique lodgings, Milanese flair.",
+                        "class": "patina-1"
+                    },
+                    "book_row": true
+                }
+            ]
+        },
+        {
+            "layout": "launch",
+            "tag": "section",
+            "class": [
+                "lauch-section py-3 py-lg-5"
+            ],
+            "title": {
+                "tag": "h2",
+                "class": "",
+                "content": "Milano is in the air...."
+            },
+            "body": {
+                "class": "par-ind pr-0 pr-sm-2 pr-xl-5 d-block pb-3 pb-sm-0",
+                "html": "Crossing Manzoni is boutique accommodation located amid Milanese fashion, culture, history, design, art and performance. \r\n\t\tIconic locations such as Via Montenapoleone, La Scala Theatre and the Duomo are all within short walking distance. <br><br>\r\n\t\tOur hospitality philosophy is of discretion and elegant ease. \r\n\t\tGuests ring the bell on the street front and will be greeted by our concierge who remains at your disposal on site all day every day. \r\n\t\tAfterhours concierge service is available virtually. <br><br>\r\n\t\tCrossing Manzoni spans two floors of a neoclassical Milanese building with local families who have been residents for generations as neighbours."
+            },
+            "image": {
+                "filename": "montenapoleone.jpg",
+                "description": "Vista dalla Manzoni Double Superior"
+            },
+            "cta": {
+                "label": "Our corner of Milan",
+                "href": "our-milanese-favourites",
+                "link": true
+            }
+        },
+        {
+            "layout": "home-grid",
+            "tag": "section",
+            "class": [
+                "home-grid-section"
+            ],
+            "col1": [
+                {
+                    "layout": "hero",
+                    "tag": "div",
+                    "class": [
+                        "no-arrow py-gutter"
+                    ],
+                    "image": {
+                        "filename": "home_01.jpg",
+                        "description": "Meandering around Milano awakens a childlike wonder in all of us."
+                    }
+                },
+                {
+                    "layout": "default",
+                    "tag": "div",
+                    "class": [
+                        "py-3 py-md-4 py-xl-5"
+                    ],
+                    "column": "col-12 text-center px-2 px-sm-3 px-md-5",
+                    "title": {
+                        "tag": "h3",
+                        "class": "text-serif h2 text-center mb-2",
+                        "content": "Six unique spaces, unified in art and design, distinct in style. "
+                    },
+                    "body": {
+                        "class": "text-center mb-2",
+                        "html": "Crossing Manzoni is a blend of colours, textures, furniture, materials and lighting to create a \r\n\t\tstriking impact that is quietly daring. Each room is carefully curated with an assortment \r\n\t\tof design pieces from both canonic names and lesser-known talents. <br><br>\r\n\t\tThe property spans two floors with six rooms in total, no two are even similar let alone the same! \r\n\t\tThe floorplan allows for interconnecting rooms and for a private 2-bedroom Family Suite including a kitchenette/living space. <br><br>\r\n\t\tThe bathrooms are no less intriguing, and the deluxe rooms are fitted with hammam and chromotherapy technology. \r\n\t\t All rooms are made up with a courtesy tray of tea bags, a kettle and biscuits which are replenished daily. "
+                    },
+                    "cta": {
+                        "label": "Our rooms",
+                        "href": "rooms",
+                        "link": true,
+                        "class": "text-center"
+                    }
+                },
+                {
+                    "layout": "hero",
+                    "tag": "div",
+                    "class": [
+                        "no-arrow py-gutter"
+                    ],
+                    "image": {
+                        "filename": "home_05.jpg",
+                        "description": "Meandering around Milano awakens a childlike wonder in all of us."
+                    }
+                },
+                {
+                    "layout": "default",
+                    "tag": "div",
+                    "class": [
+                        "py-3 py-md-4 py-xl-5"
+                    ],
+                    "column": "col-12 text-center px-2 px-sm-3 px-md-5",
+                    "title": {
+                        "tag": "h3",
+                        "class": "text-serif h2 text-center mb-2",
+                        "content": "May we make your stay delightful."
+                    },
+                    "body": {
+                        "class": "text-center mb-2",
+                        "html": "Crossing hospitality is all about bringing together inspiring surroundings and attentive guest care with a light touch. \r\n\t\tOur housekeepers provide worry free comfort and convenience while our concierge is truly at your disposal to assist with any requests.\r\n\t\t <br><br>Whether you want help booking a table at a local hidden gem of a restaurant for lunch, or an assistant to put together the ultimate exclusive night out in Milano, our concierge is there for you and loves a good challenge!"
+                    }
+                }
+            ],
+            "col2": [
+                {
+                    "layout": "hero",
+                    "tag": "div",
+                    "class": [
+                        "no-arrow py-gutter"
+                    ],
+                    "title": {
+                        "tag": "h3",
+                        "class": "text-serif h3b text-white text-center px-2 px-lg-5",
+                        "content": "Meandering around Milano awakens<br>a childlike wonder in all of us."
+                    },
+                    "image": {
+                        "filename": "home_02.jpg",
+                        "description": "Meandering around Milano awakens a childlike wonder in all of us.",
+                        "class": "patina-1"
+                    }
+                },
+                {
+                    "layout": "hero",
+                    "tag": "div",
+                    "class": [
+                        "no-arrow py-gutter"
+                    ],
+                    "image": {
+                        "filename": "home_03.jpg",
+                        "description": "Meandering around Milano awakens a childlike wonder in all of us."
+                    }
+                },
+                {
+                    "layout": "hero",
+                    "tag": "div",
+                    "class": [
+                        "no-arrow py-gutter"
+                    ],
+                    "image": {
+                        "filename": "home_04.jpg",
+                        "description": "Meandering around Milano awakens a childlike wonder in all of us."
+                    }
+                },
+                {
+                    "layout": "default",
+                    "tag": "div",
+                    "class": [
+                        "py-3 py-md-4 py-xl-5"
+                    ],
+                    "column": "col-12 text-center px-2 px-sm-3 px-md-5 py-lg-4 py-xl-0",
+                    "title": {
+                        "tag": "h3",
+                        "class": "text-serif h2 text-center mb-2",
+                        "content": "Creativity manifests at every turn. "
+                    },
+                    "body": {
+                        "class": "text-center mb-2",
+                        "html": "<p>All aspects of Crossing Manzoni are carefully made artistic choices. \r\nThe interior is a haven of light, colour, materials, textures, antiques and art.\r\n Contemporary art sits atop family heirloom furniture, backed with wallcoverings made from natural fibres, \r\n all of this lit by lamps designed by iconic names.<br><br>Each room is an ode to aesthetics through the ages with a strong sense of modernity. \r\n Tasteful selections that bring an undeniably chic vibe await you. Crossing Manzoni is where travellers come to soak up modish Milanese \r\n elegance and design.</p>"
+                    }
+                },
+                {
+                    "layout": "hero",
+                    "tag": "div",
+                    "class": [
+                        "no-arrow py-gutter"
+                    ],
+                    "image": {
+                        "filename": "benvenuti_al_cross_manzoni_ENG.jpg",
+                        "description": "Meandering around Milano awakens a childlike wonder in all of us."
+                    }
+                }
+            ],
+            "col_sm": [
+                {
+                    "layout": "hero",
+                    "tag": "div",
+                    "class": [
+                        "no-arrow py-gutter"
+                    ],
+                    "image": {
+                        "filename": "home_01.jpg",
+                        "description": "Meandering around Milano awakens a childlike wonder in all of us."
+                    }
+                },
+                {
+                    "layout": "hero",
+                    "tag": "div",
+                    "class": [
+                        "no-arrow py-gutter"
+                    ],
+                    "title": {
+                        "tag": "h3",
+                        "class": "text-serif h3b text-white text-center px-2 px-lg-5",
+                        "content": "Meandering around Milano awakens<br>a childlike wonder in all of us."
+                    },
+                    "image": {
+                        "filename": "home_02.jpg",
+                        "description": "Meandering around Milano awakens a childlike wonder in all of us.",
+                        "class": "patina-1"
+                    }
+                },
+                {
+                    "layout": "hero",
+                    "tag": "div",
+                    "class": [
+                        "no-arrow py-gutter"
+                    ],
+                    "image": {
+                        "filename": "home_03.jpg",
+                        "description": "Meandering around Milano awakens a childlike wonder in all of us."
+                    }
+                },
+                {
+                    "layout": "default",
+                    "tag": "div",
+                    "class": [
+                        "py-3 py-md-4 py-xl-5"
+                    ],
+                    "column": "col-12 text-center px-2 px-sm-3 px-md-5",
+                    "title": {
+                        "tag": "h3",
+                        "class": "text-serif h2 text-center mb-2",
+                        "content": "Six unique spaces, unified in art and design, distinct in style. "
+                    },
+                    "body": {
+                        "class": "text-center mb-2",
+                        "html": "Crossing Manzoni is a blend of colours, textures, furniture, materials and lighting to create a \r\n\t\tstriking impact that is quietly daring. Each room is carefully curated with an assortment \r\n\t\tof design pieces from both canonic names and lesser-known talents. <br><br>\r\n\t\tThe property spans two floors with six rooms in total, no two are even similar let alone the same! \r\n\t\tThe floorplan allows for interconnecting rooms and for a private 2-bedroom Family Suite including a kitchenette/living space. <br><br>\r\n\t\tThe bathrooms are no less intriguing, and the deluxe rooms are fitted with hammam and chromotherapy technology. \r\n\t\t All rooms are made up with a courtesy tray of tea bags, a kettle and biscuits which are replenished daily. "
+                    },
+                    "cta": {
+                        "label": "Our rooms",
+                        "href": "rooms",
+                        "link": true,
+                        "class": "text-center"
+                    }
+                },
+                {
+                    "layout": "hero",
+                    "tag": "div",
+                    "class": [
+                        "no-arrow py-gutter"
+                    ],
+                    "image": {
+                        "filename": "home_05.jpg",
+                        "description": "Meandering around Milano awakens a childlike wonder in all of us."
+                    }
+                },
+                {
+                    "layout": "hero",
+                    "tag": "div",
+                    "class": [
+                        "no-arrow py-gutter"
+                    ],
+                    "image": {
+                        "filename": "home_04.jpg",
+                        "description": "Meandering around Milano awakens a childlike wonder in all of us."
+                    }
+                },
+                {
+                    "layout": "default",
+                    "tag": "div",
+                    "class": [
+                        "py-3 py-md-4 py-xl-5"
+                    ],
+                    "column": "col-12 text-center px-2 px-sm-3 px-md-5 py-lg-4 py-xl-0",
+                    "title": {
+                        "tag": "h3",
+                        "class": "text-serif h2 text-center mb-2",
+                        "content": "Creativity manifests at every turn. "
+                    },
+                    "body": {
+                        "class": "text-center mb-2",
+                        "html": "<p>All aspects of Crossing Manzoni are carefully made artistic choices. \r\nThe interior is a haven of light, colour, materials, textures, antiques and art.\r\n Contemporary art sits atop family heirloom furniture, backed with wallcoverings made from natural fibres, \r\n all of this lit by lamps designed by iconic names.<br><br>Each room is an ode to aesthetics through the ages with a strong sense of modernity. \r\n Tasteful selections that bring an undeniably chic vibe await you. Crossing Manzoni is where travellers come to soak up modish Milanese \r\n elegance and design.</p>"
+                    }
+                },
+                {
+                    "layout": "hero",
+                    "tag": "div",
+                    "class": [
+                        "no-arrow py-gutter"
+                    ],
+                    "image": {
+                        "filename": "benvenuti_al_cross_manzoni_ENG.jpg",
+                        "description": "Meandering around Milano awakens a childlike wonder in all of us."
+                    }
+                },
+                {
+                    "layout": "default",
+                    "tag": "div",
+                    "class": [
+                        "py-3 py-md-4 py-xl-5"
+                    ],
+                    "column": "col-12 text-center px-2 px-sm-3 px-md-5",
+                    "title": {
+                        "tag": "h3",
+                        "class": "text-serif h2 text-center mb-2",
+                        "content": "May we make your stay delightful."
+                    },
+                    "body": {
+                        "class": "text-center mb-2",
+                        "html": "Crossing hospitality is all about bringing together inspiring surroundings and attentive guest care with a light touch. \r\n\t\tOur housekeepers provide worry free comfort and convenience while our concierge is truly at your disposal to assist with any requests.\r\n\t\t <br><br>Whether you want help booking a table at a local hidden gem of a restaurant for lunch, or an assistant to put together the ultimate exclusive night out in Milano, our concierge is there for you and loves a good challenge!"
+                    }
+                }
+            ]
+        },
+        {
+            "layout": "carousel",
+            "tag": "section",
+            "class": [
+                "review-section",
+                "py-3",
+                "pb-0"
+            ],
+            "titleBlock": {
+                "layout": "bordered-title",
+                "title": {
+                    "tag": "h3",
+                    "content": "In the words of our esteemed guests",
+                    "class": "h4 text-uppercase text-brick-light mb-0"
+                },
+                "class": "mt-3 mb-2"
+            },
+            "items": [
+                {
+                    "layout": "review",
+                    "author": "David from Malta",
+                    "body": "Location is in a quiet street just a few minutes from center of Milan. The decor of the room is very beautiful, modern, new and spotless clean. The bed is super comfy too. The staff are very gentle, helpful and warm.",
+                    "class": "py-3"
+                },
+                {
+                    "layout": "review",
+                    "author": "Rameez from Australia",
+                    "body": "Fantastic service from the host. He was really helpful in planning our trip outside of Milan (he managed to convince us to go to Sicily, and I'm writing this review from his home town). The boutique is brand new so facilities are great and the location could not be more central. I will be staying at the sister location in Rome. Recommend to all. ",
+                    "class": "py-3"
+                },
+                {
+                    "layout": "review",
+                    "author": "Marika from Spain",
+                    "body": "We had a lovely design room right in the center of Milano, the tiny hotel is on a quiet street. The complementary coffee and water were very appreciated and a plus for the kettle in the room together with the tea selection. We also loved the inside blinds that allowed us to sleep a bit more the next morning after a long day in the city.",
+                    "class": "py-3"
+                },
+                {
+                    "layout": "review",
+                    "author": "Yoann from France",
+                    "body": "Emplacement ideal. L'hôte était très accueillant et serviable. Disponible à tout moment et à était bon conseil pour découvrir la ville. La chambre était très propre. ",
+                    "class": "py-3"
+                }
+            ]
+        },
+        {
+            "layout": "flex-grid",
+            "tag": "section",
+            "class": [
+                "press-logo-section",
+                "py-3",
+                "pt-0"
+            ],
+            "titleBlock": {
+                "layout": "bordered-title",
+                "title": {
+                    "tag": "h3",
+                    "content": "Read up on what the \"experts\" say about Crossing Collection",
+                    "class": "h4 text-uppercase text-brick-light mb-0"
+                },
+                "class": "mt-3 mb-2"
+            },
+            "items": [
+                {
+                    "layout": "simple-image",
+                    "filename": "/press_logo/The_Guardian.png",
+                    "description": "Go to press page",
+                    "class": "img-fluid",
+                    "link_class": "press-logo",
+                    "cta": {
+                        "href": "press",
+                        "link": true
+                    }
+                },
+                {
+                    "layout": "simple-image",
+                    "filename": "/press_logo/ultratravel-Black_01.png",
+                    "description": "Go to press page",
+                    "class": "img-fluid",
+                    "link_class": "press-logo",
+                    "cta": {
+                        "href": "press",
+                        "link": true
+                    }
+                },
+                {
+                    "layout": "simple-image",
+                    "filename": "/press_logo/departureslogo.png",
+                    "description": "Go to press page",
+                    "class": "img-fluid",
+                    "link_class": "press-logo",
+                    "cta": {
+                        "href": "press",
+                        "link": true
+                    }
+                },
+                {
+                    "layout": "simple-image",
+                    "filename": "/press_logo/sophisticatedliving.png",
+                    "description": "Go to press page",
+                    "class": "img-fluid",
+                    "link_class": "press-logo",
+                    "cta": {
+                        "href": "press",
+                        "link": true
+                    }
+                },
+                {
+                    "layout": "simple-image",
+                    "filename": "/press_logo/thenytimes_travel.png",
+                    "description": "Go to press page",
+                    "class": "img-fluid",
+                    "link_class": "press-logo",
+                    "cta": {
+                        "href": "press",
+                        "link": true
+                    }
+                },
+                {
+                    "layout": "simple-image",
+                    "filename": "/press_logo/T-L_MASTER_LOGO.png",
+                    "description": "Go to press page",
+                    "class": "img-fluid",
+                    "link_class": "press-logo",
+                    "cta": {
+                        "href": "press",
+                        "link": true
+                    }
+                },
+                {
+                    "layout": "simple-image",
+                    "filename": "/press_logo/The_Telegraph_logo.png",
+                    "description": "Go to press page",
+                    "class": "img-fluid",
+                    "link_class": "press-logo",
+                    "cta": {
+                        "href": "press",
+                        "link": true
+                    }
+                },
+                {
+                    "layout": "simple-image",
+                    "filename": "/press_logo/louisvuitton.png",
+                    "description": "Go to press page",
+                    "class": "img-fluid",
+                    "link_class": "press-logo",
+                    "cta": {
+                        "href": "press",
+                        "link": true
+                    }
+                },
+                {
+                    "layout": "simple-image",
+                    "filename": "/press_logo/ELLE.png",
+                    "description": "Go to press page",
+                    "class": "img-fluid",
+                    "link_class": "press-logo",
+                    "cta": {
+                        "href": "press",
+                        "link": true
+                    }
+                },
+                {
+                    "layout": "simple-image",
+                    "filename": "/press_logo/TBAF_RVB.png",
+                    "description": "Go to press page",
+                    "class": "img-fluid",
+                    "link_class": "press-logo",
+                    "cta": {
+                        "href": "press",
+                        "link": true
+                    }
+                },
+                {
+                    "layout": "simple-image",
+                    "filename": "/press_logo/national-geographic-traveler.png",
+                    "description": "Go to press page",
+                    "class": "img-fluid",
+                    "link_class": "press-logo",
+                    "cta": {
+                        "href": "press",
+                        "link": true
+                    }
+                },
+                {
+                    "layout": "simple-image",
+                    "filename": "/press_logo/Conde_Nast_Traveler_logo.png",
+                    "description": "Go to press page",
+                    "class": "img-fluid",
+                    "link_class": "press-logo",
+                    "cta": {
+                        "href": "press",
+                        "link": true
+                    }
+                }
+            ],
+            "cta": {
+                "label": "Read travel articles here",
+                "href": "press",
+                "class": "text-center",
+                "link": true
+            }
+        }
+    ],
+    "title": "Crossing Manzoni",
+    "meta": {
+        "image": "crossing_manzoni_relax_area.jpg",
+        "image_width": 1200,
+        "image_height": 627,
+        "description": "Welcome to Crossing Manzoni. Boutique lodgings, Milanese flair.",
+        "og:title": "Crossing Manzoni",
+        "og:image": "crossing_manzoni_relax_area.jpg",
+        "og:description": "Welcome to Crossing Manzoni. Boutique lodgings, Milanese flair."
+    }
+}

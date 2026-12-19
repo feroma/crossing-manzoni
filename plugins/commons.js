@@ -86,10 +86,8 @@ Vue.mixin({
       return this.$store.getters.getContacts
     },
     ImageBaseUrl () {
-      let development = process.env.NODE_ENV !== 'production'
-      // let base = development ? '/' : '/crossing-manzoni/'
-      //return  development ?  '/photos' : 'https://www.crossingmanzoni.it/photos'
-      return 'https://www.stage72.info/crossing-manzoni/_repo'
+      // definito in nuxt.config.js (env.imageBaseUrl)
+      return process.env.imageBaseUrl
     },
     mediaModal(){
       return this.$store.getters.getMediaModal

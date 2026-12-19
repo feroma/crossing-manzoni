@@ -1,0 +1,269 @@
+{
+    "sections": [
+        {
+            "layout": "default",
+            "tag": "section",
+            "class": [
+                "intro-section"
+            ],
+            "items": [
+                {
+                    "layout": "hero",
+                    "tag": "div",
+                    "column": "col-12 col-sm-6 col-lg-4",
+                    "title": {
+                        "tag": "h1",
+                        "class": "text-white text-center mb-0",
+                        "content": "It has been said…"
+                    },
+                    "body": {
+                        "class": "text-white text-center",
+                        "html": ""
+                    },
+                    "image": {
+                        "filename": "dicono-di-noi.jpg",
+                        "description": "",
+                        "class": "patina-1"
+                    },
+                    "class": [
+                        "mobile-bottom-arrow"
+                    ]
+                }
+            ]
+        },
+        {
+            "layout": "carousel",
+            "tag": "section",
+            "class": [
+                "review-section",
+                "py-2",
+                "py-lg-5"
+            ],
+            "titleBlock": {
+                "layout": "bordered-title",
+                "title": {
+                    "tag": "h3",
+                    "content": "In the words of our esteemed guests",
+                    "class": "h4 text-uppercase text-brick-light mb-0"
+                },
+                "class": "mt-3 mb-2"
+            },
+            "items": [
+                {
+                    "layout": "review",
+                    "author": "David from Malta",
+                    "body": "Location is in a quiet street just a few minutes from center of Milan. The decor of the room is very beautiful, modern, new and spotless clean. The bed is super comfy too. The staff are very gentle, helpful and warm.",
+                    "class": "py-3"
+                },
+                {
+                    "layout": "review",
+                    "author": "Rameez from Australia",
+                    "body": "Fantastic service from the host. He was really helpful in planning our trip outside of Milan (he managed to convince us to go to Sicily, and I'm writing this review from his home town). The boutique is brand new so facilities are great and the location could not be more central. I will be staying at the sister location in Rome. Recommend to all. ",
+                    "class": "py-3"
+                },
+                {
+                    "layout": "review",
+                    "author": "Marika from Spain",
+                    "body": "We had a lovely design room right in the center of Milano, the tiny hotel is on a quiet street. The complementary coffee and water were very appreciated and a plus for the kettle in the room together with the tea selection. We also loved the inside blinds that allowed us to sleep a bit more the next morning after a long day in the city.",
+                    "class": "py-3"
+                },
+                {
+                    "layout": "review",
+                    "author": "Yoann from France",
+                    "body": "Emplacement ideal. L'hôte était très accueillant et serviable. Disponible à tout moment et à était bon conseil pour découvrir la ville. La chambre était très propre. ",
+                    "class": "py-3"
+                }
+            ]
+        },
+        {
+            "layout": "container",
+            "tag": "section",
+            "class": [
+                "intro-section"
+            ],
+            "items": [
+                {
+                    "layout": "bordered-title",
+                    "title": {
+                        "tag": "h3",
+                        "content": "Read up on what the \"experts\" say about Crossing Collection",
+                        "class": "h4 text-uppercase text-brick-light mb-0"
+                    },
+                    "class": "mt-3 mb-2"
+                },
+                {
+                    "layout": "ratings",
+                    "items": [
+                        {
+                            "title": "Tripadvisor",
+                            "body": "Excellent",
+                            "image": {
+                                "id": "1",
+                                "filename": "tripadvisor-rating.svg",
+                                "description": "Tripadvisor Excellent 5 stars"
+                            }
+                        },
+                        {
+                            "title": "Booking",
+                            "body": "Exceptional",
+                            "image": {
+                                "id": "2",
+                                "filename": "booking-rating.svg",
+                                "description": "Booking Exceptional 9.8"
+                            }
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "layout": "flex-grid",
+            "tag": "section",
+            "class": [
+                "press-logo-inner-section",
+                "py-3",
+                "pt-0"
+            ],
+            "items": [
+                {
+                    "layout": "simple-image",
+                    "filename": "/press_logo/The_Guardian.png",
+                    "description": "Go to press page",
+                    "class": "img-fluid",
+                    "link_class": "press-logo",
+                    "cta": {
+                        "href": "press",
+                        "link": true
+                    }
+                },
+                {
+                    "layout": "simple-image",
+                    "filename": "/press_logo/ultratravel-Black_01.png",
+                    "description": "Go to press page",
+                    "class": "img-fluid",
+                    "link_class": "press-logo",
+                    "cta": {
+                        "href": "press",
+                        "link": true
+                    }
+                },
+                {
+                    "layout": "simple-image",
+                    "filename": "/press_logo/departureslogo.png",
+                    "description": "Go to press page",
+                    "class": "img-fluid",
+                    "link_class": "press-logo",
+                    "cta": {
+                        "href": "press",
+                        "link": true
+                    }
+                },
+                {
+                    "layout": "simple-image",
+                    "filename": "/press_logo/sophisticatedliving.png",
+                    "description": "Go to press page",
+                    "class": "img-fluid",
+                    "link_class": "press-logo",
+                    "cta": {
+                        "href": "press",
+                        "link": true
+                    }
+                },
+                {
+                    "layout": "simple-image",
+                    "filename": "/press_logo/thenytimes_travel.png",
+                    "description": "Go to press page",
+                    "class": "img-fluid",
+                    "link_class": "press-logo",
+                    "cta": {
+                        "href": "press",
+                        "link": true
+                    }
+                },
+                {
+                    "layout": "simple-image",
+                    "filename": "/press_logo/T-L_MASTER_LOGO.png",
+                    "description": "Go to press page",
+                    "class": "img-fluid",
+                    "link_class": "press-logo",
+                    "cta": {
+                        "href": "press",
+                        "link": true
+                    }
+                },
+                {
+                    "layout": "simple-image",
+                    "filename": "/press_logo/The_Telegraph_logo.png",
+                    "description": "Go to press page",
+                    "class": "img-fluid",
+                    "link_class": "press-logo",
+                    "cta": {
+                        "href": "press",
+                        "link": true
+                    }
+                },
+                {
+                    "layout": "simple-image",
+                    "filename": "/press_logo/louisvuitton.png",
+                    "description": "Go to press page",
+                    "class": "img-fluid",
+                    "link_class": "press-logo",
+                    "cta": {
+                        "href": "press",
+                        "link": true
+                    }
+                },
+                {
+                    "layout": "simple-image",
+                    "filename": "/press_logo/ELLE.png",
+                    "description": "Go to press page",
+                    "class": "img-fluid",
+                    "link_class": "press-logo",
+                    "cta": {
+                        "href": "press",
+                        "link": true
+                    }
+                },
+                {
+                    "layout": "simple-image",
+                    "filename": "/press_logo/TBAF_RVB.png",
+                    "description": "Go to press page",
+                    "class": "img-fluid",
+                    "link_class": "press-logo",
+                    "cta": {
+                        "href": "press",
+                        "link": true
+                    }
+                },
+                {
+                    "layout": "simple-image",
+                    "filename": "/press_logo/national-geographic-traveler.png",
+                    "description": "Go to press page",
+                    "class": "img-fluid",
+                    "link_class": "press-logo",
+                    "cta": {
+                        "href": "press",
+                        "link": true
+                    }
+                },
+                {
+                    "layout": "simple-image",
+                    "filename": "/press_logo/Conde_Nast_Traveler_logo.png",
+                    "description": "Go to press page",
+                    "class": "img-fluid",
+                    "link_class": "press-logo",
+                    "cta": {
+                        "href": "press",
+                        "link": true
+                    }
+                }
+            ],
+            "cta": {
+                "label": "Read travel articles here",
+                "href": "press",
+                "class": "text-center",
+                "link": true
+            }
+        }
+    ]
+}

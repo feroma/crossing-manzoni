@@ -1,0 +1,1152 @@
+{
+    "options": {
+        "hideCollection": true
+    },
+    "sections": [
+        {
+            "layout": "default",
+            "tag": "section",
+            "class": [
+                "header-spacing-section",
+                "bg-gray-5"
+            ]
+        },
+        {
+            "layout": "gallery-grid",
+            "tag": "section",
+            "class": [
+                "gallery-grid-section"
+            ],
+            "items": [
+                {
+                    "layout": "hero",
+                    "class": [
+                        "gallery-photo",
+                        "no-arrow"
+                    ],
+                    "image": {
+                        "filename": "gallery/c1/gallery_c1_01.jpg",
+                        "description": "Crossing Manzoni Photo Gallery."
+                    },
+                    "col": 1
+                },
+                {
+                    "layout": "hero",
+                    "class": [
+                        "gallery-photo",
+                        "no-arrow"
+                    ],
+                    "image": {
+                        "filename": "gallery/c2/gallery_c2_01.jpg",
+                        "description": "Crossing Manzoni Photo Gallery."
+                    },
+                    "col": 2
+                },
+                {
+                    "layout": "hero",
+                    "class": [
+                        "gallery-photo",
+                        "no-arrow"
+                    ],
+                    "image": {
+                        "filename": "gallery/c3/gallery_c3_01.jpg",
+                        "description": "Crossing Manzoni Photo Gallery."
+                    },
+                    "col": 3
+                },
+                {
+                    "layout": "hero",
+                    "class": [
+                        "gallery-photo",
+                        "no-arrow"
+                    ],
+                    "image": {
+                        "filename": "gallery/c1/gallery_c1_02.jpg",
+                        "description": "Crossing Manzoni Photo Gallery."
+                    },
+                    "col": 1
+                },
+                {
+                    "layout": "default",
+                    "body": {
+                        "class": "ext-gray-5 text-center h3 text-serif",
+                        "html": "<p>Design led, refreshingly sophisticated and pleasantly whimsical.</p>"
+                    },
+                    "class": [
+                        "phrase bg-gray-2"
+                    ],
+                    "col": 2
+                },
+                {
+                    "layout": "hero",
+                    "class": [
+                        "gallery-photo",
+                        "no-arrow"
+                    ],
+                    "image": {
+                        "filename": "gallery/c2/gallery_c2_02.jpg",
+                        "description": "Crossing Manzoni Photo Gallery."
+                    },
+                    "col": 2
+                },
+                {
+                    "layout": "hero",
+                    "class": [
+                        "gallery-photo",
+                        "no-arrow"
+                    ],
+                    "image": {
+                        "filename": "gallery/c3/gallery_c3_02.jpg",
+                        "description": "Crossing Manzoni Photo Gallery."
+                    },
+                    "col": 3
+                },
+                {
+                    "layout": "hero",
+                    "class": [
+                        "gallery-photo",
+                        "no-arrow"
+                    ],
+                    "image": {
+                        "filename": "gallery/c1/gallery_c1_03.jpg",
+                        "description": "Crossing Manzoni Photo Gallery."
+                    },
+                    "col": 1
+                },
+                {
+                    "layout": "hero",
+                    "class": [
+                        "gallery-photo",
+                        "no-arrow"
+                    ],
+                    "image": {
+                        "filename": "gallery/c2/gallery_c2_03.jpg",
+                        "description": "Crossing Manzoni Photo Gallery."
+                    },
+                    "col": 2
+                },
+                {
+                    "layout": "hero",
+                    "class": [
+                        "gallery-photo",
+                        "no-arrow"
+                    ],
+                    "image": {
+                        "filename": "gallery/c3/gallery_c3_03.jpg",
+                        "description": "Crossing Manzoni Photo Gallery."
+                    },
+                    "col": 3
+                },
+                {
+                    "layout": "hero",
+                    "class": [
+                        "gallery-photo",
+                        "no-arrow"
+                    ],
+                    "image": {
+                        "filename": "gallery/c1/gallery_c1_04.jpg",
+                        "description": "Crossing Manzoni Photo Gallery."
+                    },
+                    "col": 1
+                },
+                {
+                    "layout": "hero",
+                    "class": [
+                        "gallery-photo",
+                        "no-arrow"
+                    ],
+                    "image": {
+                        "filename": "gallery/c2/gallery_c2_04.jpg",
+                        "description": "Crossing Manzoni Photo Gallery."
+                    },
+                    "col": 2
+                },
+                {
+                    "layout": "hero",
+                    "class": [
+                        "gallery-photo",
+                        "no-arrow"
+                    ],
+                    "image": {
+                        "filename": "gallery/c3/gallery_c3_04.jpg",
+                        "description": "Crossing Manzoni Photo Gallery."
+                    },
+                    "col": 3
+                },
+                {
+                    "layout": "default",
+                    "body": {
+                        "class": "text-white text-center h3 text-serif",
+                        "html": "<p>Grounded in history, driven in aspiration.</p>"
+                    },
+                    "class": [
+                        "phrase bg-gray-5"
+                    ],
+                    "col": 1
+                },
+                {
+                    "layout": "hero",
+                    "class": [
+                        "gallery-photo",
+                        "no-arrow"
+                    ],
+                    "image": {
+                        "filename": "gallery/c1/gallery_c1_05.jpg",
+                        "description": "Crossing Manzoni Photo Gallery."
+                    },
+                    "col": 1
+                },
+                {
+                    "layout": "hero",
+                    "class": [
+                        "gallery-photo",
+                        "no-arrow"
+                    ],
+                    "image": {
+                        "filename": "gallery/c2/gallery_c2_05.jpg",
+                        "description": "Crossing Manzoni Photo Gallery."
+                    },
+                    "col": 2
+                },
+                {
+                    "layout": "hero",
+                    "class": [
+                        "gallery-photo",
+                        "no-arrow"
+                    ],
+                    "image": {
+                        "filename": "gallery/c3/gallery_c3_05.jpg",
+                        "description": "Crossing Manzoni Photo Gallery."
+                    },
+                    "col": 3
+                },
+                {
+                    "layout": "hero",
+                    "class": [
+                        "gallery-photo",
+                        "no-arrow"
+                    ],
+                    "image": {
+                        "filename": "gallery/c1/gallery_c1_06.jpg",
+                        "description": "Crossing Manzoni Photo Gallery."
+                    },
+                    "col": 1
+                },
+                {
+                    "layout": "hero",
+                    "class": [
+                        "gallery-photo",
+                        "no-arrow"
+                    ],
+                    "image": {
+                        "filename": "gallery/c2/gallery_c2_06.jpg",
+                        "description": "Crossing Manzoni Photo Gallery."
+                    },
+                    "col": 2
+                },
+                {
+                    "layout": "hero",
+                    "class": [
+                        "gallery-photo",
+                        "no-arrow"
+                    ],
+                    "image": {
+                        "filename": "gallery/c3/gallery_c3_06.jpg",
+                        "description": "Crossing Manzoni Photo Gallery."
+                    },
+                    "col": 3
+                },
+                {
+                    "layout": "hero",
+                    "class": [
+                        "gallery-photo",
+                        "no-arrow"
+                    ],
+                    "image": {
+                        "filename": "gallery/c1/gallery_c1_07.jpg",
+                        "description": "Crossing Manzoni Photo Gallery."
+                    },
+                    "col": 1
+                },
+                {
+                    "layout": "hero",
+                    "class": [
+                        "gallery-photo",
+                        "no-arrow"
+                    ],
+                    "image": {
+                        "filename": "gallery/c2/gallery_c2_07.jpg",
+                        "description": "Crossing Manzoni Photo Gallery."
+                    },
+                    "col": 2
+                },
+                {
+                    "layout": "hero",
+                    "class": [
+                        "gallery-photo",
+                        "no-arrow"
+                    ],
+                    "image": {
+                        "filename": "gallery/c3/gallery_c3_07.jpg",
+                        "description": "Crossing Manzoni Photo Gallery."
+                    },
+                    "col": 3
+                },
+                {
+                    "layout": "default",
+                    "body": {
+                        "class": "text-gray-5 text-center h3 text-serif",
+                        "html": "<p>Fetching florals, fabulous fibres.</p> "
+                    },
+                    "class": [
+                        "phrase bg-gray-2"
+                    ],
+                    "col": 1
+                },
+                {
+                    "layout": "hero",
+                    "class": [
+                        "gallery-photo",
+                        "no-arrow"
+                    ],
+                    "image": {
+                        "filename": "gallery/c1/gallery_c1_08.jpg",
+                        "description": "Crossing Manzoni Photo Gallery."
+                    },
+                    "col": 1
+                },
+                {
+                    "layout": "default",
+                    "body": {
+                        "class": "text-gray-5 text-center h3 text-serif",
+                        "html": "<p>Old world meets 21st century comforts. Like AC.</p> "
+                    },
+                    "class": [
+                        "phrase bg-gray-2"
+                    ],
+                    "col": 3
+                },
+                {
+                    "layout": "hero",
+                    "class": [
+                        "gallery-photo",
+                        "no-arrow"
+                    ],
+                    "image": {
+                        "filename": "gallery/c2/gallery_c2_08.jpg",
+                        "description": "Crossing Manzoni Photo Gallery."
+                    },
+                    "col": 2
+                },
+                {
+                    "layout": "hero",
+                    "class": [
+                        "gallery-photo",
+                        "no-arrow"
+                    ],
+                    "image": {
+                        "filename": "gallery/c3/gallery_c3_08.jpg",
+                        "description": "Crossing Manzoni Photo Gallery."
+                    },
+                    "col": 3
+                },
+                {
+                    "layout": "hero",
+                    "class": [
+                        "gallery-photo",
+                        "no-arrow"
+                    ],
+                    "image": {
+                        "filename": "gallery/c1/gallery_c1_09.jpg",
+                        "description": "Crossing Manzoni Photo Gallery."
+                    },
+                    "col": 1
+                },
+                {
+                    "layout": "hero",
+                    "class": [
+                        "gallery-photo",
+                        "no-arrow"
+                    ],
+                    "image": {
+                        "filename": "gallery/c2/gallery_c2_09.jpg",
+                        "description": "Crossing Manzoni Photo Gallery."
+                    },
+                    "col": 2
+                },
+                {
+                    "layout": "hero",
+                    "class": [
+                        "gallery-photo",
+                        "no-arrow"
+                    ],
+                    "image": {
+                        "filename": "gallery/c3/gallery_c3_09.jpg",
+                        "description": "Crossing Manzoni Photo Gallery."
+                    },
+                    "col": 3
+                },
+                {
+                    "layout": "hero",
+                    "class": [
+                        "gallery-photo",
+                        "no-arrow"
+                    ],
+                    "image": {
+                        "filename": "gallery/c1/gallery_c1_10.jpg",
+                        "description": "Crossing Manzoni Photo Gallery."
+                    },
+                    "col": 1
+                },
+                {
+                    "layout": "hero",
+                    "class": [
+                        "gallery-photo",
+                        "no-arrow"
+                    ],
+                    "image": {
+                        "filename": "gallery/c2/gallery_c2_10.jpg",
+                        "description": "Crossing Manzoni Photo Gallery."
+                    },
+                    "col": 2
+                },
+                {
+                    "layout": "hero",
+                    "class": [
+                        "gallery-photo",
+                        "no-arrow"
+                    ],
+                    "image": {
+                        "filename": "gallery/c3/gallery_c3_10.jpg",
+                        "description": "Crossing Manzoni Photo Gallery."
+                    },
+                    "col": 3
+                },
+                {
+                    "layout": "hero",
+                    "class": [
+                        "gallery-photo",
+                        "no-arrow"
+                    ],
+                    "image": {
+                        "filename": "gallery/c1/gallery_c1_11.jpg",
+                        "description": "Crossing Manzoni Photo Gallery."
+                    },
+                    "col": 1
+                },
+                {
+                    "layout": "hero",
+                    "class": [
+                        "gallery-photo",
+                        "no-arrow"
+                    ],
+                    "image": {
+                        "filename": "gallery/c2/gallery_c2_11.jpg",
+                        "description": "Crossing Manzoni Photo Gallery."
+                    },
+                    "col": 2
+                },
+                {
+                    "layout": "default",
+                    "body": {
+                        "class": "text-white text-center h3 text-serif",
+                        "html": "<p>Modern day\r\nMilano is where Italian lifestyle\r\nis reimagined in the eyes\r\nof the next generation.</p> "
+                    },
+                    "class": [
+                        "phrase bg-gray-5"
+                    ],
+                    "col": 3
+                },
+                {
+                    "layout": "hero",
+                    "class": [
+                        "gallery-photo",
+                        "no-arrow"
+                    ],
+                    "image": {
+                        "filename": "gallery/c3/gallery_c3_11.jpg",
+                        "description": "Crossing Manzoni Photo Gallery."
+                    },
+                    "col": 3
+                },
+                {
+                    "layout": "hero",
+                    "class": [
+                        "gallery-photo",
+                        "no-arrow"
+                    ],
+                    "image": {
+                        "filename": "gallery/c1/gallery_c1_12.jpg",
+                        "description": "Crossing Manzoni Photo Gallery."
+                    },
+                    "col": 1
+                },
+                {
+                    "layout": "hero",
+                    "class": [
+                        "gallery-photo",
+                        "no-arrow"
+                    ],
+                    "image": {
+                        "filename": "gallery/c2/gallery_c2_12.jpg",
+                        "description": "Crossing Manzoni Photo Gallery."
+                    },
+                    "col": 2
+                },
+                {
+                    "layout": "hero",
+                    "class": [
+                        "gallery-photo",
+                        "no-arrow"
+                    ],
+                    "image": {
+                        "filename": "gallery/c3/gallery_c3_12.jpg",
+                        "description": "Crossing Manzoni Photo Gallery."
+                    },
+                    "col": 3
+                },
+                {
+                    "layout": "hero",
+                    "class": [
+                        "gallery-photo",
+                        "no-arrow"
+                    ],
+                    "image": {
+                        "filename": "gallery/c1/gallery_c1_13.jpg",
+                        "description": "Crossing Manzoni Photo Gallery."
+                    },
+                    "col": 1
+                },
+                {
+                    "layout": "hero",
+                    "class": [
+                        "gallery-photo",
+                        "no-arrow"
+                    ],
+                    "image": {
+                        "filename": "gallery/c2/gallery_c2_13.jpg",
+                        "description": "Crossing Manzoni Photo Gallery."
+                    },
+                    "col": 2
+                },
+                {
+                    "layout": "hero",
+                    "class": [
+                        "gallery-photo",
+                        "no-arrow"
+                    ],
+                    "image": {
+                        "filename": "gallery/c3/gallery_c3_13.jpg",
+                        "description": "Crossing Manzoni Photo Gallery."
+                    },
+                    "col": 3
+                },
+                {
+                    "layout": "hero",
+                    "class": [
+                        "gallery-photo",
+                        "no-arrow"
+                    ],
+                    "image": {
+                        "filename": "gallery/c1/gallery_c1_14.jpg",
+                        "description": "Crossing Manzoni Photo Gallery."
+                    },
+                    "col": 1
+                },
+                {
+                    "layout": "hero",
+                    "class": [
+                        "gallery-photo",
+                        "no-arrow"
+                    ],
+                    "image": {
+                        "filename": "gallery/c2/gallery_c2_14.jpg",
+                        "description": "Crossing Manzoni Photo Gallery."
+                    },
+                    "col": 2
+                },
+                {
+                    "layout": "hero",
+                    "class": [
+                        "gallery-photo",
+                        "no-arrow"
+                    ],
+                    "image": {
+                        "filename": "gallery/c3/gallery_c3_14.jpg",
+                        "description": "Crossing Manzoni Photo Gallery."
+                    },
+                    "col": 3
+                },
+                {
+                    "layout": "hero",
+                    "class": [
+                        "gallery-photo",
+                        "no-arrow"
+                    ],
+                    "image": {
+                        "filename": "gallery/c2/gallery_c2_15.jpg",
+                        "description": "Crossing Manzoni Photo Gallery."
+                    },
+                    "col": 2
+                },
+                {
+                    "layout": "hero",
+                    "class": [
+                        "gallery-photo",
+                        "no-arrow"
+                    ],
+                    "image": {
+                        "filename": "gallery/c2/gallery_c2_16.jpg",
+                        "description": "Crossing Manzoni Photo Gallery."
+                    },
+                    "col": 2
+                },
+                {
+                    "layout": "default",
+                    "body": {
+                        "class": "text-white text-center h3 text-serif",
+                        "html": "<p>Milan ….. the design, the fashion and the innovation could not be more avant-garde.</p> "
+                    },
+                    "class": [
+                        "phrase bg-gray-5"
+                    ],
+                    "col": 2
+                },
+                {
+                    "layout": "hero",
+                    "class": [
+                        "gallery-photo",
+                        "no-arrow"
+                    ],
+                    "image": {
+                        "filename": "gallery/c3/gallery_c3_15.jpg",
+                        "description": "Crossing Manzoni Photo Gallery."
+                    },
+                    "col": 3
+                },
+                {
+                    "layout": "hero",
+                    "class": [
+                        "gallery-photo",
+                        "no-arrow"
+                    ],
+                    "image": {
+                        "filename": "gallery/c1/gallery_c1b_01.jpg",
+                        "description": "Crossing Manzoni Photo Gallery."
+                    },
+                    "col": 1
+                },
+                {
+                    "layout": "hero",
+                    "class": [
+                        "gallery-photo",
+                        "no-arrow"
+                    ],
+                    "image": {
+                        "filename": "gallery/c2/gallery_c2b_01.jpg",
+                        "description": "Crossing Manzoni Photo Gallery."
+                    },
+                    "col": 2
+                },
+                {
+                    "layout": "hero",
+                    "class": [
+                        "gallery-photo",
+                        "no-arrow"
+                    ],
+                    "image": {
+                        "filename": "gallery/c3/gallery_c3b_01.jpg",
+                        "description": "Crossing Manzoni Photo Gallery."
+                    },
+                    "col": 3
+                },
+                {
+                    "layout": "hero",
+                    "class": [
+                        "gallery-photo",
+                        "no-arrow"
+                    ],
+                    "image": {
+                        "filename": "gallery/c1/gallery_c1b_02.jpg",
+                        "description": "Crossing Manzoni Photo Gallery."
+                    },
+                    "col": 1
+                },
+                {
+                    "layout": "hero",
+                    "class": [
+                        "gallery-photo",
+                        "no-arrow"
+                    ],
+                    "image": {
+                        "filename": "gallery/c2/gallery_c2b_02.jpg",
+                        "description": "Crossing Manzoni Photo Gallery."
+                    },
+                    "col": 2
+                },
+                {
+                    "layout": "hero",
+                    "class": [
+                        "gallery-photo",
+                        "no-arrow"
+                    ],
+                    "image": {
+                        "filename": "gallery/c3/gallery_c3b_02.jpg",
+                        "description": "Crossing Manzoni Photo Gallery."
+                    },
+                    "col": 3
+                },
+                {
+                    "layout": "hero",
+                    "class": [
+                        "gallery-photo",
+                        "no-arrow"
+                    ],
+                    "image": {
+                        "filename": "gallery/c1/gallery_c1b_03.jpg",
+                        "description": "Crossing Manzoni Photo Gallery."
+                    },
+                    "col": 1
+                },
+                {
+                    "layout": "hero",
+                    "class": [
+                        "gallery-photo",
+                        "no-arrow"
+                    ],
+                    "image": {
+                        "filename": "gallery/c2/gallery_c2b_03.jpg",
+                        "description": "Crossing Manzoni Photo Gallery."
+                    },
+                    "col": 2
+                },
+                {
+                    "layout": "hero",
+                    "class": [
+                        "gallery-photo",
+                        "no-arrow"
+                    ],
+                    "image": {
+                        "filename": "gallery/c3/gallery_c3b_03.jpg",
+                        "description": "Crossing Manzoni Photo Gallery."
+                    },
+                    "col": 3
+                },
+                {
+                    "layout": "hero",
+                    "class": [
+                        "gallery-photo",
+                        "no-arrow"
+                    ],
+                    "image": {
+                        "filename": "gallery/c1/gallery_c1b_04.jpg",
+                        "description": "Crossing Manzoni Photo Gallery."
+                    },
+                    "col": 1
+                },
+                {
+                    "layout": "default",
+                    "body": {
+                        "class": "text-gray-5 text-center h3 text-serif",
+                        "html": "<p>The cobbled streets and fanciful facades of Milan were meticulously crafted through centuries of art, science and engineering.</p> "
+                    },
+                    "class": [
+                        "phrase bg-gray-2"
+                    ],
+                    "col": 2
+                },
+                {
+                    "layout": "hero",
+                    "class": [
+                        "gallery-photo",
+                        "no-arrow"
+                    ],
+                    "image": {
+                        "filename": "gallery/c2/gallery_c2b_04.jpg",
+                        "description": "Crossing Manzoni Photo Gallery."
+                    },
+                    "col": 2
+                },
+                {
+                    "layout": "hero",
+                    "class": [
+                        "gallery-photo",
+                        "no-arrow"
+                    ],
+                    "image": {
+                        "filename": "gallery/c3/gallery_c3b_04.jpg",
+                        "description": "Crossing Manzoni Photo Gallery."
+                    },
+                    "col": 3
+                },
+                {
+                    "layout": "hero",
+                    "class": [
+                        "gallery-photo",
+                        "no-arrow"
+                    ],
+                    "image": {
+                        "filename": "gallery/c1/gallery_c1b_05.jpg",
+                        "description": "Crossing Manzoni Photo Gallery."
+                    },
+                    "col": 1
+                },
+                {
+                    "layout": "hero",
+                    "class": [
+                        "gallery-photo",
+                        "no-arrow"
+                    ],
+                    "image": {
+                        "filename": "gallery/c2/gallery_c2b_05.jpg",
+                        "description": "Crossing Manzoni Photo Gallery."
+                    },
+                    "col": 2
+                },
+                {
+                    "layout": "hero",
+                    "class": [
+                        "gallery-photo",
+                        "no-arrow"
+                    ],
+                    "image": {
+                        "filename": "gallery/c3/gallery_c3b_05.jpg",
+                        "description": "Crossing Manzoni Photo Gallery."
+                    },
+                    "col": 3
+                },
+                {
+                    "layout": "hero",
+                    "class": [
+                        "gallery-photo",
+                        "no-arrow"
+                    ],
+                    "image": {
+                        "filename": "gallery/c1/gallery_c1b_06.jpg",
+                        "description": "Crossing Manzoni Photo Gallery."
+                    },
+                    "col": 1
+                },
+                {
+                    "layout": "hero",
+                    "class": [
+                        "gallery-photo",
+                        "no-arrow"
+                    ],
+                    "image": {
+                        "filename": "gallery/c2/gallery_c2b_06.jpg",
+                        "description": "Crossing Manzoni Photo Gallery."
+                    },
+                    "col": 2
+                },
+                {
+                    "layout": "hero",
+                    "class": [
+                        "gallery-photo",
+                        "no-arrow"
+                    ],
+                    "image": {
+                        "filename": "gallery/c3/gallery_c3b_06.jpg",
+                        "description": "Crossing Manzoni Photo Gallery."
+                    },
+                    "col": 3
+                },
+                {
+                    "layout": "hero",
+                    "class": [
+                        "gallery-photo",
+                        "no-arrow"
+                    ],
+                    "image": {
+                        "filename": "gallery/c1/gallery_c1b_07.jpg",
+                        "description": "Crossing Manzoni Photo Gallery."
+                    },
+                    "col": 1
+                },
+                {
+                    "layout": "hero",
+                    "class": [
+                        "gallery-photo",
+                        "no-arrow"
+                    ],
+                    "image": {
+                        "filename": "gallery/c2/gallery_c2b_07.jpg",
+                        "description": "Crossing Manzoni Photo Gallery."
+                    },
+                    "col": 2
+                },
+                {
+                    "layout": "hero",
+                    "class": [
+                        "gallery-photo",
+                        "no-arrow"
+                    ],
+                    "image": {
+                        "filename": "gallery/c3/gallery_c3b_07.jpg",
+                        "description": "Crossing Manzoni Photo Gallery."
+                    },
+                    "col": 3
+                },
+                {
+                    "layout": "hero",
+                    "class": [
+                        "gallery-photo",
+                        "no-arrow"
+                    ],
+                    "image": {
+                        "filename": "gallery/c1/gallery_c1b_08.jpg",
+                        "description": "Crossing Manzoni Photo Gallery."
+                    },
+                    "col": 1
+                },
+                {
+                    "layout": "hero",
+                    "class": [
+                        "gallery-photo",
+                        "no-arrow"
+                    ],
+                    "image": {
+                        "filename": "gallery/c3/gallery_c3b_08.jpg",
+                        "description": "Crossing Manzoni Photo Gallery."
+                    },
+                    "col": 3
+                },
+                {
+                    "layout": "hero",
+                    "class": [
+                        "gallery-photo",
+                        "no-arrow"
+                    ],
+                    "image": {
+                        "filename": "gallery/c1/gallery_c1_15.jpg",
+                        "description": "Crossing Manzoni Photo Gallery."
+                    },
+                    "col": 1
+                },
+                {
+                    "layout": "hero",
+                    "class": [
+                        "gallery-photo",
+                        "no-arrow"
+                    ],
+                    "image": {
+                        "filename": "gallery/c1/gallery_c1_16.jpg",
+                        "description": "Crossing Manzoni Photo Gallery."
+                    },
+                    "col": 1
+                },
+                {
+                    "layout": "default",
+                    "body": {
+                        "class": "text-gray-5 text-center h3 text-serif",
+                        "html": "<p>Italy is an antique nation being propelled to the forefront of the European community by novelty in architecture, popular culture, interior design and global events.</p> "
+                    },
+                    "class": [
+                        "phrase bg-gray-2"
+                    ],
+                    "col": 3
+                },
+                {
+                    "layout": "hero",
+                    "class": [
+                        "gallery-photo",
+                        "no-arrow"
+                    ],
+                    "image": {
+                        "filename": "gallery/c3/gallery_c3_16.jpg",
+                        "description": "Crossing Manzoni Photo Gallery."
+                    },
+                    "col": 3
+                },
+                {
+                    "layout": "hero",
+                    "class": [
+                        "gallery-photo",
+                        "no-arrow"
+                    ],
+                    "image": {
+                        "filename": "gallery/c1/gallery_c1_17.jpg",
+                        "description": "Crossing Manzoni Photo Gallery."
+                    },
+                    "col": 1
+                },
+                {
+                    "layout": "hero",
+                    "class": [
+                        "gallery-photo",
+                        "no-arrow"
+                    ],
+                    "image": {
+                        "filename": "gallery/c2/gallery_c2_17.jpg",
+                        "description": "Crossing Manzoni Photo Gallery."
+                    },
+                    "col": 2
+                },
+                {
+                    "layout": "hero",
+                    "class": [
+                        "gallery-photo",
+                        "no-arrow"
+                    ],
+                    "image": {
+                        "filename": "gallery/c3/gallery_c3_17.jpg",
+                        "description": "Crossing Manzoni Photo Gallery."
+                    },
+                    "col": 3
+                },
+                {
+                    "layout": "hero",
+                    "class": [
+                        "gallery-photo",
+                        "no-arrow"
+                    ],
+                    "image": {
+                        "filename": "gallery/c1/gallery_c1_18.jpg",
+                        "description": "Crossing Manzoni Photo Gallery."
+                    },
+                    "col": 1
+                },
+                {
+                    "layout": "hero",
+                    "class": [
+                        "gallery-photo",
+                        "no-arrow"
+                    ],
+                    "image": {
+                        "filename": "gallery/c2/gallery_c2_18.jpg",
+                        "description": "Crossing Manzoni Photo Gallery."
+                    },
+                    "col": 2
+                },
+                {
+                    "layout": "default",
+                    "body": {
+                        "class": "text-gray-5 text-center h3 text-serif",
+                        "html": "<p>Casting light in all its forms. Sunlight, lamp light, moonlight. </p> "
+                    },
+                    "class": [
+                        "phrase bg-gray-2"
+                    ],
+                    "col": 3
+                },
+                {
+                    "layout": "hero",
+                    "class": [
+                        "gallery-photo",
+                        "no-arrow"
+                    ],
+                    "image": {
+                        "filename": "gallery/c3/gallery_c3_18.jpg",
+                        "description": "Crossing Manzoni Photo Gallery."
+                    },
+                    "col": 3
+                },
+                {
+                    "layout": "hero",
+                    "class": [
+                        "gallery-photo",
+                        "no-arrow"
+                    ],
+                    "image": {
+                        "filename": "gallery/c1/gallery_c1_19.jpg",
+                        "description": "Crossing Manzoni Photo Gallery."
+                    },
+                    "col": 1
+                },
+                {
+                    "layout": "hero",
+                    "class": [
+                        "gallery-photo",
+                        "no-arrow"
+                    ],
+                    "image": {
+                        "filename": "gallery/c2/gallery_c2_19.jpg",
+                        "description": "Crossing Manzoni Photo Gallery."
+                    },
+                    "col": 2
+                },
+                {
+                    "layout": "hero",
+                    "class": [
+                        "gallery-photo",
+                        "no-arrow"
+                    ],
+                    "image": {
+                        "filename": "gallery/c3/gallery_c3_19.jpg",
+                        "description": "Crossing Manzoni Photo Gallery."
+                    },
+                    "col": 3
+                },
+                {
+                    "layout": "hero",
+                    "class": [
+                        "gallery-photo",
+                        "no-arrow"
+                    ],
+                    "image": {
+                        "filename": "gallery/c1/gallery_c1_20.jpg",
+                        "description": "Crossing Manzoni Photo Gallery."
+                    },
+                    "col": 1
+                },
+                {
+                    "layout": "hero",
+                    "class": [
+                        "gallery-photo",
+                        "no-arrow"
+                    ],
+                    "image": {
+                        "filename": "gallery/c2/gallery_c2_20.jpg",
+                        "description": "Crossing Manzoni Photo Gallery."
+                    },
+                    "col": 2
+                },
+                {
+                    "layout": "hero",
+                    "class": [
+                        "gallery-photo",
+                        "no-arrow"
+                    ],
+                    "image": {
+                        "filename": "gallery/c1/gallery_c1_21.jpg",
+                        "description": "Crossing Manzoni Photo Gallery."
+                    },
+                    "col": 1
+                },
+                {
+                    "layout": "default",
+                    "body": {
+                        "class": "text-white text-center h3 text-serif",
+                        "html": "<p>Take a peek and sneak a snack.</p> "
+                    },
+                    "class": [
+                        "phrase bg-gray-5"
+                    ],
+                    "col": 2
+                },
+                {
+                    "layout": "hero",
+                    "class": [
+                        "gallery-photo",
+                        "no-arrow"
+                    ],
+                    "image": {
+                        "filename": "gallery/c2/gallery_c2_21.jpg",
+                        "description": "Crossing Manzoni Photo Gallery."
+                    },
+                    "col": 2
+                }
+            ]
+        }
+    ],
+    "title": "Crossing Manzoni",
+    "meta": {
+        "image": "crossing_manzoni_relax_area.jpg",
+        "image_width": 1200,
+        "image_height": 627,
+        "description": "Welcome to Crossing Manzoni. Boutique lodgings, Milanese flair.",
+        "og:title": "Crossing Manzoni",
+        "og:image": "crossing_manzoni_relax_area.jpg",
+        "og:description": "Welcome to Crossing Manzoni. Boutique lodgings, Milanese flair."
+    }
+}

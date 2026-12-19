@@ -1,0 +1,777 @@
+{
+    "sections": [
+        {
+            "layout": "default",
+            "tag": "section",
+            "class": [
+                "intro-section"
+            ],
+            "items": [
+                {
+                    "layout": "hero",
+                    "tag": "div",
+                    "column": "col-12 col-sm-6 col-lg-4",
+                    "title": {
+                        "tag": "h1",
+                        "class": "text-white text-center mb-0",
+                        "content": "A pochi passi..."
+                    },
+                    "body": {
+                        "class": "text-white text-center",
+                        "html": ""
+                    },
+                    "image": {
+                        "filename": "milano_galleria_COL.jpg",
+                        "description": "",
+                        "class": "patina-1"
+                    },
+                    "class": [
+                        "mobile-bottom-arrow"
+                    ]
+                }
+            ]
+        },
+        {
+            "layout": "default",
+            "tag": "section",
+            "class": [
+                "description-section bg-white  py-3 _py-sm-5"
+            ],
+            "items": [
+                {
+                    "layout": "default",
+                    "tag": "div",
+                    "column": "col-12 col-sm-6",
+                    "title": {
+                        "tag": "h2",
+                        "class": "h2 text-center text-gray-5 mb-3 mb-md-4",
+                        "content": "In mezzo ai Grandi."
+                    },
+                    "body": {
+                        "class": "text-center text-gray-5",
+                        "html": "<p>Il centro della città è minuscolo sicché si \r\npossono raggiungere a piedi la maggior parte dei siti più interessanti. Dal Crossing Manzoni a Via Montenapoleone (preparate la carta di credito per uno shopping “impegnativo”!), basta svoltare a destra dopo un isolato, \r\nmentre il Duomo di Milano (un sensazionale esempio di architettura gotica) è a cinque minuti a piedi nella direzione opposta.</p>"
+                    }
+                }
+            ]
+        },
+        {
+            "layout": "map",
+            "tag": "section",
+            "class": [
+                "photo-section bg-white d-none d-sm-block"
+            ],
+            "image": {
+                "filename": "milano.jpg",
+                "description": "Attorno a noi. Scopri la città."
+            }
+        },
+        {
+            "layout": "gallery1",
+            "tag": "section",
+            "class": [
+                "gallery-section bg-gray-6 d-sm-none pt-3 mb-3"
+            ],
+            "title": "Scorri la mappa",
+            "items": [
+                {
+                    "filename": "milano.jpg",
+                    "description": "Attorno a noi. Scopri la città.",
+                    "class": "gal-height"
+                }
+            ]
+        },
+        {
+            "layout": "default",
+            "tag": "section",
+            "class": [
+                "where-section bg-white py-3 _py-lg-5"
+            ],
+            "items": [
+                {
+                    "layout": "accordion",
+                    "items": [
+                        {
+                            "title": "Eat & Drink",
+                            "icon": "icons/zone_icon_1.svg",
+                            "open": false,
+                            "content": [
+                                {
+                                    "layout": "category",
+                                    "items": [
+                                        {
+                                            "id": "lc1",
+                                            "title": "PER COLAZIONE",
+                                            "childs": [
+                                                "eat_1",
+                                                "eat_2",
+                                                "eat_3",
+                                                "eat_3b"
+                                            ]
+                                        },
+                                        {
+                                            "id": "lc2",
+                                            "title": "PAUSA GOLOSA",
+                                            "childs": [
+                                                "eat_4",
+                                                "eat_5",
+                                                "eat_6"
+                                            ]
+                                        },
+                                        {
+                                            "id": "lc3",
+                                            "title": "PER PRANZO",
+                                            "childs": [
+                                                "eat_7",
+                                                "eat_8",
+                                                "eat_9"
+                                            ]
+                                        },
+                                        {
+                                            "id": "lc4",
+                                            "title": "PER L’APERITIVO",
+                                            "childs": [
+                                                "eat_10",
+                                                "eat_11",
+                                                "eat_12",
+                                                "eat_13",
+                                                "eat_14",
+                                                "eat_15"
+                                            ]
+                                        },
+                                        {
+                                            "id": "lc5",
+                                            "title": "PER CENA",
+                                            "childs": [
+                                                "eat_16",
+                                                "eat_17",
+                                                "eat_18",
+                                                "eat_19",
+                                                "eat_20",
+                                                "eat_21"
+                                            ]
+                                        },
+                                        {
+                                            "id": "lc6",
+                                            "title": "OPZIONE VEGETARIANA",
+                                            "childs": [
+                                                "eat_22"
+                                            ]
+                                        }
+                                    ],
+                                    "nodes": {
+                                        "eat_1": {
+                                            "title": "The Bar at Ralph Lauren",
+                                            "address": "Via della Spiga 5",
+                                            "gmaps": "https://www.google.com/maps/place/Via+della+Spiga,+5,+20121+Milano+MI/@45.4689054,9.1955662,17z/data=!3m1!4b1!4m6!3m5!1s0x4786c6ba8b784da1:0xe2ca62a1ed8ee003!8m2!3d45.4689017!4d9.1981411!16s%2Fg%2F11bw3y5078?entry=ttu",
+                                            "description": "Ampia varietà di dolci della tradizione americana, come torte, muffin e biscotti, in un contesto dallo stile sofisticato e senza tempo tipico dello stilista che si ispira alla nobile campagna inglese di inizio ‘900."
+                                        },
+                                        "eat_2": {
+                                            "title": "Sant'Ambroeus",
+                                            "address": "Corso Matteotti 7",
+                                            "gmaps": "https://www.google.com/maps/place/Corso+Giacomo+Matteotti,+7,+20121+Milano+MI/@45.4689054,9.1955662,17z/data=!4m6!3m5!1s0x4786c6b0018e8d43:0xf99b16902f5108cc!8m2!3d45.4670138!4d9.1958004!16s%2Fg%2F11bw3ygdvk?entry=ttu",
+                                            "description": "Uno dei luoghi simbolo di Milano con una storia lunga (quasi) un secolo a cavallo fra due mondi, Italia e Stati Uniti. Per il rito della colazione, un’ampia selezione di cornetti, dolci di pasticceria, pancakes, yogurt e <em>porridge</em>. A ciò si affianca la tipica colazione americana a base di uova al tegamino con pancetta, avocado toast, salmone e vari paninetti."
+                                        },
+                                        "eat_3": {
+                                            "title": "Cova",
+                                            "address": "Via Monte Napoleone 8",
+                                            "gmaps": "https://www.google.com/maps/place/Via+Monte+Napoleone,+8,+20121+Milano+MI/@45.4670175,9.1932255,17z/data=!4m6!3m5!1s0x4786c6b0123ca1db:0x1ef6948c0e340ec4!8m2!3d45.4679438!4d9.1956991!16s%2Fg%2F11c244554c?entry=ttu",
+                                            "description": "Una vera e propria istituzione a Milano, luogo di incontro tra eleganza e tradizione:\r\n\t\t cannoncini, bignè, <em>mont blanc</em>, mousse, crostate, sfoglie e meringhe. \r\n\t\tLa ricetta del panettone, custodita gelosamente fin dagli inizi del XIX secolo, si è tramandata nel segreto di generazione in generazione."
+                                        },
+                                        "eat_3b": {
+                                            "title": "Ravizza 1871",
+                                            "address": "Via Ulrico Hoepli 3",
+                                            "gmaps": "https://www.google.com/maps/place/Via+Ulrico+Hoepli,+3,+20121+Milano+MI/@45.466387,9.189704,17z/data=!3m1!4b1!4m6!3m5!1s0x4786c6ae3a2a77a5:0xd3bf0d0075df8734!8m2!3d45.4663833!4d9.1922789!16s%2Fg%2F11csd0h47s?entry=ttu",
+                                            "description": "Piacevoli i tavoli all’aperto sotto il portico di via Hoepli. Piatti della tradizione siciliana quali cannoli, cassate e krapfen alla ricotta."
+                                        },
+                                        "eat_4": {
+                                            "title": "Marchesi 1824",
+                                            "address": "Via Monte Napoleone 9",
+                                            "gmaps": "https://www.google.com/maps/place/Galleria+Vittorio+Emanuele+II/@45.4657417,9.18845,18z/data=!3m2!4b1!5s0x4786b70022af471d:0xdacfde6063ee408!4m6!3m5!1s0x47793506fd86b6c3:0x270b9ca95809d416!8m2!3d45.4658434!4d9.1899401!16zL20vMDM3ZDBo?entry=ttu",
+                                            "description": "Dal 1824, è simbolo dello stile milanese con una selezione di alta pasticceria \r\n\t\tdolce e salata, brioche, fagottini, torte e quello che è il loro cavallo di battaglia: \r\n\t\til panettone. Da non perdere, le creme e le confetture, i cioccolatini e le caramelle.\r\n\t\t Per non parlare del packaging che si adatta ai diversi prodotti e alle diverse festività."
+                                        },
+                                        "eat_5": {
+                                            "title": "Rivareno",
+                                            "address": "Via Mercato 20",
+                                            "gmaps": "https://www.google.com/maps/search/Via+Mercato+20/@45.4657417,9.18845,18z?entry=ttu",
+                                            "description": "Gelato soffice, mantecato il giusto, affidato a materie prime di ottima qualità, privo di grassi idrogenati, conservanti, coloranti. Da provare “Alice”, un mascarpone al marsala con crema di gianduia e “Contessa”, crema di mandorle e nocciola, con amaretti e mandorle caramellate."
+                                        },
+                                        "eat_6": {
+                                            "title": "Iginio Massari",
+                                            "address": "Via Marconi 4, corner of Piazza Diaz",
+                                            "gmaps": "https://www.google.com/maps/place/Via+Guglielmo+Marconi,+4,+20123+Milano+MI/@45.4635786,9.1878435,17.75z/data=!4m6!3m5!1s0x4786c6aea5d07041:0x3633ffb7bfb67901!8m2!3d45.4631082!4d9.1898138!16s%2Fg%2F11f5vbbfzj?entry=ttu",
+                                            "description": "Dal più grande Maestro Pasticcere italiano nel mondo, un assortimento di cannoncini e bignè, diversi tipi di dessert mignon, dalla sacher al tiramisù, tartellette, macaron, semifreddi e pasticceria salata."
+                                        },
+                                        "eat_7": {
+                                            "title": "Il Salumaio di Montenapoleone",
+                                            "address": "Via Santo Spirito 10",
+                                            "gmaps": "https://www.google.com/maps/place/Il+Salumaio+di+Montenapoleone/@45.469854,9.1920963,17z/data=!3m1!4b1!4m6!3m5!1s0x4786c6b0f01d8431:0xbc9b82e1d6496999!8m2!3d45.4698503!4d9.1946712!16s%2Fg%2F11byp84s69?entry=ttu",
+                                            "description": "Uno dei ristoranti-bistrot più blasonati del capoluogo, occupa il sontuoso cortile e una bella porzione del magnifico Palazzo Bagatti Valsecchi, collocandosi ai primissimi posti di un’ipotetica classifica dei locali più belli di Milano. Menu iper tradizionale: crespelle, tortellini al ragù, lasagne, cotoletta."
+                                        },
+                                        "eat_8": {
+                                            "title": "Paper Moon Giardino",
+                                            "address": "Via Bagutta 12",
+                                            "gmaps": "https://www.google.com/maps/place/Via+Bagutta,+12,+20121+Milano+MI/@45.4675862,9.1941588,17z/data=!3m1!4b1!4m6!3m5!1s0x4786c6baa8aa9a39:0xca337eaf3261d87c!8m2!3d45.4675825!4d9.1967337!16s%2Fg%2F11csfj6ym8?entry=ttu",
+                                            "description": "Nell’ottocentesco Palazzo della nobile famiglia milanese Reina, il pesce è il grande protagonista. Dai crudi come antipasti, all’immancabile fritto misto, dai ravioli ripieni di burrata con gamberi rossi, alle linguine ai frutti di mare. Non meno interessante la proposta di carne: cotoletta alla milanese presentata con un’impanatura di grissini e tartare di manzo con funghi selvatici."
+                                        },
+                                        "eat_9": {
+                                            "title": "Fioraio Bianchi",
+                                            "address": "Via Montebello 7",
+                                            "gmaps": "https://www.google.com/maps/place/Via+Montebello,+7,+20121+Milano+MI/@45.4675862,9.1941588,17z/data=!4m6!3m5!1s0x4786c6b53d320bf5:0xfe42901efdbb3f53!8m2!3d45.4752888!4d9.1891169!16s%2Fg%2F11c23xz22y?entry=ttu",
+                                            "description": "I fiori sono soprattutto un ornamento olfattivo, in un bistrot dal sapore parigino che risulta romantico proprio per la semplicità dei pochi e piccoli tavoli di legno. Piatti della cucina italiana che affonda le sue radici nelle tradizioni, reinterpretandole con sensibilità contemporanea. "
+                                        },
+                                        "eat_10": {
+                                            "title": "Lùbar",
+                                            "address": "Via Palestro 16",
+                                            "gmaps": "https://www.google.com/maps/place/Via+Palestro,+16,+20121+Milano+MI/@45.4752925,9.186542,17z/data=!4m6!3m5!1s0x4786c6b995f3b10b:0x53e03d3984ddcf3d!8m2!3d45.4724972!4d9.1997836!16s%2Fg%2F11b8v7vt17?entry=ttu",
+                                            "description": "Dalla Sicilia alla Villa Reale di Milano: un bistrot elegante e raffinato quasi che fosse \r\n\t\tuna vera e propria <em>orangerie orientale</em>, dallo stile ricercato e incantevole per gli amanti dello <em>slow street food</em>. \r\n\t\tDa non perdere le polpette di melanzane e gli arancini con gamberetti e pistacchio che è possibile accompagnare con un superbo vino siciliano."
+                                        },
+                                        "eat_11": {
+                                            "title": "N’ombra de vin",
+                                            "address": "Via San Marco 2",
+                                            "gmaps": "https://www.google.com/maps/place/Via+S.+Marco,+2,+20121+Milano+MI/@45.4725009,9.1972087,17z/data=!4m6!3m5!1s0x4786c6b4bf9445bd:0x20e83ee7e922deb!8m2!3d45.4735071!4d9.1881126!16s%2Fg%2F11bw4rbd9_?entry=ttu",
+                                            "description": "Luogo particolarmente suggestivo quando si parla di vino a Milano, sorge al posto del vecchio refettorio del ‘500 dei Frati Agostiniani. La carta dei vini al calice comprende più di trenta etichette, di cui almeno un terzo francesi, tra produttori grandi e piccoli ma molto conosciuti da chi ama il buon vino. Il mercoledì e il giovedì si suona dal vivo, mentre nelle altre sere è facile trovare un dj."
+                                        },
+                                        "eat_12": {
+                                            "title": "Nottingham Forest",
+                                            "address": "Viale Piave 1",
+                                            "gmaps": "https://www.google.com/maps/place/Viale+Piave,+20129+Milano+MI/@45.4735108,9.1855377,17z/data=!4m6!3m5!1s0x4786c6be78ea9163:0xeb1ae35d21f3875!8m2!3d45.4707822!4d9.2068613!16s%2Fg%2F1tdjvx9t?entry=ttu",
+                                            "description": "Uno dei migliori cocktail bar al mondo, opera del genio italiano Dario Comini: si va dai drink molecolari a quelli fusion fino ai caraibici. Già solo sfogliare la drink list è un’esperienza divertente. I drink vengono serviti in bicchieri assurdi (a forma di teschio, di vasca da bagno, di conchiglia…) che fanno sgranare gli occhi, come l’arredo tropical-piratesco del piccolo locale."
+                                        },
+                                        "eat_13": {
+                                            "title": "Eppol",
+                                            "address": "Via Malpighi 7",
+                                            "gmaps": "https://www.google.com/maps/place/Via+Marcello+Malpighi,+7,+20129+Milano+MI/@45.474847,9.2048879,17z/data=!3m1!4b1!4m6!3m5!1s0x4786c6bf77ef215f:0xc9841ae7a61ac26f!8m2!3d45.4748433!4d9.2074628!16s%2Fg%2F11bw3y1cxj?entry=ttu",
+                                            "description": "Arredato con mobili di modernariato e antiquariato, luce soffusa,\r\n\t\t oggetti che sembrano spuntare da qualche <em>caravansérail</em> sperduto per il mondo e una parete con giardino verticale, \r\n\t\t qui la tradizione milanese incontra l’underground cittadino. La drink list è un crocevia di prodotti, spezie, \r\n\t\tdistillati di qualità, liquori nazionali e non, che vengono abilmente miscelati per creare cocktail che sanno di tradizione e di sperimentazione."
+                                        },
+                                        "eat_14": {
+                                            "title": "Terrazza 12",
+                                            "address": "Via Durini 28",
+                                            "gmaps": "https://www.google.com/maps/place/Via+Durini,+28,+20122+Milano+MI/@45.4655698,9.1959874,17z/data=!3m1!4b1!4m6!3m5!1s0x4786c6a521dd4849:0xe806279515a2cbc!8m2!3d45.4655661!4d9.1985623!16s%2Fg%2F11b8v4c8vm?entry=ttu",
+                                            "description": "All’ultimo piano, del Brian&Barry Building che domina piazza San Babila, un raffinato lounge bar che richiama \r\n\t\tle eleganti atmosfere degli anni ’50 con una drink list di ispirazione internazionale e cocktails preparati da mixologist esperti. "
+                                        },
+                                        "eat_15": {
+                                            "title": "Ceresio 7",
+                                            "address": "Via Ceresio 7",
+                                            "gmaps": "https://www.google.com/maps/place/Ceresio+7+Pools+%26+Restaurant/@45.483454,9.1778108,17z/data=!3m2!4b1!5s0x4786c130ec011305:0x8168f0555f4cf79d!4m6!3m5!1s0x4786c130c262a57b:0xc0daed4fc7bf7b78!8m2!3d45.4834503!4d9.1803857!16s%2Fg%2F11c3k52tqn?entry=ttu",
+                                            "description": "Sul tetto dello storico palazzo dell’Enel (ora del gruppo di moda Dsquared) è uno scenografico \r\n\t\tristorante e american bar in cui sorseggiare un drink a bordo piscina in perfetto stile newyorkese."
+                                        },
+                                        "eat_16": {
+                                            "title": "Solferino",
+                                            "address": "Via Castelfidardo 2",
+                                            "gmaps": "https://www.google.com/maps/place/Via+Castelfidardo,+2,+20121+Milano+MI/@45.4780913,9.1859061,17z/data=!3m1!4b1!4m6!3m5!1s0x4786c6cab514abdb:0xfce4fc1241f9a943!8m2!3d45.4780876!4d9.188481!16s%2Fg%2F11csf63skc?entry=ttu",
+                                            "description": "Noto ristorante sin dal 1909, che fa della cucina della tradizione milanese il suo punto di forza. \r\n\t\tAmbiente curato, con grandi specchi e molti fiori. \r\n\t\tImmancabili la cotoletta “vestita” con pomodorini e rucola e l'ossobuco di vitello con risotto giallo."
+                                        },
+                                        "eat_17": {
+                                            "title": "Antico Ristorante Boeucc",
+                                            "address": "Piazza Belgioioso 2",
+                                            "gmaps": "https://www.google.com/maps/place/Piazza+Belgioioso,+2,+20121+Milano+MI/@45.4675956,9.1899774,17z/data=!3m1!4b1!4m6!3m5!1s0x4786c6b1d0e9fb53:0xd9ec52801c3f3697!8m2!3d45.4675919!4d9.1925523!16s%2Fg%2F11bw42x8wk?entry=ttu",
+                                            "description": "Vantando più di trecento anni di storia, può essere considerato la memoria storica della città, con un’atmosfera di fine Ottocento e una cucina alla vecchia maniera tra piatti tipici milanesi e ricette tradizionali. Da provare il risotto con le rane, i nervetti, cervella e animelle."
+                                        },
+                                        "eat_18": {
+                                            "title": "La Brisa",
+                                            "address": "Via Brisa 15",
+                                            "gmaps": "https://www.google.com/maps/place/Via+Brisa,+15,+20123+Milano+MI/@45.4653249,9.1776876,17z/data=!3m1!4b1!4m6!3m5!1s0x4786c153b16bfe93:0xe278fd5ce3556026!8m2!3d45.4653212!4d9.1802625!16s%2Fg%2F11cnck4rzm?entry=ttu",
+                                            "description": "Perfetto d’inverno per il menu e d’estate per l’ottimo giardino, silenziosissimo, con una bellissima magnolia e l’edera che risale su un bel muro di mattoni che trasuda Milano da tutti i giunti. Creatività ed equilibrio: immortali, il maialino da latte croccante, mostarda di mele e purea di carote all’arancia e il piccione intero al marsala con albicocche secche, asparagi e scalogno."
+                                        },
+                                        "eat_19": {
+                                            "title": "Da Giacomo Milano",
+                                            "address": "Via Sottocorno 6",
+                                            "gmaps": "https://www.google.com/maps/place/Via+Pasquale+Sottocorno,+6,+20129+Milano+MI/@45.4654139,9.2057948,17z/data=!3m1!4b1!4m6!3m5!1s0x4786c6981a6b8d01:0xd7a45f1b3720d92a!8m2!3d45.4654102!4d9.2083697!16s%2Fg%2F11c1xt_4wx?entry=ttu",
+                                            "description": "Un ingresso da vecchia trattoria, piccoli tavoli e ambiente raccolto – caratterizzato da una boiserie verde pastello molto bon ton – creano una cornice classica e sofisticata.  Meta per gli appassionati del buon pesce che qui viene cucinato in mille modi: alla griglia, al cartoccio, alla livornese, fritto, alla siciliana, alla ligure, alla mugnaia."
+                                        },
+                                        "eat_20": {
+                                            "title": "Trattoria della Pesa",
+                                            "address": "Viale Pasubio 10",
+                                            "gmaps": "https://www.google.com/maps/place/Antica+Trattoria+della+Pesa/@45.4817641,9.1814486,17z/data=!3m1!4b1!4m6!3m5!1s0x4786c13404655033:0x1980ee4081d8ea87!8m2!3d45.4817604!4d9.1840235!16s%2Fg%2F1q66sxcj3?entry=ttu",
+                                            "description": "Proposta gastronomica tradizionale lombarda in una delle ultime, gloriose osterie di Milano in cui atmosfera e cucina si fondono perfettamente. Antipasto misto di salumi con sottaceti, risotto al salto, ossobuco con risotto e per finire, lo zabaione caldo."
+                                        },
+                                        "eat_21": {
+                                            "title": "La Griglia di Varrone",
+                                            "address": "Via Toqueville 7",
+                                            "gmaps": "https://www.google.com/maps/place/Via+Alessio+di+Tocqueville,+7,+20154+Milano+MI/@45.4817641,9.1814486,17z/data=!4m6!3m5!1s0x4786c1339b97e397:0xc50918c51a3e002b!8m2!3d45.4828305!4d9.1863567!16s%2Fg%2F11c29h947t?entry=ttu",
+                                            "description": "La griglia è l’indiscussa protagonista, alimentata dal pregiato legno di quercia e illuminata dalle fiamme del fuoco vivo. Le migliori carni da tutto il mondo: da assaggiare il pregiatissimo manzo di Kobe ma anche il famoso uovo cotto a 61 °C."
+                                        },
+                                        "eat_22": {
+                                            "title": "Joia",
+                                            "address": "Vai Castaldi 18",
+                                            "gmaps": "https://www.google.com/maps/place/Via+Panfilo+Castaldi,+18,+20124+Milano+MI/@45.4769897,9.1992776,17z/data=!3m1!4b1!4m6!3m5!1s0x4786c6c79c83d60d:0xa166b1956d6b19f0!8m2!3d45.476986!4d9.2018525!16s%2Fg%2F11c3q3d305?entry=ttu",
+                                            "description": "Premiato con la stella Michelin nel 1996, è l’unico ristorante stellato vegetariano in Italia. Crocevia per gli amanti della cucina naturale e per i gourmand internazionali, propone una selezione di piatti preparati con ingredienti biologici, la maggior parte dei quali coltivati da contadini amici dello Chef. Gli ingredienti spaziano dal topinambur al pesto di erbe e semi di girasole, passando per zucca, funghi porcini e cavolo rapa."
+                                        },
+                                        "shop_1": {
+                                            "title": "DOUBLEJ",
+                                            "address": "Via Sant’Andrea 10A",
+                                            "gmaps": "https://www.google.com/maps/place/Via+Sant'Andrea,+10a,+20121+Milano+MI/data=!4m2!3m1!1s0x4786c6b07f557821:0xa64e48de1e9afd48?sa=X&ved=2ahUKEwikxK-qpdeDAxWs87sIHVDQBacQ8gF6BAgbEAA",
+                                            "description": "Della eclettica designer americana J.J.Martin, \r\n\t\tqui troverete abiti, gioielli, <em>home interior</em> e prodotti <em>lifestyle</em> caratterizzati da stampe, \r\n\t\tdisegni e colori vivaci. Lo <em>store</em> è un ambiente eclettico davvero sorprendente che vale la pena di visitare."
+                                        },
+                                        "shop_2": {
+                                            "title": "MILAURA",
+                                            "address": "Corso Garibaldi 20",
+                                            "gmaps": "https://www.google.com/maps/place/Corso+Garibaldi,+20,+20121+Milano+MI/@45.4735669,9.1811974,17z/data=!3m1!4b1!4m6!3m5!1s0x4786c14b780a2059:0x4ef36b38e0d9169e!8m2!3d45.4735632!4d9.1837723!16s%2Fg%2F11c2h2zq4l?entry=ttu",
+                                            "description": "Vero e proprio <em>concept</em> store nel quale senza trascurare lo stile, \r\n\t\ttroverete quel quid unico e originale in capi, accessori, borse, calzature, gioielli e idee regalo."
+                                        },
+                                        "shop_3": {
+                                            "title": "WAIT AND SEE",
+                                            "address": "Via Santa Marta 14",
+                                            "gmaps": "https://www.google.com/maps/place/Via+Santa+Marta,+14,+20123+Milano+MI/@45.4618329,9.1803821,17z/data=!3m1!4b1!4m6!3m5!1s0x4786c6ab34d2b123:0x6784f33a0ed47e70!8m2!3d45.4618292!4d9.182957!16s%2Fg%2F11c4hpnpk5?entry=ttu",
+                                            "description": "Questo è più di un negozio, è un concetto di stile e la sua filosofia, \"La Vita è Bella\", è evidente ovunque. \r\n\t\tLa convinzione che il lusso non debba essere definito solo dal prezzo si riflette nell’offerta internazionale e trasversale, ma allo stesso tempo accessibile."
+                                        },
+                                        "shop_4": {
+                                            "title": "CAVALLI E NASTRI",
+                                            "address": "Via Brera 2",
+                                            "gmaps": "https://www.google.com/maps/place/Via+Brera,+2,+20121+Milano+MI/@45.4694792,9.1855862,17z/data=!3m1!4b1!4m6!3m5!1s0x4786c6b2f7e4fe5f:0x779a2d7bb7d93efd!8m2!3d45.4694755!4d9.1881611!16s%2Fg%2F11c5n8knpj?entry=ttu",
+                                            "description": "Uno dei più celebri negozi di Moda Vintage e Second Hand: dalla bigiotteria americana alla couture francese, dal made in Italy ai marchi europei."
+                                        },
+                                        "shop_5": {
+                                            "title": "SLOWEAR MAN",
+                                            "address": "Via Solferino 18",
+                                            "gmaps": "https://www.google.com/maps/place/Via+Solferino,+18,+20121+Milano+MI/@45.4747421,9.1851006,17z/data=!3m1!4b1!4m6!3m5!1s0x4786c6b4d62ebb25:0xc1d682edd57b831!8m2!3d45.4747384!4d9.1876755!16s%2Fg%2F11c12mlth0?entry=ttu",
+                                            "description": "Abbigliamento, accessori e lifestyle: uno smart casual e informale per una eleganza senza tempo. "
+                                        },
+                                        "art_1": {
+                                            "title": "ROSSANA ORLANDI",
+                                            "address": "Via Matteo Bandello 14",
+                                            "gmaps": "https://www.google.com/maps/place/Via+Matteo+Bandello,+14,+20123+Milano+MI/@45.4637552,9.1641723,17z/data=!3m1!4b1!4m6!3m5!1s0x4786c1594c6824c3:0x38776d7b73088b0a!8m2!3d45.4637515!4d9.1667472!16s%2Fg%2F11c19t027h?entry=ttu",
+                                            "description": "Spazio espositivo della gran dama del design, la più nota <em>talent scout</em> del suolo italico, \r\nche con un Compasso d’oro alla carriera alle spalle, continua a scovare giovani promesse in tutto il mondo grazie alla sua inesauribile curiosità."
+                                        },
+                                        "art_2": {
+                                            "title": "NILUFAR GALLERY",
+                                            "address": "Via della Spiga 32",
+                                            "gmaps": "https://www.google.com/maps/place/Via+della+Spiga,+32,+20121+Milano+MI/@45.4708599,9.1938783,17z/data=!3m1!4b1!4m6!3m5!1s0x4786c6b0b9a7c4a9:0x149d5afea5b5b0b8!8m2!3d45.4708562!4d9.1964532!16s%2Fg%2F11cncm71x1?entry=ttu",
+                                            "description": "Interessata alle creazioni del passato ma con un occhio che guarda al futuro, Nina Yashar, la fondatrice della galleria Nilufar non smette mai di cercare nuovi talenti. \r\n\t\tPunto di riferimento per gli amanti del design storico e contemporaneo, quasi un luogo di culto tra collezionisti, appassionati di design e ricercatori."
+                                        },
+                                        "art_3": {
+                                            "title": "RAW",
+                                            "address": "Corso Magenta 10",
+                                            "gmaps": "https://www.google.com/maps/place/Corso+Magenta,+10,+20121+Milano+MI/@45.4657997,9.1770905,17z/data=!3m1!4b1!4m6!3m5!1s0x4786c153cae11585:0x6135bfc840cc79c!8m2!3d45.465796!4d9.1796654!16s%2Fg%2F11ckqrn4rx?entry=ttu",
+                                            "description": "<em>Cabinet de curiosités</em> dove riscoprire l’ispirazione decor per la propria casa o \r\n\t\tsemplicemente perdersi (per poi ritrovarsi) in uno scenario fatto di \r\n\t\toggettistica e complementi di arredo che spaziano dallo stile più antico e vintage a quello più moderno e <em>shabby</em>."
+                                        }
+                                    }
+                                }
+                            ]
+                        },
+                        {
+                            "title": "Shopping",
+                            "icon": "icons/zone_icon_2.svg",
+                            "open": false,
+                            "content": [
+                                {
+                                    "layout": "category",
+                                    "items": [
+                                        {
+                                            "id": "lc8",
+                                            "title": "Fashion",
+                                            "childs": [
+                                                "shop_1",
+                                                "shop_2",
+                                                "shop_3",
+                                                "shop_4",
+                                                "shop_5"
+                                            ]
+                                        }
+                                    ],
+                                    "nodes": {
+                                        "eat_1": {
+                                            "title": "The Bar at Ralph Lauren",
+                                            "address": "Via della Spiga 5",
+                                            "gmaps": "https://www.google.com/maps/place/Via+della+Spiga,+5,+20121+Milano+MI/@45.4689054,9.1955662,17z/data=!3m1!4b1!4m6!3m5!1s0x4786c6ba8b784da1:0xe2ca62a1ed8ee003!8m2!3d45.4689017!4d9.1981411!16s%2Fg%2F11bw3y5078?entry=ttu",
+                                            "description": "Ampia varietà di dolci della tradizione americana, come torte, muffin e biscotti, in un contesto dallo stile sofisticato e senza tempo tipico dello stilista che si ispira alla nobile campagna inglese di inizio ‘900."
+                                        },
+                                        "eat_2": {
+                                            "title": "Sant'Ambroeus",
+                                            "address": "Corso Matteotti 7",
+                                            "gmaps": "https://www.google.com/maps/place/Corso+Giacomo+Matteotti,+7,+20121+Milano+MI/@45.4689054,9.1955662,17z/data=!4m6!3m5!1s0x4786c6b0018e8d43:0xf99b16902f5108cc!8m2!3d45.4670138!4d9.1958004!16s%2Fg%2F11bw3ygdvk?entry=ttu",
+                                            "description": "Uno dei luoghi simbolo di Milano con una storia lunga (quasi) un secolo a cavallo fra due mondi, Italia e Stati Uniti. Per il rito della colazione, un’ampia selezione di cornetti, dolci di pasticceria, pancakes, yogurt e <em>porridge</em>. A ciò si affianca la tipica colazione americana a base di uova al tegamino con pancetta, avocado toast, salmone e vari paninetti."
+                                        },
+                                        "eat_3": {
+                                            "title": "Cova",
+                                            "address": "Via Monte Napoleone 8",
+                                            "gmaps": "https://www.google.com/maps/place/Via+Monte+Napoleone,+8,+20121+Milano+MI/@45.4670175,9.1932255,17z/data=!4m6!3m5!1s0x4786c6b0123ca1db:0x1ef6948c0e340ec4!8m2!3d45.4679438!4d9.1956991!16s%2Fg%2F11c244554c?entry=ttu",
+                                            "description": "Una vera e propria istituzione a Milano, luogo di incontro tra eleganza e tradizione:\r\n\t\t cannoncini, bignè, <em>mont blanc</em>, mousse, crostate, sfoglie e meringhe. \r\n\t\tLa ricetta del panettone, custodita gelosamente fin dagli inizi del XIX secolo, si è tramandata nel segreto di generazione in generazione."
+                                        },
+                                        "eat_3b": {
+                                            "title": "Ravizza 1871",
+                                            "address": "Via Ulrico Hoepli 3",
+                                            "gmaps": "https://www.google.com/maps/place/Via+Ulrico+Hoepli,+3,+20121+Milano+MI/@45.466387,9.189704,17z/data=!3m1!4b1!4m6!3m5!1s0x4786c6ae3a2a77a5:0xd3bf0d0075df8734!8m2!3d45.4663833!4d9.1922789!16s%2Fg%2F11csd0h47s?entry=ttu",
+                                            "description": "Piacevoli i tavoli all’aperto sotto il portico di via Hoepli. Piatti della tradizione siciliana quali cannoli, cassate e krapfen alla ricotta."
+                                        },
+                                        "eat_4": {
+                                            "title": "Marchesi 1824",
+                                            "address": "Via Monte Napoleone 9",
+                                            "gmaps": "https://www.google.com/maps/place/Galleria+Vittorio+Emanuele+II/@45.4657417,9.18845,18z/data=!3m2!4b1!5s0x4786b70022af471d:0xdacfde6063ee408!4m6!3m5!1s0x47793506fd86b6c3:0x270b9ca95809d416!8m2!3d45.4658434!4d9.1899401!16zL20vMDM3ZDBo?entry=ttu",
+                                            "description": "Dal 1824, è simbolo dello stile milanese con una selezione di alta pasticceria \r\n\t\tdolce e salata, brioche, fagottini, torte e quello che è il loro cavallo di battaglia: \r\n\t\til panettone. Da non perdere, le creme e le confetture, i cioccolatini e le caramelle.\r\n\t\t Per non parlare del packaging che si adatta ai diversi prodotti e alle diverse festività."
+                                        },
+                                        "eat_5": {
+                                            "title": "Rivareno",
+                                            "address": "Via Mercato 20",
+                                            "gmaps": "https://www.google.com/maps/search/Via+Mercato+20/@45.4657417,9.18845,18z?entry=ttu",
+                                            "description": "Gelato soffice, mantecato il giusto, affidato a materie prime di ottima qualità, privo di grassi idrogenati, conservanti, coloranti. Da provare “Alice”, un mascarpone al marsala con crema di gianduia e “Contessa”, crema di mandorle e nocciola, con amaretti e mandorle caramellate."
+                                        },
+                                        "eat_6": {
+                                            "title": "Iginio Massari",
+                                            "address": "Via Marconi 4, corner of Piazza Diaz",
+                                            "gmaps": "https://www.google.com/maps/place/Via+Guglielmo+Marconi,+4,+20123+Milano+MI/@45.4635786,9.1878435,17.75z/data=!4m6!3m5!1s0x4786c6aea5d07041:0x3633ffb7bfb67901!8m2!3d45.4631082!4d9.1898138!16s%2Fg%2F11f5vbbfzj?entry=ttu",
+                                            "description": "Dal più grande Maestro Pasticcere italiano nel mondo, un assortimento di cannoncini e bignè, diversi tipi di dessert mignon, dalla sacher al tiramisù, tartellette, macaron, semifreddi e pasticceria salata."
+                                        },
+                                        "eat_7": {
+                                            "title": "Il Salumaio di Montenapoleone",
+                                            "address": "Via Santo Spirito 10",
+                                            "gmaps": "https://www.google.com/maps/place/Il+Salumaio+di+Montenapoleone/@45.469854,9.1920963,17z/data=!3m1!4b1!4m6!3m5!1s0x4786c6b0f01d8431:0xbc9b82e1d6496999!8m2!3d45.4698503!4d9.1946712!16s%2Fg%2F11byp84s69?entry=ttu",
+                                            "description": "Uno dei ristoranti-bistrot più blasonati del capoluogo, occupa il sontuoso cortile e una bella porzione del magnifico Palazzo Bagatti Valsecchi, collocandosi ai primissimi posti di un’ipotetica classifica dei locali più belli di Milano. Menu iper tradizionale: crespelle, tortellini al ragù, lasagne, cotoletta."
+                                        },
+                                        "eat_8": {
+                                            "title": "Paper Moon Giardino",
+                                            "address": "Via Bagutta 12",
+                                            "gmaps": "https://www.google.com/maps/place/Via+Bagutta,+12,+20121+Milano+MI/@45.4675862,9.1941588,17z/data=!3m1!4b1!4m6!3m5!1s0x4786c6baa8aa9a39:0xca337eaf3261d87c!8m2!3d45.4675825!4d9.1967337!16s%2Fg%2F11csfj6ym8?entry=ttu",
+                                            "description": "Nell’ottocentesco Palazzo della nobile famiglia milanese Reina, il pesce è il grande protagonista. Dai crudi come antipasti, all’immancabile fritto misto, dai ravioli ripieni di burrata con gamberi rossi, alle linguine ai frutti di mare. Non meno interessante la proposta di carne: cotoletta alla milanese presentata con un’impanatura di grissini e tartare di manzo con funghi selvatici."
+                                        },
+                                        "eat_9": {
+                                            "title": "Fioraio Bianchi",
+                                            "address": "Via Montebello 7",
+                                            "gmaps": "https://www.google.com/maps/place/Via+Montebello,+7,+20121+Milano+MI/@45.4675862,9.1941588,17z/data=!4m6!3m5!1s0x4786c6b53d320bf5:0xfe42901efdbb3f53!8m2!3d45.4752888!4d9.1891169!16s%2Fg%2F11c23xz22y?entry=ttu",
+                                            "description": "I fiori sono soprattutto un ornamento olfattivo, in un bistrot dal sapore parigino che risulta romantico proprio per la semplicità dei pochi e piccoli tavoli di legno. Piatti della cucina italiana che affonda le sue radici nelle tradizioni, reinterpretandole con sensibilità contemporanea. "
+                                        },
+                                        "eat_10": {
+                                            "title": "Lùbar",
+                                            "address": "Via Palestro 16",
+                                            "gmaps": "https://www.google.com/maps/place/Via+Palestro,+16,+20121+Milano+MI/@45.4752925,9.186542,17z/data=!4m6!3m5!1s0x4786c6b995f3b10b:0x53e03d3984ddcf3d!8m2!3d45.4724972!4d9.1997836!16s%2Fg%2F11b8v7vt17?entry=ttu",
+                                            "description": "Dalla Sicilia alla Villa Reale di Milano: un bistrot elegante e raffinato quasi che fosse \r\n\t\tuna vera e propria <em>orangerie orientale</em>, dallo stile ricercato e incantevole per gli amanti dello <em>slow street food</em>. \r\n\t\tDa non perdere le polpette di melanzane e gli arancini con gamberetti e pistacchio che è possibile accompagnare con un superbo vino siciliano."
+                                        },
+                                        "eat_11": {
+                                            "title": "N’ombra de vin",
+                                            "address": "Via San Marco 2",
+                                            "gmaps": "https://www.google.com/maps/place/Via+S.+Marco,+2,+20121+Milano+MI/@45.4725009,9.1972087,17z/data=!4m6!3m5!1s0x4786c6b4bf9445bd:0x20e83ee7e922deb!8m2!3d45.4735071!4d9.1881126!16s%2Fg%2F11bw4rbd9_?entry=ttu",
+                                            "description": "Luogo particolarmente suggestivo quando si parla di vino a Milano, sorge al posto del vecchio refettorio del ‘500 dei Frati Agostiniani. La carta dei vini al calice comprende più di trenta etichette, di cui almeno un terzo francesi, tra produttori grandi e piccoli ma molto conosciuti da chi ama il buon vino. Il mercoledì e il giovedì si suona dal vivo, mentre nelle altre sere è facile trovare un dj."
+                                        },
+                                        "eat_12": {
+                                            "title": "Nottingham Forest",
+                                            "address": "Viale Piave 1",
+                                            "gmaps": "https://www.google.com/maps/place/Viale+Piave,+20129+Milano+MI/@45.4735108,9.1855377,17z/data=!4m6!3m5!1s0x4786c6be78ea9163:0xeb1ae35d21f3875!8m2!3d45.4707822!4d9.2068613!16s%2Fg%2F1tdjvx9t?entry=ttu",
+                                            "description": "Uno dei migliori cocktail bar al mondo, opera del genio italiano Dario Comini: si va dai drink molecolari a quelli fusion fino ai caraibici. Già solo sfogliare la drink list è un’esperienza divertente. I drink vengono serviti in bicchieri assurdi (a forma di teschio, di vasca da bagno, di conchiglia…) che fanno sgranare gli occhi, come l’arredo tropical-piratesco del piccolo locale."
+                                        },
+                                        "eat_13": {
+                                            "title": "Eppol",
+                                            "address": "Via Malpighi 7",
+                                            "gmaps": "https://www.google.com/maps/place/Via+Marcello+Malpighi,+7,+20129+Milano+MI/@45.474847,9.2048879,17z/data=!3m1!4b1!4m6!3m5!1s0x4786c6bf77ef215f:0xc9841ae7a61ac26f!8m2!3d45.4748433!4d9.2074628!16s%2Fg%2F11bw3y1cxj?entry=ttu",
+                                            "description": "Arredato con mobili di modernariato e antiquariato, luce soffusa,\r\n\t\t oggetti che sembrano spuntare da qualche <em>caravansérail</em> sperduto per il mondo e una parete con giardino verticale, \r\n\t\t qui la tradizione milanese incontra l’underground cittadino. La drink list è un crocevia di prodotti, spezie, \r\n\t\tdistillati di qualità, liquori nazionali e non, che vengono abilmente miscelati per creare cocktail che sanno di tradizione e di sperimentazione."
+                                        },
+                                        "eat_14": {
+                                            "title": "Terrazza 12",
+                                            "address": "Via Durini 28",
+                                            "gmaps": "https://www.google.com/maps/place/Via+Durini,+28,+20122+Milano+MI/@45.4655698,9.1959874,17z/data=!3m1!4b1!4m6!3m5!1s0x4786c6a521dd4849:0xe806279515a2cbc!8m2!3d45.4655661!4d9.1985623!16s%2Fg%2F11b8v4c8vm?entry=ttu",
+                                            "description": "All’ultimo piano, del Brian&Barry Building che domina piazza San Babila, un raffinato lounge bar che richiama \r\n\t\tle eleganti atmosfere degli anni ’50 con una drink list di ispirazione internazionale e cocktails preparati da mixologist esperti. "
+                                        },
+                                        "eat_15": {
+                                            "title": "Ceresio 7",
+                                            "address": "Via Ceresio 7",
+                                            "gmaps": "https://www.google.com/maps/place/Ceresio+7+Pools+%26+Restaurant/@45.483454,9.1778108,17z/data=!3m2!4b1!5s0x4786c130ec011305:0x8168f0555f4cf79d!4m6!3m5!1s0x4786c130c262a57b:0xc0daed4fc7bf7b78!8m2!3d45.4834503!4d9.1803857!16s%2Fg%2F11c3k52tqn?entry=ttu",
+                                            "description": "Sul tetto dello storico palazzo dell’Enel (ora del gruppo di moda Dsquared) è uno scenografico \r\n\t\tristorante e american bar in cui sorseggiare un drink a bordo piscina in perfetto stile newyorkese."
+                                        },
+                                        "eat_16": {
+                                            "title": "Solferino",
+                                            "address": "Via Castelfidardo 2",
+                                            "gmaps": "https://www.google.com/maps/place/Via+Castelfidardo,+2,+20121+Milano+MI/@45.4780913,9.1859061,17z/data=!3m1!4b1!4m6!3m5!1s0x4786c6cab514abdb:0xfce4fc1241f9a943!8m2!3d45.4780876!4d9.188481!16s%2Fg%2F11csf63skc?entry=ttu",
+                                            "description": "Noto ristorante sin dal 1909, che fa della cucina della tradizione milanese il suo punto di forza. \r\n\t\tAmbiente curato, con grandi specchi e molti fiori. \r\n\t\tImmancabili la cotoletta “vestita” con pomodorini e rucola e l'ossobuco di vitello con risotto giallo."
+                                        },
+                                        "eat_17": {
+                                            "title": "Antico Ristorante Boeucc",
+                                            "address": "Piazza Belgioioso 2",
+                                            "gmaps": "https://www.google.com/maps/place/Piazza+Belgioioso,+2,+20121+Milano+MI/@45.4675956,9.1899774,17z/data=!3m1!4b1!4m6!3m5!1s0x4786c6b1d0e9fb53:0xd9ec52801c3f3697!8m2!3d45.4675919!4d9.1925523!16s%2Fg%2F11bw42x8wk?entry=ttu",
+                                            "description": "Vantando più di trecento anni di storia, può essere considerato la memoria storica della città, con un’atmosfera di fine Ottocento e una cucina alla vecchia maniera tra piatti tipici milanesi e ricette tradizionali. Da provare il risotto con le rane, i nervetti, cervella e animelle."
+                                        },
+                                        "eat_18": {
+                                            "title": "La Brisa",
+                                            "address": "Via Brisa 15",
+                                            "gmaps": "https://www.google.com/maps/place/Via+Brisa,+15,+20123+Milano+MI/@45.4653249,9.1776876,17z/data=!3m1!4b1!4m6!3m5!1s0x4786c153b16bfe93:0xe278fd5ce3556026!8m2!3d45.4653212!4d9.1802625!16s%2Fg%2F11cnck4rzm?entry=ttu",
+                                            "description": "Perfetto d’inverno per il menu e d’estate per l’ottimo giardino, silenziosissimo, con una bellissima magnolia e l’edera che risale su un bel muro di mattoni che trasuda Milano da tutti i giunti. Creatività ed equilibrio: immortali, il maialino da latte croccante, mostarda di mele e purea di carote all’arancia e il piccione intero al marsala con albicocche secche, asparagi e scalogno."
+                                        },
+                                        "eat_19": {
+                                            "title": "Da Giacomo Milano",
+                                            "address": "Via Sottocorno 6",
+                                            "gmaps": "https://www.google.com/maps/place/Via+Pasquale+Sottocorno,+6,+20129+Milano+MI/@45.4654139,9.2057948,17z/data=!3m1!4b1!4m6!3m5!1s0x4786c6981a6b8d01:0xd7a45f1b3720d92a!8m2!3d45.4654102!4d9.2083697!16s%2Fg%2F11c1xt_4wx?entry=ttu",
+                                            "description": "Un ingresso da vecchia trattoria, piccoli tavoli e ambiente raccolto – caratterizzato da una boiserie verde pastello molto bon ton – creano una cornice classica e sofisticata.  Meta per gli appassionati del buon pesce che qui viene cucinato in mille modi: alla griglia, al cartoccio, alla livornese, fritto, alla siciliana, alla ligure, alla mugnaia."
+                                        },
+                                        "eat_20": {
+                                            "title": "Trattoria della Pesa",
+                                            "address": "Viale Pasubio 10",
+                                            "gmaps": "https://www.google.com/maps/place/Antica+Trattoria+della+Pesa/@45.4817641,9.1814486,17z/data=!3m1!4b1!4m6!3m5!1s0x4786c13404655033:0x1980ee4081d8ea87!8m2!3d45.4817604!4d9.1840235!16s%2Fg%2F1q66sxcj3?entry=ttu",
+                                            "description": "Proposta gastronomica tradizionale lombarda in una delle ultime, gloriose osterie di Milano in cui atmosfera e cucina si fondono perfettamente. Antipasto misto di salumi con sottaceti, risotto al salto, ossobuco con risotto e per finire, lo zabaione caldo."
+                                        },
+                                        "eat_21": {
+                                            "title": "La Griglia di Varrone",
+                                            "address": "Via Toqueville 7",
+                                            "gmaps": "https://www.google.com/maps/place/Via+Alessio+di+Tocqueville,+7,+20154+Milano+MI/@45.4817641,9.1814486,17z/data=!4m6!3m5!1s0x4786c1339b97e397:0xc50918c51a3e002b!8m2!3d45.4828305!4d9.1863567!16s%2Fg%2F11c29h947t?entry=ttu",
+                                            "description": "La griglia è l’indiscussa protagonista, alimentata dal pregiato legno di quercia e illuminata dalle fiamme del fuoco vivo. Le migliori carni da tutto il mondo: da assaggiare il pregiatissimo manzo di Kobe ma anche il famoso uovo cotto a 61 °C."
+                                        },
+                                        "eat_22": {
+                                            "title": "Joia",
+                                            "address": "Vai Castaldi 18",
+                                            "gmaps": "https://www.google.com/maps/place/Via+Panfilo+Castaldi,+18,+20124+Milano+MI/@45.4769897,9.1992776,17z/data=!3m1!4b1!4m6!3m5!1s0x4786c6c79c83d60d:0xa166b1956d6b19f0!8m2!3d45.476986!4d9.2018525!16s%2Fg%2F11c3q3d305?entry=ttu",
+                                            "description": "Premiato con la stella Michelin nel 1996, è l’unico ristorante stellato vegetariano in Italia. Crocevia per gli amanti della cucina naturale e per i gourmand internazionali, propone una selezione di piatti preparati con ingredienti biologici, la maggior parte dei quali coltivati da contadini amici dello Chef. Gli ingredienti spaziano dal topinambur al pesto di erbe e semi di girasole, passando per zucca, funghi porcini e cavolo rapa."
+                                        },
+                                        "shop_1": {
+                                            "title": "DOUBLEJ",
+                                            "address": "Via Sant’Andrea 10A",
+                                            "gmaps": "https://www.google.com/maps/place/Via+Sant'Andrea,+10a,+20121+Milano+MI/data=!4m2!3m1!1s0x4786c6b07f557821:0xa64e48de1e9afd48?sa=X&ved=2ahUKEwikxK-qpdeDAxWs87sIHVDQBacQ8gF6BAgbEAA",
+                                            "description": "Della eclettica designer americana J.J.Martin, \r\n\t\tqui troverete abiti, gioielli, <em>home interior</em> e prodotti <em>lifestyle</em> caratterizzati da stampe, \r\n\t\tdisegni e colori vivaci. Lo <em>store</em> è un ambiente eclettico davvero sorprendente che vale la pena di visitare."
+                                        },
+                                        "shop_2": {
+                                            "title": "MILAURA",
+                                            "address": "Corso Garibaldi 20",
+                                            "gmaps": "https://www.google.com/maps/place/Corso+Garibaldi,+20,+20121+Milano+MI/@45.4735669,9.1811974,17z/data=!3m1!4b1!4m6!3m5!1s0x4786c14b780a2059:0x4ef36b38e0d9169e!8m2!3d45.4735632!4d9.1837723!16s%2Fg%2F11c2h2zq4l?entry=ttu",
+                                            "description": "Vero e proprio <em>concept</em> store nel quale senza trascurare lo stile, \r\n\t\ttroverete quel quid unico e originale in capi, accessori, borse, calzature, gioielli e idee regalo."
+                                        },
+                                        "shop_3": {
+                                            "title": "WAIT AND SEE",
+                                            "address": "Via Santa Marta 14",
+                                            "gmaps": "https://www.google.com/maps/place/Via+Santa+Marta,+14,+20123+Milano+MI/@45.4618329,9.1803821,17z/data=!3m1!4b1!4m6!3m5!1s0x4786c6ab34d2b123:0x6784f33a0ed47e70!8m2!3d45.4618292!4d9.182957!16s%2Fg%2F11c4hpnpk5?entry=ttu",
+                                            "description": "Questo è più di un negozio, è un concetto di stile e la sua filosofia, \"La Vita è Bella\", è evidente ovunque. \r\n\t\tLa convinzione che il lusso non debba essere definito solo dal prezzo si riflette nell’offerta internazionale e trasversale, ma allo stesso tempo accessibile."
+                                        },
+                                        "shop_4": {
+                                            "title": "CAVALLI E NASTRI",
+                                            "address": "Via Brera 2",
+                                            "gmaps": "https://www.google.com/maps/place/Via+Brera,+2,+20121+Milano+MI/@45.4694792,9.1855862,17z/data=!3m1!4b1!4m6!3m5!1s0x4786c6b2f7e4fe5f:0x779a2d7bb7d93efd!8m2!3d45.4694755!4d9.1881611!16s%2Fg%2F11c5n8knpj?entry=ttu",
+                                            "description": "Uno dei più celebri negozi di Moda Vintage e Second Hand: dalla bigiotteria americana alla couture francese, dal made in Italy ai marchi europei."
+                                        },
+                                        "shop_5": {
+                                            "title": "SLOWEAR MAN",
+                                            "address": "Via Solferino 18",
+                                            "gmaps": "https://www.google.com/maps/place/Via+Solferino,+18,+20121+Milano+MI/@45.4747421,9.1851006,17z/data=!3m1!4b1!4m6!3m5!1s0x4786c6b4d62ebb25:0xc1d682edd57b831!8m2!3d45.4747384!4d9.1876755!16s%2Fg%2F11c12mlth0?entry=ttu",
+                                            "description": "Abbigliamento, accessori e lifestyle: uno smart casual e informale per una eleganza senza tempo. "
+                                        },
+                                        "art_1": {
+                                            "title": "ROSSANA ORLANDI",
+                                            "address": "Via Matteo Bandello 14",
+                                            "gmaps": "https://www.google.com/maps/place/Via+Matteo+Bandello,+14,+20123+Milano+MI/@45.4637552,9.1641723,17z/data=!3m1!4b1!4m6!3m5!1s0x4786c1594c6824c3:0x38776d7b73088b0a!8m2!3d45.4637515!4d9.1667472!16s%2Fg%2F11c19t027h?entry=ttu",
+                                            "description": "Spazio espositivo della gran dama del design, la più nota <em>talent scout</em> del suolo italico, \r\nche con un Compasso d’oro alla carriera alle spalle, continua a scovare giovani promesse in tutto il mondo grazie alla sua inesauribile curiosità."
+                                        },
+                                        "art_2": {
+                                            "title": "NILUFAR GALLERY",
+                                            "address": "Via della Spiga 32",
+                                            "gmaps": "https://www.google.com/maps/place/Via+della+Spiga,+32,+20121+Milano+MI/@45.4708599,9.1938783,17z/data=!3m1!4b1!4m6!3m5!1s0x4786c6b0b9a7c4a9:0x149d5afea5b5b0b8!8m2!3d45.4708562!4d9.1964532!16s%2Fg%2F11cncm71x1?entry=ttu",
+                                            "description": "Interessata alle creazioni del passato ma con un occhio che guarda al futuro, Nina Yashar, la fondatrice della galleria Nilufar non smette mai di cercare nuovi talenti. \r\n\t\tPunto di riferimento per gli amanti del design storico e contemporaneo, quasi un luogo di culto tra collezionisti, appassionati di design e ricercatori."
+                                        },
+                                        "art_3": {
+                                            "title": "RAW",
+                                            "address": "Corso Magenta 10",
+                                            "gmaps": "https://www.google.com/maps/place/Corso+Magenta,+10,+20121+Milano+MI/@45.4657997,9.1770905,17z/data=!3m1!4b1!4m6!3m5!1s0x4786c153cae11585:0x6135bfc840cc79c!8m2!3d45.465796!4d9.1796654!16s%2Fg%2F11ckqrn4rx?entry=ttu",
+                                            "description": "<em>Cabinet de curiosités</em> dove riscoprire l’ispirazione decor per la propria casa o \r\n\t\tsemplicemente perdersi (per poi ritrovarsi) in uno scenario fatto di \r\n\t\toggettistica e complementi di arredo che spaziano dallo stile più antico e vintage a quello più moderno e <em>shabby</em>."
+                                        }
+                                    }
+                                }
+                            ]
+                        },
+                        {
+                            "title": "Arte & Design",
+                            "icon": "icons/zone_icon_3.svg",
+                            "open": false,
+                            "content": [
+                                {
+                                    "layout": "category",
+                                    "items": [
+                                        {
+                                            "id": "lc9",
+                                            "title": "Design",
+                                            "childs": [
+                                                "art_1",
+                                                "art_2",
+                                                "art_3"
+                                            ]
+                                        }
+                                    ],
+                                    "nodes": {
+                                        "eat_1": {
+                                            "title": "The Bar at Ralph Lauren",
+                                            "address": "Via della Spiga 5",
+                                            "gmaps": "https://www.google.com/maps/place/Via+della+Spiga,+5,+20121+Milano+MI/@45.4689054,9.1955662,17z/data=!3m1!4b1!4m6!3m5!1s0x4786c6ba8b784da1:0xe2ca62a1ed8ee003!8m2!3d45.4689017!4d9.1981411!16s%2Fg%2F11bw3y5078?entry=ttu",
+                                            "description": "Ampia varietà di dolci della tradizione americana, come torte, muffin e biscotti, in un contesto dallo stile sofisticato e senza tempo tipico dello stilista che si ispira alla nobile campagna inglese di inizio ‘900."
+                                        },
+                                        "eat_2": {
+                                            "title": "Sant'Ambroeus",
+                                            "address": "Corso Matteotti 7",
+                                            "gmaps": "https://www.google.com/maps/place/Corso+Giacomo+Matteotti,+7,+20121+Milano+MI/@45.4689054,9.1955662,17z/data=!4m6!3m5!1s0x4786c6b0018e8d43:0xf99b16902f5108cc!8m2!3d45.4670138!4d9.1958004!16s%2Fg%2F11bw3ygdvk?entry=ttu",
+                                            "description": "Uno dei luoghi simbolo di Milano con una storia lunga (quasi) un secolo a cavallo fra due mondi, Italia e Stati Uniti. Per il rito della colazione, un’ampia selezione di cornetti, dolci di pasticceria, pancakes, yogurt e <em>porridge</em>. A ciò si affianca la tipica colazione americana a base di uova al tegamino con pancetta, avocado toast, salmone e vari paninetti."
+                                        },
+                                        "eat_3": {
+                                            "title": "Cova",
+                                            "address": "Via Monte Napoleone 8",
+                                            "gmaps": "https://www.google.com/maps/place/Via+Monte+Napoleone,+8,+20121+Milano+MI/@45.4670175,9.1932255,17z/data=!4m6!3m5!1s0x4786c6b0123ca1db:0x1ef6948c0e340ec4!8m2!3d45.4679438!4d9.1956991!16s%2Fg%2F11c244554c?entry=ttu",
+                                            "description": "Una vera e propria istituzione a Milano, luogo di incontro tra eleganza e tradizione:\r\n\t\t cannoncini, bignè, <em>mont blanc</em>, mousse, crostate, sfoglie e meringhe. \r\n\t\tLa ricetta del panettone, custodita gelosamente fin dagli inizi del XIX secolo, si è tramandata nel segreto di generazione in generazione."
+                                        },
+                                        "eat_3b": {
+                                            "title": "Ravizza 1871",
+                                            "address": "Via Ulrico Hoepli 3",
+                                            "gmaps": "https://www.google.com/maps/place/Via+Ulrico+Hoepli,+3,+20121+Milano+MI/@45.466387,9.189704,17z/data=!3m1!4b1!4m6!3m5!1s0x4786c6ae3a2a77a5:0xd3bf0d0075df8734!8m2!3d45.4663833!4d9.1922789!16s%2Fg%2F11csd0h47s?entry=ttu",
+                                            "description": "Piacevoli i tavoli all’aperto sotto il portico di via Hoepli. Piatti della tradizione siciliana quali cannoli, cassate e krapfen alla ricotta."
+                                        },
+                                        "eat_4": {
+                                            "title": "Marchesi 1824",
+                                            "address": "Via Monte Napoleone 9",
+                                            "gmaps": "https://www.google.com/maps/place/Galleria+Vittorio+Emanuele+II/@45.4657417,9.18845,18z/data=!3m2!4b1!5s0x4786b70022af471d:0xdacfde6063ee408!4m6!3m5!1s0x47793506fd86b6c3:0x270b9ca95809d416!8m2!3d45.4658434!4d9.1899401!16zL20vMDM3ZDBo?entry=ttu",
+                                            "description": "Dal 1824, è simbolo dello stile milanese con una selezione di alta pasticceria \r\n\t\tdolce e salata, brioche, fagottini, torte e quello che è il loro cavallo di battaglia: \r\n\t\til panettone. Da non perdere, le creme e le confetture, i cioccolatini e le caramelle.\r\n\t\t Per non parlare del packaging che si adatta ai diversi prodotti e alle diverse festività."
+                                        },
+                                        "eat_5": {
+                                            "title": "Rivareno",
+                                            "address": "Via Mercato 20",
+                                            "gmaps": "https://www.google.com/maps/search/Via+Mercato+20/@45.4657417,9.18845,18z?entry=ttu",
+                                            "description": "Gelato soffice, mantecato il giusto, affidato a materie prime di ottima qualità, privo di grassi idrogenati, conservanti, coloranti. Da provare “Alice”, un mascarpone al marsala con crema di gianduia e “Contessa”, crema di mandorle e nocciola, con amaretti e mandorle caramellate."
+                                        },
+                                        "eat_6": {
+                                            "title": "Iginio Massari",
+                                            "address": "Via Marconi 4, corner of Piazza Diaz",
+                                            "gmaps": "https://www.google.com/maps/place/Via+Guglielmo+Marconi,+4,+20123+Milano+MI/@45.4635786,9.1878435,17.75z/data=!4m6!3m5!1s0x4786c6aea5d07041:0x3633ffb7bfb67901!8m2!3d45.4631082!4d9.1898138!16s%2Fg%2F11f5vbbfzj?entry=ttu",
+                                            "description": "Dal più grande Maestro Pasticcere italiano nel mondo, un assortimento di cannoncini e bignè, diversi tipi di dessert mignon, dalla sacher al tiramisù, tartellette, macaron, semifreddi e pasticceria salata."
+                                        },
+                                        "eat_7": {
+                                            "title": "Il Salumaio di Montenapoleone",
+                                            "address": "Via Santo Spirito 10",
+                                            "gmaps": "https://www.google.com/maps/place/Il+Salumaio+di+Montenapoleone/@45.469854,9.1920963,17z/data=!3m1!4b1!4m6!3m5!1s0x4786c6b0f01d8431:0xbc9b82e1d6496999!8m2!3d45.4698503!4d9.1946712!16s%2Fg%2F11byp84s69?entry=ttu",
+                                            "description": "Uno dei ristoranti-bistrot più blasonati del capoluogo, occupa il sontuoso cortile e una bella porzione del magnifico Palazzo Bagatti Valsecchi, collocandosi ai primissimi posti di un’ipotetica classifica dei locali più belli di Milano. Menu iper tradizionale: crespelle, tortellini al ragù, lasagne, cotoletta."
+                                        },
+                                        "eat_8": {
+                                            "title": "Paper Moon Giardino",
+                                            "address": "Via Bagutta 12",
+                                            "gmaps": "https://www.google.com/maps/place/Via+Bagutta,+12,+20121+Milano+MI/@45.4675862,9.1941588,17z/data=!3m1!4b1!4m6!3m5!1s0x4786c6baa8aa9a39:0xca337eaf3261d87c!8m2!3d45.4675825!4d9.1967337!16s%2Fg%2F11csfj6ym8?entry=ttu",
+                                            "description": "Nell’ottocentesco Palazzo della nobile famiglia milanese Reina, il pesce è il grande protagonista. Dai crudi come antipasti, all’immancabile fritto misto, dai ravioli ripieni di burrata con gamberi rossi, alle linguine ai frutti di mare. Non meno interessante la proposta di carne: cotoletta alla milanese presentata con un’impanatura di grissini e tartare di manzo con funghi selvatici."
+                                        },
+                                        "eat_9": {
+                                            "title": "Fioraio Bianchi",
+                                            "address": "Via Montebello 7",
+                                            "gmaps": "https://www.google.com/maps/place/Via+Montebello,+7,+20121+Milano+MI/@45.4675862,9.1941588,17z/data=!4m6!3m5!1s0x4786c6b53d320bf5:0xfe42901efdbb3f53!8m2!3d45.4752888!4d9.1891169!16s%2Fg%2F11c23xz22y?entry=ttu",
+                                            "description": "I fiori sono soprattutto un ornamento olfattivo, in un bistrot dal sapore parigino che risulta romantico proprio per la semplicità dei pochi e piccoli tavoli di legno. Piatti della cucina italiana che affonda le sue radici nelle tradizioni, reinterpretandole con sensibilità contemporanea. "
+                                        },
+                                        "eat_10": {
+                                            "title": "Lùbar",
+                                            "address": "Via Palestro 16",
+                                            "gmaps": "https://www.google.com/maps/place/Via+Palestro,+16,+20121+Milano+MI/@45.4752925,9.186542,17z/data=!4m6!3m5!1s0x4786c6b995f3b10b:0x53e03d3984ddcf3d!8m2!3d45.4724972!4d9.1997836!16s%2Fg%2F11b8v7vt17?entry=ttu",
+                                            "description": "Dalla Sicilia alla Villa Reale di Milano: un bistrot elegante e raffinato quasi che fosse \r\n\t\tuna vera e propria <em>orangerie orientale</em>, dallo stile ricercato e incantevole per gli amanti dello <em>slow street food</em>. \r\n\t\tDa non perdere le polpette di melanzane e gli arancini con gamberetti e pistacchio che è possibile accompagnare con un superbo vino siciliano."
+                                        },
+                                        "eat_11": {
+                                            "title": "N’ombra de vin",
+                                            "address": "Via San Marco 2",
+                                            "gmaps": "https://www.google.com/maps/place/Via+S.+Marco,+2,+20121+Milano+MI/@45.4725009,9.1972087,17z/data=!4m6!3m5!1s0x4786c6b4bf9445bd:0x20e83ee7e922deb!8m2!3d45.4735071!4d9.1881126!16s%2Fg%2F11bw4rbd9_?entry=ttu",
+                                            "description": "Luogo particolarmente suggestivo quando si parla di vino a Milano, sorge al posto del vecchio refettorio del ‘500 dei Frati Agostiniani. La carta dei vini al calice comprende più di trenta etichette, di cui almeno un terzo francesi, tra produttori grandi e piccoli ma molto conosciuti da chi ama il buon vino. Il mercoledì e il giovedì si suona dal vivo, mentre nelle altre sere è facile trovare un dj."
+                                        },
+                                        "eat_12": {
+                                            "title": "Nottingham Forest",
+                                            "address": "Viale Piave 1",
+                                            "gmaps": "https://www.google.com/maps/place/Viale+Piave,+20129+Milano+MI/@45.4735108,9.1855377,17z/data=!4m6!3m5!1s0x4786c6be78ea9163:0xeb1ae35d21f3875!8m2!3d45.4707822!4d9.2068613!16s%2Fg%2F1tdjvx9t?entry=ttu",
+                                            "description": "Uno dei migliori cocktail bar al mondo, opera del genio italiano Dario Comini: si va dai drink molecolari a quelli fusion fino ai caraibici. Già solo sfogliare la drink list è un’esperienza divertente. I drink vengono serviti in bicchieri assurdi (a forma di teschio, di vasca da bagno, di conchiglia…) che fanno sgranare gli occhi, come l’arredo tropical-piratesco del piccolo locale."
+                                        },
+                                        "eat_13": {
+                                            "title": "Eppol",
+                                            "address": "Via Malpighi 7",
+                                            "gmaps": "https://www.google.com/maps/place/Via+Marcello+Malpighi,+7,+20129+Milano+MI/@45.474847,9.2048879,17z/data=!3m1!4b1!4m6!3m5!1s0x4786c6bf77ef215f:0xc9841ae7a61ac26f!8m2!3d45.4748433!4d9.2074628!16s%2Fg%2F11bw3y1cxj?entry=ttu",
+                                            "description": "Arredato con mobili di modernariato e antiquariato, luce soffusa,\r\n\t\t oggetti che sembrano spuntare da qualche <em>caravansérail</em> sperduto per il mondo e una parete con giardino verticale, \r\n\t\t qui la tradizione milanese incontra l’underground cittadino. La drink list è un crocevia di prodotti, spezie, \r\n\t\tdistillati di qualità, liquori nazionali e non, che vengono abilmente miscelati per creare cocktail che sanno di tradizione e di sperimentazione."
+                                        },
+                                        "eat_14": {
+                                            "title": "Terrazza 12",
+                                            "address": "Via Durini 28",
+                                            "gmaps": "https://www.google.com/maps/place/Via+Durini,+28,+20122+Milano+MI/@45.4655698,9.1959874,17z/data=!3m1!4b1!4m6!3m5!1s0x4786c6a521dd4849:0xe806279515a2cbc!8m2!3d45.4655661!4d9.1985623!16s%2Fg%2F11b8v4c8vm?entry=ttu",
+                                            "description": "All’ultimo piano, del Brian&Barry Building che domina piazza San Babila, un raffinato lounge bar che richiama \r\n\t\tle eleganti atmosfere degli anni ’50 con una drink list di ispirazione internazionale e cocktails preparati da mixologist esperti. "
+                                        },
+                                        "eat_15": {
+                                            "title": "Ceresio 7",
+                                            "address": "Via Ceresio 7",
+                                            "gmaps": "https://www.google.com/maps/place/Ceresio+7+Pools+%26+Restaurant/@45.483454,9.1778108,17z/data=!3m2!4b1!5s0x4786c130ec011305:0x8168f0555f4cf79d!4m6!3m5!1s0x4786c130c262a57b:0xc0daed4fc7bf7b78!8m2!3d45.4834503!4d9.1803857!16s%2Fg%2F11c3k52tqn?entry=ttu",
+                                            "description": "Sul tetto dello storico palazzo dell’Enel (ora del gruppo di moda Dsquared) è uno scenografico \r\n\t\tristorante e american bar in cui sorseggiare un drink a bordo piscina in perfetto stile newyorkese."
+                                        },
+                                        "eat_16": {
+                                            "title": "Solferino",
+                                            "address": "Via Castelfidardo 2",
+                                            "gmaps": "https://www.google.com/maps/place/Via+Castelfidardo,+2,+20121+Milano+MI/@45.4780913,9.1859061,17z/data=!3m1!4b1!4m6!3m5!1s0x4786c6cab514abdb:0xfce4fc1241f9a943!8m2!3d45.4780876!4d9.188481!16s%2Fg%2F11csf63skc?entry=ttu",
+                                            "description": "Noto ristorante sin dal 1909, che fa della cucina della tradizione milanese il suo punto di forza. \r\n\t\tAmbiente curato, con grandi specchi e molti fiori. \r\n\t\tImmancabili la cotoletta “vestita” con pomodorini e rucola e l'ossobuco di vitello con risotto giallo."
+                                        },
+                                        "eat_17": {
+                                            "title": "Antico Ristorante Boeucc",
+                                            "address": "Piazza Belgioioso 2",
+                                            "gmaps": "https://www.google.com/maps/place/Piazza+Belgioioso,+2,+20121+Milano+MI/@45.4675956,9.1899774,17z/data=!3m1!4b1!4m6!3m5!1s0x4786c6b1d0e9fb53:0xd9ec52801c3f3697!8m2!3d45.4675919!4d9.1925523!16s%2Fg%2F11bw42x8wk?entry=ttu",
+                                            "description": "Vantando più di trecento anni di storia, può essere considerato la memoria storica della città, con un’atmosfera di fine Ottocento e una cucina alla vecchia maniera tra piatti tipici milanesi e ricette tradizionali. Da provare il risotto con le rane, i nervetti, cervella e animelle."
+                                        },
+                                        "eat_18": {
+                                            "title": "La Brisa",
+                                            "address": "Via Brisa 15",
+                                            "gmaps": "https://www.google.com/maps/place/Via+Brisa,+15,+20123+Milano+MI/@45.4653249,9.1776876,17z/data=!3m1!4b1!4m6!3m5!1s0x4786c153b16bfe93:0xe278fd5ce3556026!8m2!3d45.4653212!4d9.1802625!16s%2Fg%2F11cnck4rzm?entry=ttu",
+                                            "description": "Perfetto d’inverno per il menu e d’estate per l’ottimo giardino, silenziosissimo, con una bellissima magnolia e l’edera che risale su un bel muro di mattoni che trasuda Milano da tutti i giunti. Creatività ed equilibrio: immortali, il maialino da latte croccante, mostarda di mele e purea di carote all’arancia e il piccione intero al marsala con albicocche secche, asparagi e scalogno."
+                                        },
+                                        "eat_19": {
+                                            "title": "Da Giacomo Milano",
+                                            "address": "Via Sottocorno 6",
+                                            "gmaps": "https://www.google.com/maps/place/Via+Pasquale+Sottocorno,+6,+20129+Milano+MI/@45.4654139,9.2057948,17z/data=!3m1!4b1!4m6!3m5!1s0x4786c6981a6b8d01:0xd7a45f1b3720d92a!8m2!3d45.4654102!4d9.2083697!16s%2Fg%2F11c1xt_4wx?entry=ttu",
+                                            "description": "Un ingresso da vecchia trattoria, piccoli tavoli e ambiente raccolto – caratterizzato da una boiserie verde pastello molto bon ton – creano una cornice classica e sofisticata.  Meta per gli appassionati del buon pesce che qui viene cucinato in mille modi: alla griglia, al cartoccio, alla livornese, fritto, alla siciliana, alla ligure, alla mugnaia."
+                                        },
+                                        "eat_20": {
+                                            "title": "Trattoria della Pesa",
+                                            "address": "Viale Pasubio 10",
+                                            "gmaps": "https://www.google.com/maps/place/Antica+Trattoria+della+Pesa/@45.4817641,9.1814486,17z/data=!3m1!4b1!4m6!3m5!1s0x4786c13404655033:0x1980ee4081d8ea87!8m2!3d45.4817604!4d9.1840235!16s%2Fg%2F1q66sxcj3?entry=ttu",
+                                            "description": "Proposta gastronomica tradizionale lombarda in una delle ultime, gloriose osterie di Milano in cui atmosfera e cucina si fondono perfettamente. Antipasto misto di salumi con sottaceti, risotto al salto, ossobuco con risotto e per finire, lo zabaione caldo."
+                                        },
+                                        "eat_21": {
+                                            "title": "La Griglia di Varrone",
+                                            "address": "Via Toqueville 7",
+                                            "gmaps": "https://www.google.com/maps/place/Via+Alessio+di+Tocqueville,+7,+20154+Milano+MI/@45.4817641,9.1814486,17z/data=!4m6!3m5!1s0x4786c1339b97e397:0xc50918c51a3e002b!8m2!3d45.4828305!4d9.1863567!16s%2Fg%2F11c29h947t?entry=ttu",
+                                            "description": "La griglia è l’indiscussa protagonista, alimentata dal pregiato legno di quercia e illuminata dalle fiamme del fuoco vivo. Le migliori carni da tutto il mondo: da assaggiare il pregiatissimo manzo di Kobe ma anche il famoso uovo cotto a 61 °C."
+                                        },
+                                        "eat_22": {
+                                            "title": "Joia",
+                                            "address": "Vai Castaldi 18",
+                                            "gmaps": "https://www.google.com/maps/place/Via+Panfilo+Castaldi,+18,+20124+Milano+MI/@45.4769897,9.1992776,17z/data=!3m1!4b1!4m6!3m5!1s0x4786c6c79c83d60d:0xa166b1956d6b19f0!8m2!3d45.476986!4d9.2018525!16s%2Fg%2F11c3q3d305?entry=ttu",
+                                            "description": "Premiato con la stella Michelin nel 1996, è l’unico ristorante stellato vegetariano in Italia. Crocevia per gli amanti della cucina naturale e per i gourmand internazionali, propone una selezione di piatti preparati con ingredienti biologici, la maggior parte dei quali coltivati da contadini amici dello Chef. Gli ingredienti spaziano dal topinambur al pesto di erbe e semi di girasole, passando per zucca, funghi porcini e cavolo rapa."
+                                        },
+                                        "shop_1": {
+                                            "title": "DOUBLEJ",
+                                            "address": "Via Sant’Andrea 10A",
+                                            "gmaps": "https://www.google.com/maps/place/Via+Sant'Andrea,+10a,+20121+Milano+MI/data=!4m2!3m1!1s0x4786c6b07f557821:0xa64e48de1e9afd48?sa=X&ved=2ahUKEwikxK-qpdeDAxWs87sIHVDQBacQ8gF6BAgbEAA",
+                                            "description": "Della eclettica designer americana J.J.Martin, \r\n\t\tqui troverete abiti, gioielli, <em>home interior</em> e prodotti <em>lifestyle</em> caratterizzati da stampe, \r\n\t\tdisegni e colori vivaci. Lo <em>store</em> è un ambiente eclettico davvero sorprendente che vale la pena di visitare."
+                                        },
+                                        "shop_2": {
+                                            "title": "MILAURA",
+                                            "address": "Corso Garibaldi 20",
+                                            "gmaps": "https://www.google.com/maps/place/Corso+Garibaldi,+20,+20121+Milano+MI/@45.4735669,9.1811974,17z/data=!3m1!4b1!4m6!3m5!1s0x4786c14b780a2059:0x4ef36b38e0d9169e!8m2!3d45.4735632!4d9.1837723!16s%2Fg%2F11c2h2zq4l?entry=ttu",
+                                            "description": "Vero e proprio <em>concept</em> store nel quale senza trascurare lo stile, \r\n\t\ttroverete quel quid unico e originale in capi, accessori, borse, calzature, gioielli e idee regalo."
+                                        },
+                                        "shop_3": {
+                                            "title": "WAIT AND SEE",
+                                            "address": "Via Santa Marta 14",
+                                            "gmaps": "https://www.google.com/maps/place/Via+Santa+Marta,+14,+20123+Milano+MI/@45.4618329,9.1803821,17z/data=!3m1!4b1!4m6!3m5!1s0x4786c6ab34d2b123:0x6784f33a0ed47e70!8m2!3d45.4618292!4d9.182957!16s%2Fg%2F11c4hpnpk5?entry=ttu",
+                                            "description": "Questo è più di un negozio, è un concetto di stile e la sua filosofia, \"La Vita è Bella\", è evidente ovunque. \r\n\t\tLa convinzione che il lusso non debba essere definito solo dal prezzo si riflette nell’offerta internazionale e trasversale, ma allo stesso tempo accessibile."
+                                        },
+                                        "shop_4": {
+                                            "title": "CAVALLI E NASTRI",
+                                            "address": "Via Brera 2",
+                                            "gmaps": "https://www.google.com/maps/place/Via+Brera,+2,+20121+Milano+MI/@45.4694792,9.1855862,17z/data=!3m1!4b1!4m6!3m5!1s0x4786c6b2f7e4fe5f:0x779a2d7bb7d93efd!8m2!3d45.4694755!4d9.1881611!16s%2Fg%2F11c5n8knpj?entry=ttu",
+                                            "description": "Uno dei più celebri negozi di Moda Vintage e Second Hand: dalla bigiotteria americana alla couture francese, dal made in Italy ai marchi europei."
+                                        },
+                                        "shop_5": {
+                                            "title": "SLOWEAR MAN",
+                                            "address": "Via Solferino 18",
+                                            "gmaps": "https://www.google.com/maps/place/Via+Solferino,+18,+20121+Milano+MI/@45.4747421,9.1851006,17z/data=!3m1!4b1!4m6!3m5!1s0x4786c6b4d62ebb25:0xc1d682edd57b831!8m2!3d45.4747384!4d9.1876755!16s%2Fg%2F11c12mlth0?entry=ttu",
+                                            "description": "Abbigliamento, accessori e lifestyle: uno smart casual e informale per una eleganza senza tempo. "
+                                        },
+                                        "art_1": {
+                                            "title": "ROSSANA ORLANDI",
+                                            "address": "Via Matteo Bandello 14",
+                                            "gmaps": "https://www.google.com/maps/place/Via+Matteo+Bandello,+14,+20123+Milano+MI/@45.4637552,9.1641723,17z/data=!3m1!4b1!4m6!3m5!1s0x4786c1594c6824c3:0x38776d7b73088b0a!8m2!3d45.4637515!4d9.1667472!16s%2Fg%2F11c19t027h?entry=ttu",
+                                            "description": "Spazio espositivo della gran dama del design, la più nota <em>talent scout</em> del suolo italico, \r\nche con un Compasso d’oro alla carriera alle spalle, continua a scovare giovani promesse in tutto il mondo grazie alla sua inesauribile curiosità."
+                                        },
+                                        "art_2": {
+                                            "title": "NILUFAR GALLERY",
+                                            "address": "Via della Spiga 32",
+                                            "gmaps": "https://www.google.com/maps/place/Via+della+Spiga,+32,+20121+Milano+MI/@45.4708599,9.1938783,17z/data=!3m1!4b1!4m6!3m5!1s0x4786c6b0b9a7c4a9:0x149d5afea5b5b0b8!8m2!3d45.4708562!4d9.1964532!16s%2Fg%2F11cncm71x1?entry=ttu",
+                                            "description": "Interessata alle creazioni del passato ma con un occhio che guarda al futuro, Nina Yashar, la fondatrice della galleria Nilufar non smette mai di cercare nuovi talenti. \r\n\t\tPunto di riferimento per gli amanti del design storico e contemporaneo, quasi un luogo di culto tra collezionisti, appassionati di design e ricercatori."
+                                        },
+                                        "art_3": {
+                                            "title": "RAW",
+                                            "address": "Corso Magenta 10",
+                                            "gmaps": "https://www.google.com/maps/place/Corso+Magenta,+10,+20121+Milano+MI/@45.4657997,9.1770905,17z/data=!3m1!4b1!4m6!3m5!1s0x4786c153cae11585:0x6135bfc840cc79c!8m2!3d45.465796!4d9.1796654!16s%2Fg%2F11ckqrn4rx?entry=ttu",
+                                            "description": "<em>Cabinet de curiosités</em> dove riscoprire l’ispirazione decor per la propria casa o \r\n\t\tsemplicemente perdersi (per poi ritrovarsi) in uno scenario fatto di \r\n\t\toggettistica e complementi di arredo che spaziano dallo stile più antico e vintage a quello più moderno e <em>shabby</em>."
+                                        }
+                                    }
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,531 @@
+{
+    "sections": [
+        {
+            "layout": "default",
+            "tag": "section",
+            "class": [
+                "welcome-section"
+            ],
+            "items": [
+                {
+                    "layout": "hero",
+                    "tag": "div",
+                    "column": "col-12 col-sm-6 col-lg-4",
+                    "title": {
+                        "tag": "h1",
+                        "class": "text-white text-center mb-2",
+                        "content": "Boutique lodgings,<br>dal fascino milanese."
+                    },
+                    "image": {
+                        "filename": "5b-Chat-&-Relax-Area-Crossing_Manzoni_64220.jpg",
+                        "description": "Benvenuti a Crossing Manzoni. Boutique lodgings, dal fascino milanese.",
+                        "class": "patina-1"
+                    },
+                    "book_row": true
+                }
+            ]
+        },
+        {
+            "layout": "launch",
+            "tag": "section",
+            "class": [
+                "lauch-section py-3 py-lg-5"
+            ],
+            "title": {
+                "tag": "h2",
+                "class": "",
+                "content": "Milano da scoprire ..."
+            },
+            "body": {
+                "class": "par-ind pr-0 pr-sm-2 pr-xl-5 d-block pb-3 pb-sm-0",
+                "html": "Piccolo progetto di ospitalità situato a Milano nel cuore della cultura, della storia, del design, dell'arte e dello spettacolo. \r\nLuoghi iconici come Via Montenapoleone, il Teatro alla Scala, il Duomo e il vibrante quartiere di Brera distano pochi minuti a piedi.  <br><br>\r\n\t\tLa nostra filosofia di ospitalità affonda le sue radici nella discrezione e nell'eleganza senza ostentazioni. \r\n\t\tGiunti al numero 6 di Via Morone e suonato il campanello, verrete accolti dal nostro Concierge, che rimarrà a vostra disposizione,\r\n\t\t in lounge, per tutto il giorno, tutti i giorni. Dopo le 18.30, un servizio di concierge è sempre disponibile telefonicamente.  <br><br>\r\n\t\tCrossing Manzoni si sviluppa al primo e al secondo piano di un palazzo neoclassico dove i nostri ospiti avranno, come vicini, storiche famiglie milanesi residenti qui da generazioni."
+            },
+            "image": {
+                "filename": "montenapoleone.jpg",
+                "description": "Vista dalla Manzoni MATRIMONIALE SUPERIOR"
+            },
+            "cta": {
+                "label": "Il nostro angolo di Milano",
+                "href": "it/la-nostra-milano-da-non-perdere",
+                "link": true
+            }
+        },
+        {
+            "layout": "home-grid",
+            "tag": "section",
+            "class": [
+                "home-grid-section"
+            ],
+            "col1": [
+                {
+                    "layout": "hero",
+                    "tag": "div",
+                    "class": [
+                        "no-arrow py-gutter"
+                    ],
+                    "image": {
+                        "filename": "home_01.jpg",
+                        "description": "Passeggiare per Milano risveglia un senso di meraviglia infantile."
+                    }
+                },
+                {
+                    "layout": "default",
+                    "tag": "div",
+                    "class": [
+                        "py-3 py-md-4 py-xl-5"
+                    ],
+                    "column": "col-12 text-center px-2 px-sm-3 px-md-5",
+                    "title": {
+                        "tag": "h3",
+                        "class": "text-serif h2 text-center mb-2",
+                        "content": "Sei camere accomunate dal protagonismo del design e dell’arte ma distinte nello stile. "
+                    },
+                    "body": {
+                        "class": "text-center mb-2",
+                        "html": "Gli spazi del Crossing Manzoni sono stati progettati mixando colori, texture e materiali, \r\nal fine di ottenere un risultato sorprendente e audace ma al tempo \r\nstesso elegante e discreto. Ogni camera è stata allestita con uno stile unico ed è contraddistinta \r\nda una selezione di pezzi di design provenienti da grandi maestri ma anche da talenti emergenti. <br><br>\r\n\r\n\t\tLa proprietà si sviluppa su due piani con un totale di sei stanze. La disposizione delle camere consente che due di esse, al secondo piano, siano interconnesse nonché altre due, al primo piano, \r\n\t\tpossano formare una Family Suite con due camere da letto e uno spazio living dotato di <em>kitchenette</em> con angolo cottura.  <br><br>\r\n\t\t\r\n\t\tVassoio cortesia in ogni camera con bollitore, una selezione di tè e tisane e biscottini, il tutto rifornito giornalmente e gratuitamente.\r\n\t\t Anche i bagni sono curati in ogni dettaglio: le camere Deluxe sono dotate di doccia emozionale con cromoterapia e <em>hammam</em>. "
+                    },
+                    "cta": {
+                        "label": "Le nostre stanze",
+                        "href": "it/le-camere",
+                        "link": true,
+                        "class": "text-center"
+                    }
+                },
+                {
+                    "layout": "hero",
+                    "tag": "div",
+                    "class": [
+                        "no-arrow py-gutter"
+                    ],
+                    "image": {
+                        "filename": "home_05.jpg",
+                        "description": "Passeggiare per Milano risveglia un senso di meraviglia infantile."
+                    }
+                },
+                {
+                    "layout": "default",
+                    "tag": "div",
+                    "class": [
+                        "py-3 py-md-4 py-xl-5"
+                    ],
+                    "column": "col-12 text-center px-2 px-sm-3 px-md-5",
+                    "title": {
+                        "tag": "h3",
+                        "class": "text-serif h2 text-center mb-2",
+                        "content": "Vogliamo rendere il vostro soggiorno incredibilmente piacevole."
+                    },
+                    "body": {
+                        "class": "text-center mb-2",
+                        "html": "L'ospitalità al Crossing Manzoni consiste nel fondere un ambiente di una serenità ispirazionale con una attenzione discreta verso i nostri ospiti. \r\n\t\t Il personale di housekeeping assicura il massimo comfort mentre il Concierge è a vostra disposizione per far fronte a qualsiasi richiesta. \r\n\t\t <br><br>\r\n\t\t Che voi vogliate assistenza per prenotare un tavolo in un ristorante al di fuori dei circuiti classici \r\n\t\t o per organizzare una serata esclusiva in città, il nostro Concierge è lì per voi e adora le sfide!"
+                    }
+                }
+            ],
+            "col2": [
+                {
+                    "layout": "hero",
+                    "tag": "div",
+                    "class": [
+                        "no-arrow py-gutter"
+                    ],
+                    "title": {
+                        "tag": "h3",
+                        "class": "text-serif h3b text-white text-center px-2 px-lg-5",
+                        "content": "Passeggiare per Milano risveglia<br>un senso di meraviglia infantile."
+                    },
+                    "image": {
+                        "filename": "home_02.jpg",
+                        "description": "Passeggiare per Milano risveglia un senso di meraviglia infantile.",
+                        "class": "patina-1"
+                    }
+                },
+                {
+                    "layout": "hero",
+                    "tag": "div",
+                    "class": [
+                        "no-arrow py-gutter"
+                    ],
+                    "image": {
+                        "filename": "home_03.jpg",
+                        "description": "Passeggiare per Milano risveglia un senso di meraviglia infantile."
+                    }
+                },
+                {
+                    "layout": "hero",
+                    "tag": "div",
+                    "class": [
+                        "no-arrow py-gutter"
+                    ],
+                    "image": {
+                        "filename": "home_04.jpg",
+                        "description": "Passeggiare per Milano risveglia un senso di meraviglia infantile."
+                    }
+                },
+                {
+                    "layout": "default",
+                    "tag": "div",
+                    "class": [
+                        "py-3 py-md-4 py-xl-5"
+                    ],
+                    "column": "col-12 text-center px-2 px-sm-3 px-md-5 py-lg-4 py-xl-0",
+                    "title": {
+                        "tag": "h3",
+                        "class": "text-serif h2 text-center mb-2",
+                        "content": "Creatività ovunque."
+                    },
+                    "body": {
+                        "class": "text-center mb-2",
+                        "html": "<p>Ogni angolo del Crossing Manzoni è frutto di accurate scelte artistiche. L'interno è un rifugio di luce, colori, materiali\r\n e texture; pezzi di antiquariato dialogano con opere di arte contemporanea, illuminate da lampade disegnate da grandi nomi del design. <br>                                                                                                                                                                                                                                                                                                                                          \r\n Ogni stanza è un inno all'estetica attraverso i secoli, con un forte senso di modernità e un'indiscutibile atmosfera chic.</p>"
+                    }
+                },
+                {
+                    "layout": "hero",
+                    "tag": "div",
+                    "class": [
+                        "no-arrow py-gutter"
+                    ],
+                    "image": {
+                        "filename": "benvenuti_al_cross_manzoni.jpg",
+                        "description": "Passeggiare per Milano risveglia un senso di meraviglia infantile."
+                    }
+                }
+            ],
+            "col_sm": [
+                {
+                    "layout": "hero",
+                    "tag": "div",
+                    "class": [
+                        "no-arrow py-gutter"
+                    ],
+                    "image": {
+                        "filename": "home_01.jpg",
+                        "description": "Passeggiare per Milano risveglia un senso di meraviglia infantile."
+                    }
+                },
+                {
+                    "layout": "hero",
+                    "tag": "div",
+                    "class": [
+                        "no-arrow py-gutter"
+                    ],
+                    "title": {
+                        "tag": "h3",
+                        "class": "text-serif h3b text-white text-center px-2 px-lg-5",
+                        "content": "Passeggiare per Milano risveglia<br>un senso di meraviglia infantile."
+                    },
+                    "image": {
+                        "filename": "home_02.jpg",
+                        "description": "Passeggiare per Milano risveglia un senso di meraviglia infantile.",
+                        "class": "patina-1"
+                    }
+                },
+                {
+                    "layout": "hero",
+                    "tag": "div",
+                    "class": [
+                        "no-arrow py-gutter"
+                    ],
+                    "image": {
+                        "filename": "home_03.jpg",
+                        "description": "Passeggiare per Milano risveglia un senso di meraviglia infantile."
+                    }
+                },
+                {
+                    "layout": "default",
+                    "tag": "div",
+                    "class": [
+                        "py-3 py-md-4 py-xl-5"
+                    ],
+                    "column": "col-12 text-center px-2 px-sm-3 px-md-5",
+                    "title": {
+                        "tag": "h3",
+                        "class": "text-serif h2 text-center mb-2",
+                        "content": "Sei camere accomunate dal protagonismo del design e dell’arte ma distinte nello stile. "
+                    },
+                    "body": {
+                        "class": "text-center mb-2",
+                        "html": "Gli spazi del Crossing Manzoni sono stati progettati mixando colori, texture e materiali, \r\nal fine di ottenere un risultato sorprendente e audace ma al tempo \r\nstesso elegante e discreto. Ogni camera è stata allestita con uno stile unico ed è contraddistinta \r\nda una selezione di pezzi di design provenienti da grandi maestri ma anche da talenti emergenti. <br><br>\r\n\r\n\t\tLa proprietà si sviluppa su due piani con un totale di sei stanze. La disposizione delle camere consente che due di esse, al secondo piano, siano interconnesse nonché altre due, al primo piano, \r\n\t\tpossano formare una Family Suite con due camere da letto e uno spazio living dotato di <em>kitchenette</em> con angolo cottura.  <br><br>\r\n\t\t\r\n\t\tVassoio cortesia in ogni camera con bollitore, una selezione di tè e tisane e biscottini, il tutto rifornito giornalmente e gratuitamente.\r\n\t\t Anche i bagni sono curati in ogni dettaglio: le camere Deluxe sono dotate di doccia emozionale con cromoterapia e <em>hammam</em>. "
+                    },
+                    "cta": {
+                        "label": "Le nostre stanze",
+                        "href": "it/le-camere",
+                        "link": true,
+                        "class": "text-center"
+                    }
+                },
+                {
+                    "layout": "hero",
+                    "tag": "div",
+                    "class": [
+                        "no-arrow py-gutter"
+                    ],
+                    "image": {
+                        "filename": "home_05.jpg",
+                        "description": "Passeggiare per Milano risveglia un senso di meraviglia infantile."
+                    }
+                },
+                {
+                    "layout": "hero",
+                    "tag": "div",
+                    "class": [
+                        "no-arrow py-gutter"
+                    ],
+                    "image": {
+                        "filename": "home_04.jpg",
+                        "description": "Passeggiare per Milano risveglia un senso di meraviglia infantile."
+                    }
+                },
+                {
+                    "layout": "default",
+                    "tag": "div",
+                    "class": [
+                        "py-3 py-md-4 py-xl-5"
+                    ],
+                    "column": "col-12 text-center px-2 px-sm-3 px-md-5 py-lg-4 py-xl-0",
+                    "title": {
+                        "tag": "h3",
+                        "class": "text-serif h2 text-center mb-2",
+                        "content": "Creatività ovunque."
+                    },
+                    "body": {
+                        "class": "text-center mb-2",
+                        "html": "<p>Ogni angolo del Crossing Manzoni è frutto di accurate scelte artistiche. L'interno è un rifugio di luce, colori, materiali\r\n e texture; pezzi di antiquariato dialogano con opere di arte contemporanea, illuminate da lampade disegnate da grandi nomi del design. <br>                                                                                                                                                                                                                                                                                                                                          \r\n Ogni stanza è un inno all'estetica attraverso i secoli, con un forte senso di modernità e un'indiscutibile atmosfera chic.</p>"
+                    }
+                },
+                {
+                    "layout": "hero",
+                    "tag": "div",
+                    "class": [
+                        "no-arrow py-gutter"
+                    ],
+                    "image": {
+                        "filename": "benvenuti_al_cross_manzoni.jpg",
+                        "description": "Passeggiare per Milano risveglia un senso di meraviglia infantile."
+                    }
+                },
+                {
+                    "layout": "default",
+                    "tag": "div",
+                    "class": [
+                        "py-3 py-md-4 py-xl-5"
+                    ],
+                    "column": "col-12 text-center px-2 px-sm-3 px-md-5",
+                    "title": {
+                        "tag": "h3",
+                        "class": "text-serif h2 text-center mb-2",
+                        "content": "Vogliamo rendere il vostro soggiorno incredibilmente piacevole."
+                    },
+                    "body": {
+                        "class": "text-center mb-2",
+                        "html": "L'ospitalità al Crossing Manzoni consiste nel fondere un ambiente di una serenità ispirazionale con una attenzione discreta verso i nostri ospiti. \r\n\t\t Il personale di housekeeping assicura il massimo comfort mentre il Concierge è a vostra disposizione per far fronte a qualsiasi richiesta. \r\n\t\t <br><br>\r\n\t\t Che voi vogliate assistenza per prenotare un tavolo in un ristorante al di fuori dei circuiti classici \r\n\t\t o per organizzare una serata esclusiva in città, il nostro Concierge è lì per voi e adora le sfide!"
+                    }
+                }
+            ]
+        },
+        {
+            "layout": "carousel",
+            "tag": "section",
+            "class": [
+                "review-section",
+                "py-3",
+                "pb-0"
+            ],
+            "titleBlock": {
+                "layout": "bordered-title",
+                "title": {
+                    "tag": "h3",
+                    "content": "LA PAROLA AI NOSTRI STIMATI OSPITI",
+                    "class": "h4 text-uppercase text-brick-light mb-0"
+                },
+                "class": "mt-3 mb-2"
+            },
+            "items": [
+                {
+                    "layout": "review",
+                    "author": "Pierluigi",
+                    "body": "Posizione fantastica. Struttura stupenda. Staff spettacolare",
+                    "class": "py-3"
+                },
+                {
+                    "layout": "review",
+                    "author": "Emanuela",
+                    "body": "Location perfetta, in pieno centro ma lontano dal frastuono. ……. Tanto gusto e raffinatezza, stanza comoda ed ampia ed ogni dettaglio estremamente curato. Personale molto disponibile (mi hanno risolto un piccolo inconveniente con un abito)",
+                    "class": "py-3"
+                },
+                {
+                    "layout": "review",
+                    "author": "Marco",
+                    "body": "Ho trovato tutto perfetto, dal gusto per l'arredamento, alla gentilezza dello staff e alla \r\nposizione. Complimenti a tutti!",
+                    "class": "py-3"
+                }
+            ]
+        },
+        {
+            "layout": "flex-grid",
+            "tag": "section",
+            "class": [
+                "press-logo-section",
+                "py-3",
+                "pt-0"
+            ],
+            "titleBlock": {
+                "layout": "bordered-title",
+                "title": {
+                    "tag": "h3",
+                    "content": "COSA DICONO GLI “ESPERTI” DELLA CROSSING COLLECTION",
+                    "class": "h4 text-uppercase text-brick-light mb-0"
+                },
+                "class": "mt-3 mb-2"
+            },
+            "items": [
+                {
+                    "layout": "simple-image",
+                    "filename": "/press_logo/The_Guardian.png",
+                    "description": "Vai alla pagina stampa",
+                    "class": "img-fluid",
+                    "link_class": "press-logo",
+                    "cta": {
+                        "href": "/it/stampa",
+                        "link": true
+                    }
+                },
+                {
+                    "layout": "simple-image",
+                    "filename": "/press_logo/ultratravel-Black_01.png",
+                    "description": "Vai alla pagina stampa",
+                    "class": "img-fluid",
+                    "link_class": "press-logo",
+                    "cta": {
+                        "href": "/it/stampa",
+                        "link": true
+                    }
+                },
+                {
+                    "layout": "simple-image",
+                    "filename": "/press_logo/departureslogo.png",
+                    "description": "Vai alla pagina stampa",
+                    "class": "img-fluid",
+                    "link_class": "press-logo",
+                    "cta": {
+                        "href": "/it/stampa",
+                        "link": true
+                    }
+                },
+                {
+                    "layout": "simple-image",
+                    "filename": "/press_logo/sophisticatedliving.png",
+                    "description": "Vai alla pagina stampa",
+                    "class": "img-fluid",
+                    "link_class": "press-logo",
+                    "cta": {
+                        "href": "/it/stampa",
+                        "link": true
+                    }
+                },
+                {
+                    "layout": "simple-image",
+                    "filename": "/press_logo/thenytimes_travel.png",
+                    "description": "Vai alla pagina stampa",
+                    "class": "img-fluid",
+                    "link_class": "press-logo",
+                    "cta": {
+                        "href": "/it/stampa",
+                        "link": true
+                    }
+                },
+                {
+                    "layout": "simple-image",
+                    "filename": "/press_logo/T-L_MASTER_LOGO.png",
+                    "description": "Vai alla pagina stampa",
+                    "class": "img-fluid",
+                    "link_class": "press-logo",
+                    "cta": {
+                        "href": "/it/stampa",
+                        "link": true
+                    }
+                },
+                {
+                    "layout": "simple-image",
+                    "filename": "/press_logo/The_Telegraph_logo.png",
+                    "description": "Vai alla pagina stampa",
+                    "class": "img-fluid",
+                    "link_class": "press-logo",
+                    "cta": {
+                        "href": "/it/stampa",
+                        "link": true
+                    }
+                },
+                {
+                    "layout": "simple-image",
+                    "filename": "/press_logo/louisvuitton.png",
+                    "description": "Vai alla pagina stampa",
+                    "class": "img-fluid",
+                    "link_class": "press-logo",
+                    "cta": {
+                        "href": "/it/stampa",
+                        "link": true
+                    }
+                },
+                {
+                    "layout": "simple-image",
+                    "filename": "/press_logo/ELLE.png",
+                    "description": "Vai alla pagina stampa",
+                    "class": "img-fluid",
+                    "link_class": "press-logo",
+                    "cta": {
+                        "href": "/it/stampa",
+                        "link": true
+                    }
+                },
+                {
+                    "layout": "simple-image",
+                    "filename": "/press_logo/TBAF_RVB.png",
+                    "description": "Vai alla pagina stampa",
+                    "class": "img-fluid",
+                    "link_class": "press-logo",
+                    "cta": {
+                        "href": "/it/stampa",
+                        "link": true
+                    }
+                },
+                {
+                    "layout": "simple-image",
+                    "filename": "/press_logo/national-geographic-traveler.png",
+                    "description": "Vai alla pagina stampa",
+                    "class": "img-fluid",
+                    "link_class": "press-logo",
+                    "cta": {
+                        "href": "/it/stampa",
+                        "link": true
+                    }
+                },
+                {
+                    "layout": "simple-image",
+                    "filename": "/press_logo/Conde_Nast_Traveler_logo.png",
+                    "description": "Vai alla pagina stampa",
+                    "class": "img-fluid",
+                    "link_class": "press-logo",
+                    "cta": {
+                        "href": "/it/stampa",
+                        "link": true
+                    }
+                }
+            ],
+            "cta": {
+                "label": "LEGGETE GLI ARTICOLI QUI",
+                "href": "/it/stampa",
+                "class": "text-center",
+                "link": true
+            }
+        }
+    ],
+    "title": "Crossing Manzoni",
+    "meta": {
+        "image": "crossing_manzoni_relax_area.jpg",
+        "image_width": 1200,
+        "image_height": 627,
+        "description": "Benvenuti a Crossing Manzoni. Boutique lodgings, dal fascino milanese.",
+        "og:title": "Crossing Manzoni",
+        "og:image": "crossing_manzoni_relax_area.jpg",
+        "og:description": "Benvenuti a Crossing Manzoni. Boutique lodgings, dal fascino milanese."
+    }
+}
