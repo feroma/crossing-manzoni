@@ -105,7 +105,7 @@
                     },
                     "body": {
                         "class": "text-center text-gray-5",
-                        "html": "<p>Suonate il campanello (non abbiamo un ingresso principale direttamente sulla strada)  e il nostro team sarà lì pronto ad accogliervi!</p>"
+                        "html": "<p>Non abbiamo un ingresso principale che si affaccia direttamente sulla strada: vi accoglie invece un elegante androne milanese, a pochi passi da Via Manzoni. L’ascensore vi condurrà al primo e al secondo piano di un palazzo storico, a due passi da Via Montenapoleone.</p>\r\n<p>Sulla parete troverete una targa di ottone con il logo Crossing Manzoni. Suonate semplicemente il campanello e il nostro team di concierge sarà lieto di accogliervi e darvi subito il benvenuto!</p>"
                     }
                 }
             ]
@@ -137,8 +137,8 @@
                             "body": "<p>Non disponiamo di un ristorante o di un bar ma abbiamo pensato ad una <em>kitchenette</em>, \r\nin <em>lounge</em>, riccamente fornita di bibite, bevande calde e snacks dolci, sempre a vostra disposizione, \r\n24 ore su 24: il tutto, rifornito gratuitamente e quotidianamente. Tutte le camere hanno poi un vassoio \r\ncortesia con bollitore, una selezione di tè, tisane e biscottini anche questi\r\n riforniti gratuitamente e giornalmente.</p>\r\n <p>La Family Suite Scala è dotata di una propria <em>kitchenette</em> per un extra comfort.</p>"
                         },
                         {
-                            "title": "Servizio di Pulizia ",
-                            "body": "<p>Il personale addetto alle pulizie, particolarmente discreto, pulisce l'intera <em>property</em>, \r\nstanza per stanza, ogni giorno. Gli asciugamani vengono cambiati quotidianamente mentre le lenzuola ogni due giorni. </p>"
+                            "title": "Servizio di Pulizia & Lavanderia",
+                            "body": "<p>Il personale addetto alle pulizie, particolarmente discreto, pulisce l'intera <em>property</em>, \r\nstanza per stanza, ogni giorno. Gli asciugamani vengono cambiati quotidianamente mentre le lenzuola ogni due giorni. </p>\r\n<p>In ogni camera troverete a vostra disposizione un ferro e un asse da stiro.</p>\r\n<p>Il nostro staff sarà inoltre lieto di organizzare, su richiesta, il servizio di lavanderia offerto da una tintoria professionale con cui collaboriamo.</p>"
                         },
                         {
                             "title": "Supporti Tecnologici ",

@@ -176,7 +176,7 @@
                 "tid": "rc8",
                 "label": "Matrimoniale Twin Deluxe",
                 "lang": "it",
-                "desc": "2 Adulti + 1 Baby",
+                "desc": "2 Adulti + 1 Bambino",
                 "image": "double_twin_deluxe.jpg",
                 "child": [
                     {
@@ -280,7 +280,7 @@
                 "tid": "rc6",
                 "label": "Matrimoniale Superior",
                 "lang": "it",
-                "desc": "2 Adulti + 1 Cot",
+                "desc": "2 Adulti + 1 Baby",
                 "image": "double_superior.jpg",
                 "child": [
                     {
@@ -482,7 +482,7 @@
                     "tid": "rc8",
                     "label": "Matrimoniale Twin Deluxe",
                     "lang": "it",
-                    "desc": "2 Adulti + 1 Baby",
+                    "desc": "2 Adulti + 1 Bambino",
                     "image": "double_twin_deluxe.jpg"
                 },
                 "type": "rooms"
@@ -526,7 +526,7 @@
                     "tid": "rc8",
                     "label": "Matrimoniale Twin Deluxe",
                     "lang": "it",
-                    "desc": "2 Adulti + 1 Baby",
+                    "desc": "2 Adulti + 1 Bambino",
                     "image": "double_twin_deluxe.jpg"
                 },
                 "type": "rooms"
@@ -570,7 +570,7 @@
                     "tid": "rc8",
                     "label": "Matrimoniale Twin Deluxe",
                     "lang": "it",
-                    "desc": "2 Adulti + 1 Baby",
+                    "desc": "2 Adulti + 1 Bambino",
                     "image": "double_twin_deluxe.jpg"
                 },
                 "type": "rooms"
@@ -614,7 +614,7 @@
                     "tid": "rc6",
                     "label": "Matrimoniale Superior",
                     "lang": "it",
-                    "desc": "2 Adulti + 1 Cot",
+                    "desc": "2 Adulti + 1 Baby",
                     "image": "double_superior.jpg"
                 },
                 "type": "rooms"
@@ -658,7 +658,7 @@
                     "tid": "rc6",
                     "label": "Matrimoniale Superior",
                     "lang": "it",
-                    "desc": "2 Adulti + 1 Cot",
+                    "desc": "2 Adulti + 1 Baby",
                     "image": "double_superior.jpg"
                 },
                 "type": "rooms"
@@ -702,7 +702,7 @@
                     "tid": "rc6",
                     "label": "Matrimoniale Superior",
                     "lang": "it",
-                    "desc": "2 Adulti + 1 Cot",
+                    "desc": "2 Adulti + 1 Baby",
                     "image": "double_superior.jpg"
                 },
                 "type": "rooms"
@@ -790,10 +790,10 @@
         "gmaps": "https://www.google.com/maps/place/Via+Gerolamo+Morone,+6,+20121+Milano+MI/@45.4683436,9.1924316,17z/data=!3m1!4b1!4m6!3m5!1s0x4786c6b1ea692f47:0x56f70fe97b711acb!8m2!3d45.4683436!4d9.1924316!16s%2Fg%2F11c3q4klvl?entry=ttu"
     },
     "contacts": {
-        "phone": "<a href=\"tel:+390286891160\">+39 02.86891160</a>",
+        "phone": "<a href=\"tel:+390286891160\">+39 02 86891160</a>",
         "address": {
             "it": "<a href=\"https://www.google.com/maps/place/Via+Gerolamo+Morone,+6,+20121+Milano+MI/@45.4683436,9.1924316,17z/data=!3m1!4b1!4m6!3m5!1s0x4786c6b1ea692f47:0x56f70fe97b711acb!8m2!3d45.4683436!4d9.1924316!16s%2Fg%2F11c3q4klvl?entry=ttu\" target=\"_blank\">Via Gerolamo Morone, 6<br>\r\n\t                  20121 - Milano - Italia</a>",
-            "en": "<a href=\"https://www.google.com/maps/place/Via+Gerolamo+Morone,+6,+20121+Milano+MI/@45.4683436,9.1924316,17z/data=!3m1!4b1!4m6!3m5!1s0x4786c6b1ea692f47:0x56f70fe97b711acb!8m2!3d45.4683436!4d9.1924316!16s%2Fg%2F11c3q4klvl?entry=ttu\" target=\"_blank\">Via Gerolamo Morone, 6<br>\r\n\t                  20121 - Milano - Italy</a>"
+            "en": "<a href=\"https://www.google.com/maps/place/Via+Gerolamo+Morone,+6,+20121+Milano+MI/@45.4683436,9.1924316,17z/data=!3m1!4b1!4m6!3m5!1s0x4786c6b1ea692f47:0x56f70fe97b711acb!8m2!3d45.4683436!4d9.1924316!16s%2Fg%2F11c3q4klvl?entry=ttu\" target=\"_blank\">Via Gerolamo Morone, 6<br>\r\n\t                  20121 - Milan - Italy</a>"
         },
         "email": "<a href=\"mailto:info@crossingmanzoni.com\">info@crossingmanzoni.com</a>",
         "footer_labels": {

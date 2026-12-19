@@ -143,7 +143,6 @@
                                             "title": "PER CENA",
                                             "childs": [
                                                 "eat_16",
-                                                "eat_17",
                                                 "eat_18",
                                                 "eat_19",
                                                 "eat_20",
@@ -261,12 +260,6 @@
                                             "gmaps": "https://www.google.com/maps/place/Via+Castelfidardo,+2,+20121+Milano+MI/@45.4780913,9.1859061,17z/data=!3m1!4b1!4m6!3m5!1s0x4786c6cab514abdb:0xfce4fc1241f9a943!8m2!3d45.4780876!4d9.188481!16s%2Fg%2F11csf63skc?entry=ttu",
                                             "description": "Noto ristorante sin dal 1909, che fa della cucina della tradizione milanese il suo punto di forza. \r\n\t\tAmbiente curato, con grandi specchi e molti fiori. \r\n\t\tImmancabili la cotoletta “vestita” con pomodorini e rucola e l'ossobuco di vitello con risotto giallo."
                                         },
-                                        "eat_17": {
-                                            "title": "Antico Ristorante Boeucc",
-                                            "address": "Piazza Belgioioso 2",
-                                            "gmaps": "https://www.google.com/maps/place/Piazza+Belgioioso,+2,+20121+Milano+MI/@45.4675956,9.1899774,17z/data=!3m1!4b1!4m6!3m5!1s0x4786c6b1d0e9fb53:0xd9ec52801c3f3697!8m2!3d45.4675919!4d9.1925523!16s%2Fg%2F11bw42x8wk?entry=ttu",
-                                            "description": "Vantando più di trecento anni di storia, può essere considerato la memoria storica della città, con un’atmosfera di fine Ottocento e una cucina alla vecchia maniera tra piatti tipici milanesi e ricette tradizionali. Da provare il risotto con le rane, i nervetti, cervella e animelle."
-                                        },
                                         "eat_18": {
                                             "title": "La Brisa",
                                             "address": "Via Brisa 15",
@@ -321,12 +314,6 @@
                                             "gmaps": "https://www.google.com/maps/place/Via+Brera,+2,+20121+Milano+MI/@45.4694792,9.1855862,17z/data=!3m1!4b1!4m6!3m5!1s0x4786c6b2f7e4fe5f:0x779a2d7bb7d93efd!8m2!3d45.4694755!4d9.1881611!16s%2Fg%2F11c5n8knpj?entry=ttu",
                                             "description": "Uno dei più celebri negozi di Moda Vintage e Second Hand: dalla bigiotteria americana alla couture francese, dal made in Italy ai marchi europei."
                                         },
-                                        "shop_5": {
-                                            "title": "SLOWEAR MAN",
-                                            "address": "Via Solferino 18",
-                                            "gmaps": "https://www.google.com/maps/place/Via+Solferino,+18,+20121+Milano+MI/@45.4747421,9.1851006,17z/data=!3m1!4b1!4m6!3m5!1s0x4786c6b4d62ebb25:0xc1d682edd57b831!8m2!3d45.4747384!4d9.1876755!16s%2Fg%2F11c12mlth0?entry=ttu",
-                                            "description": "Abbigliamento, accessori e lifestyle: uno smart casual e informale per una eleganza senza tempo. "
-                                        },
                                         "art_1": {
                                             "title": "ROSSANA ORLANDI",
                                             "address": "Via Matteo Bandello 14",
@@ -339,11 +326,29 @@
                                             "gmaps": "https://www.google.com/maps/place/Via+della+Spiga,+32,+20121+Milano+MI/@45.4708599,9.1938783,17z/data=!3m1!4b1!4m6!3m5!1s0x4786c6b0b9a7c4a9:0x149d5afea5b5b0b8!8m2!3d45.4708562!4d9.1964532!16s%2Fg%2F11cncm71x1?entry=ttu",
                                             "description": "Interessata alle creazioni del passato ma con un occhio che guarda al futuro, Nina Yashar, la fondatrice della galleria Nilufar non smette mai di cercare nuovi talenti. \r\n\t\tPunto di riferimento per gli amanti del design storico e contemporaneo, quasi un luogo di culto tra collezionisti, appassionati di design e ricercatori."
                                         },
-                                        "art_3": {
-                                            "title": "RAW",
-                                            "address": "Corso Magenta 10",
-                                            "gmaps": "https://www.google.com/maps/place/Corso+Magenta,+10,+20121+Milano+MI/@45.4657997,9.1770905,17z/data=!3m1!4b1!4m6!3m5!1s0x4786c153cae11585:0x6135bfc840cc79c!8m2!3d45.465796!4d9.1796654!16s%2Fg%2F11ckqrn4rx?entry=ttu",
-                                            "description": "<em>Cabinet de curiosités</em> dove riscoprire l’ispirazione decor per la propria casa o \r\n\t\tsemplicemente perdersi (per poi ritrovarsi) in uno scenario fatto di \r\n\t\toggettistica e complementi di arredo che spaziano dallo stile più antico e vintage a quello più moderno e <em>shabby</em>."
+                                        "art_4": {
+                                            "title": "AVANGUARDIA ANTIQUARIA",
+                                            "address": "Via Luigi Canonica 20",
+                                            "gmaps": "https://www.google.com/maps/search/?api=1&query=AVANGUARDIA+ANTIQUARIA%2C+Via+Luigi+Canonica+20%2C+Milano",
+                                            "description": "Un luogo dedicato alla scoperta del tempo: una galleria e uno spazio espositivo milanese che esplora il dialogo tra arte, antiquariato, pezzi vintage e design del Novecento."
+                                        },
+                                        "art_5": {
+                                            "title": "SPAZIO RT",
+                                            "address": "Via Fatebenefratelli 34",
+                                            "gmaps": "https://www.google.com/maps/search/?api=1&query=SPAZIO+RT%2C+Via+Fatebenefratelli+34%2C+Milano",
+                                            "description": "È uno showroom che si distingue per un approccio molto raffinato con una curata selezione di collezioni contemporanee, arricchita da una ricercata scelta di pezzi vintage e d’antiquariato."
+                                        },
+                                        "shop_6": {
+                                            "title": "FRANCESCO MAGLIA",
+                                            "address": "Via Manzoni 23",
+                                            "gmaps": "https://www.google.com/maps/search/?api=1&query=FRANCESCO+MAGLIA%2C+Via+Manzoni+23%2C+Milano",
+                                            "description": "Storica ombrelleria milanese, fondata nel 1854, sinonimo di artigianalità, eleganza e raffinata discrezione. Ogni pezzo è realizzato a mano secondo tecniche tradizionali e utilizzando materiali pregiati, trasformando un oggetto funzionale in una vera e propria espressione di stile."
+                                        },
+                                        "shop_7": {
+                                            "title": "PARAVICINI",
+                                            "address": "Via Nerino 1",
+                                            "gmaps": "https://www.google.com/maps/search/?api=1&query=PARAVICINI%2C+Via+Nerino+1%2C+Milano",
+                                            "description": "Un piccolo atelier milanese dedicato all’arte della tavola, dove la porcellana dipinta a mano diventa una forma di racconto. Ogni pezzo è unico e trae spesso ispirazione da motivi storici, ricordi di viaggio e dalle tradizioni decorative classiche europee."
                                         }
                                     }
                                 }
@@ -365,7 +370,8 @@
                                                 "shop_2",
                                                 "shop_3",
                                                 "shop_4",
-                                                "shop_5"
+                                                "shop_6",
+                                                "shop_7"
                                             ]
                                         }
                                     ],
@@ -472,12 +478,6 @@
                                             "gmaps": "https://www.google.com/maps/place/Via+Castelfidardo,+2,+20121+Milano+MI/@45.4780913,9.1859061,17z/data=!3m1!4b1!4m6!3m5!1s0x4786c6cab514abdb:0xfce4fc1241f9a943!8m2!3d45.4780876!4d9.188481!16s%2Fg%2F11csf63skc?entry=ttu",
                                             "description": "Noto ristorante sin dal 1909, che fa della cucina della tradizione milanese il suo punto di forza. \r\n\t\tAmbiente curato, con grandi specchi e molti fiori. \r\n\t\tImmancabili la cotoletta “vestita” con pomodorini e rucola e l'ossobuco di vitello con risotto giallo."
                                         },
-                                        "eat_17": {
-                                            "title": "Antico Ristorante Boeucc",
-                                            "address": "Piazza Belgioioso 2",
-                                            "gmaps": "https://www.google.com/maps/place/Piazza+Belgioioso,+2,+20121+Milano+MI/@45.4675956,9.1899774,17z/data=!3m1!4b1!4m6!3m5!1s0x4786c6b1d0e9fb53:0xd9ec52801c3f3697!8m2!3d45.4675919!4d9.1925523!16s%2Fg%2F11bw42x8wk?entry=ttu",
-                                            "description": "Vantando più di trecento anni di storia, può essere considerato la memoria storica della città, con un’atmosfera di fine Ottocento e una cucina alla vecchia maniera tra piatti tipici milanesi e ricette tradizionali. Da provare il risotto con le rane, i nervetti, cervella e animelle."
-                                        },
                                         "eat_18": {
                                             "title": "La Brisa",
                                             "address": "Via Brisa 15",
@@ -532,12 +532,6 @@
                                             "gmaps": "https://www.google.com/maps/place/Via+Brera,+2,+20121+Milano+MI/@45.4694792,9.1855862,17z/data=!3m1!4b1!4m6!3m5!1s0x4786c6b2f7e4fe5f:0x779a2d7bb7d93efd!8m2!3d45.4694755!4d9.1881611!16s%2Fg%2F11c5n8knpj?entry=ttu",
                                             "description": "Uno dei più celebri negozi di Moda Vintage e Second Hand: dalla bigiotteria americana alla couture francese, dal made in Italy ai marchi europei."
                                         },
-                                        "shop_5": {
-                                            "title": "SLOWEAR MAN",
-                                            "address": "Via Solferino 18",
-                                            "gmaps": "https://www.google.com/maps/place/Via+Solferino,+18,+20121+Milano+MI/@45.4747421,9.1851006,17z/data=!3m1!4b1!4m6!3m5!1s0x4786c6b4d62ebb25:0xc1d682edd57b831!8m2!3d45.4747384!4d9.1876755!16s%2Fg%2F11c12mlth0?entry=ttu",
-                                            "description": "Abbigliamento, accessori e lifestyle: uno smart casual e informale per una eleganza senza tempo. "
-                                        },
                                         "art_1": {
                                             "title": "ROSSANA ORLANDI",
                                             "address": "Via Matteo Bandello 14",
@@ -550,11 +544,29 @@
                                             "gmaps": "https://www.google.com/maps/place/Via+della+Spiga,+32,+20121+Milano+MI/@45.4708599,9.1938783,17z/data=!3m1!4b1!4m6!3m5!1s0x4786c6b0b9a7c4a9:0x149d5afea5b5b0b8!8m2!3d45.4708562!4d9.1964532!16s%2Fg%2F11cncm71x1?entry=ttu",
                                             "description": "Interessata alle creazioni del passato ma con un occhio che guarda al futuro, Nina Yashar, la fondatrice della galleria Nilufar non smette mai di cercare nuovi talenti. \r\n\t\tPunto di riferimento per gli amanti del design storico e contemporaneo, quasi un luogo di culto tra collezionisti, appassionati di design e ricercatori."
                                         },
-                                        "art_3": {
-                                            "title": "RAW",
-                                            "address": "Corso Magenta 10",
-                                            "gmaps": "https://www.google.com/maps/place/Corso+Magenta,+10,+20121+Milano+MI/@45.4657997,9.1770905,17z/data=!3m1!4b1!4m6!3m5!1s0x4786c153cae11585:0x6135bfc840cc79c!8m2!3d45.465796!4d9.1796654!16s%2Fg%2F11ckqrn4rx?entry=ttu",
-                                            "description": "<em>Cabinet de curiosités</em> dove riscoprire l’ispirazione decor per la propria casa o \r\n\t\tsemplicemente perdersi (per poi ritrovarsi) in uno scenario fatto di \r\n\t\toggettistica e complementi di arredo che spaziano dallo stile più antico e vintage a quello più moderno e <em>shabby</em>."
+                                        "art_4": {
+                                            "title": "AVANGUARDIA ANTIQUARIA",
+                                            "address": "Via Luigi Canonica 20",
+                                            "gmaps": "https://www.google.com/maps/search/?api=1&query=AVANGUARDIA+ANTIQUARIA%2C+Via+Luigi+Canonica+20%2C+Milano",
+                                            "description": "Un luogo dedicato alla scoperta del tempo: una galleria e uno spazio espositivo milanese che esplora il dialogo tra arte, antiquariato, pezzi vintage e design del Novecento."
+                                        },
+                                        "art_5": {
+                                            "title": "SPAZIO RT",
+                                            "address": "Via Fatebenefratelli 34",
+                                            "gmaps": "https://www.google.com/maps/search/?api=1&query=SPAZIO+RT%2C+Via+Fatebenefratelli+34%2C+Milano",
+                                            "description": "È uno showroom che si distingue per un approccio molto raffinato con una curata selezione di collezioni contemporanee, arricchita da una ricercata scelta di pezzi vintage e d’antiquariato."
+                                        },
+                                        "shop_6": {
+                                            "title": "FRANCESCO MAGLIA",
+                                            "address": "Via Manzoni 23",
+                                            "gmaps": "https://www.google.com/maps/search/?api=1&query=FRANCESCO+MAGLIA%2C+Via+Manzoni+23%2C+Milano",
+                                            "description": "Storica ombrelleria milanese, fondata nel 1854, sinonimo di artigianalità, eleganza e raffinata discrezione. Ogni pezzo è realizzato a mano secondo tecniche tradizionali e utilizzando materiali pregiati, trasformando un oggetto funzionale in una vera e propria espressione di stile."
+                                        },
+                                        "shop_7": {
+                                            "title": "PARAVICINI",
+                                            "address": "Via Nerino 1",
+                                            "gmaps": "https://www.google.com/maps/search/?api=1&query=PARAVICINI%2C+Via+Nerino+1%2C+Milano",
+                                            "description": "Un piccolo atelier milanese dedicato all’arte della tavola, dove la porcellana dipinta a mano diventa una forma di racconto. Ogni pezzo è unico e trae spesso ispirazione da motivi storici, ricordi di viaggio e dalle tradizioni decorative classiche europee."
                                         }
                                     }
                                 }
@@ -574,7 +586,8 @@
                                             "childs": [
                                                 "art_1",
                                                 "art_2",
-                                                "art_3"
+                                                "art_4",
+                                                "art_5"
                                             ]
                                         }
                                     ],
@@ -681,12 +694,6 @@
                                             "gmaps": "https://www.google.com/maps/place/Via+Castelfidardo,+2,+20121+Milano+MI/@45.4780913,9.1859061,17z/data=!3m1!4b1!4m6!3m5!1s0x4786c6cab514abdb:0xfce4fc1241f9a943!8m2!3d45.4780876!4d9.188481!16s%2Fg%2F11csf63skc?entry=ttu",
                                             "description": "Noto ristorante sin dal 1909, che fa della cucina della tradizione milanese il suo punto di forza. \r\n\t\tAmbiente curato, con grandi specchi e molti fiori. \r\n\t\tImmancabili la cotoletta “vestita” con pomodorini e rucola e l'ossobuco di vitello con risotto giallo."
                                         },
-                                        "eat_17": {
-                                            "title": "Antico Ristorante Boeucc",
-                                            "address": "Piazza Belgioioso 2",
-                                            "gmaps": "https://www.google.com/maps/place/Piazza+Belgioioso,+2,+20121+Milano+MI/@45.4675956,9.1899774,17z/data=!3m1!4b1!4m6!3m5!1s0x4786c6b1d0e9fb53:0xd9ec52801c3f3697!8m2!3d45.4675919!4d9.1925523!16s%2Fg%2F11bw42x8wk?entry=ttu",
-                                            "description": "Vantando più di trecento anni di storia, può essere considerato la memoria storica della città, con un’atmosfera di fine Ottocento e una cucina alla vecchia maniera tra piatti tipici milanesi e ricette tradizionali. Da provare il risotto con le rane, i nervetti, cervella e animelle."
-                                        },
                                         "eat_18": {
                                             "title": "La Brisa",
                                             "address": "Via Brisa 15",
@@ -741,12 +748,6 @@
                                             "gmaps": "https://www.google.com/maps/place/Via+Brera,+2,+20121+Milano+MI/@45.4694792,9.1855862,17z/data=!3m1!4b1!4m6!3m5!1s0x4786c6b2f7e4fe5f:0x779a2d7bb7d93efd!8m2!3d45.4694755!4d9.1881611!16s%2Fg%2F11c5n8knpj?entry=ttu",
                                             "description": "Uno dei più celebri negozi di Moda Vintage e Second Hand: dalla bigiotteria americana alla couture francese, dal made in Italy ai marchi europei."
                                         },
-                                        "shop_5": {
-                                            "title": "SLOWEAR MAN",
-                                            "address": "Via Solferino 18",
-                                            "gmaps": "https://www.google.com/maps/place/Via+Solferino,+18,+20121+Milano+MI/@45.4747421,9.1851006,17z/data=!3m1!4b1!4m6!3m5!1s0x4786c6b4d62ebb25:0xc1d682edd57b831!8m2!3d45.4747384!4d9.1876755!16s%2Fg%2F11c12mlth0?entry=ttu",
-                                            "description": "Abbigliamento, accessori e lifestyle: uno smart casual e informale per una eleganza senza tempo. "
-                                        },
                                         "art_1": {
                                             "title": "ROSSANA ORLANDI",
                                             "address": "Via Matteo Bandello 14",
@@ -759,11 +760,29 @@
                                             "gmaps": "https://www.google.com/maps/place/Via+della+Spiga,+32,+20121+Milano+MI/@45.4708599,9.1938783,17z/data=!3m1!4b1!4m6!3m5!1s0x4786c6b0b9a7c4a9:0x149d5afea5b5b0b8!8m2!3d45.4708562!4d9.1964532!16s%2Fg%2F11cncm71x1?entry=ttu",
                                             "description": "Interessata alle creazioni del passato ma con un occhio che guarda al futuro, Nina Yashar, la fondatrice della galleria Nilufar non smette mai di cercare nuovi talenti. \r\n\t\tPunto di riferimento per gli amanti del design storico e contemporaneo, quasi un luogo di culto tra collezionisti, appassionati di design e ricercatori."
                                         },
-                                        "art_3": {
-                                            "title": "RAW",
-                                            "address": "Corso Magenta 10",
-                                            "gmaps": "https://www.google.com/maps/place/Corso+Magenta,+10,+20121+Milano+MI/@45.4657997,9.1770905,17z/data=!3m1!4b1!4m6!3m5!1s0x4786c153cae11585:0x6135bfc840cc79c!8m2!3d45.465796!4d9.1796654!16s%2Fg%2F11ckqrn4rx?entry=ttu",
-                                            "description": "<em>Cabinet de curiosités</em> dove riscoprire l’ispirazione decor per la propria casa o \r\n\t\tsemplicemente perdersi (per poi ritrovarsi) in uno scenario fatto di \r\n\t\toggettistica e complementi di arredo che spaziano dallo stile più antico e vintage a quello più moderno e <em>shabby</em>."
+                                        "art_4": {
+                                            "title": "AVANGUARDIA ANTIQUARIA",
+                                            "address": "Via Luigi Canonica 20",
+                                            "gmaps": "https://www.google.com/maps/search/?api=1&query=AVANGUARDIA+ANTIQUARIA%2C+Via+Luigi+Canonica+20%2C+Milano",
+                                            "description": "Un luogo dedicato alla scoperta del tempo: una galleria e uno spazio espositivo milanese che esplora il dialogo tra arte, antiquariato, pezzi vintage e design del Novecento."
+                                        },
+                                        "art_5": {
+                                            "title": "SPAZIO RT",
+                                            "address": "Via Fatebenefratelli 34",
+                                            "gmaps": "https://www.google.com/maps/search/?api=1&query=SPAZIO+RT%2C+Via+Fatebenefratelli+34%2C+Milano",
+                                            "description": "È uno showroom che si distingue per un approccio molto raffinato con una curata selezione di collezioni contemporanee, arricchita da una ricercata scelta di pezzi vintage e d’antiquariato."
+                                        },
+                                        "shop_6": {
+                                            "title": "FRANCESCO MAGLIA",
+                                            "address": "Via Manzoni 23",
+                                            "gmaps": "https://www.google.com/maps/search/?api=1&query=FRANCESCO+MAGLIA%2C+Via+Manzoni+23%2C+Milano",
+                                            "description": "Storica ombrelleria milanese, fondata nel 1854, sinonimo di artigianalità, eleganza e raffinata discrezione. Ogni pezzo è realizzato a mano secondo tecniche tradizionali e utilizzando materiali pregiati, trasformando un oggetto funzionale in una vera e propria espressione di stile."
+                                        },
+                                        "shop_7": {
+                                            "title": "PARAVICINI",
+                                            "address": "Via Nerino 1",
+                                            "gmaps": "https://www.google.com/maps/search/?api=1&query=PARAVICINI%2C+Via+Nerino+1%2C+Milano",
+                                            "description": "Un piccolo atelier milanese dedicato all’arte della tavola, dove la porcellana dipinta a mano diventa una forma di racconto. Ogni pezzo è unico e trae spesso ispirazione da motivi storici, ricordi di viaggio e dalle tradizioni decorative classiche europee."
                                         }
                                     }
                                 }

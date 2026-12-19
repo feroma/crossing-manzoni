@@ -43,7 +43,7 @@
             "tid": "rc8",
             "label": "Matrimoniale Twin Deluxe",
             "lang": "it",
-            "desc": "2 Adulti + 1 Baby",
+            "desc": "2 Adulti + 1 Bambino",
             "image": "double_twin_deluxe.jpg",
             "child": [
                 {
@@ -147,7 +147,7 @@
             "tid": "rc6",
             "label": "Matrimoniale Superior",
             "lang": "it",
-            "desc": "2 Adulti + 1 Cot",
+            "desc": "2 Adulti + 1 Baby",
             "image": "double_superior.jpg",
             "child": [
                 {

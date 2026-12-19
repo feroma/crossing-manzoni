@@ -1,5 +1,37 @@
 [
     {
+        "id": "pr-66",
+        "layout": "press-teaser",
+        "order": "66000",
+        "title": "Best Boutique & Design Hotels In Milan: Where To Stay",
+        "cover": {
+            "filename": "press/culture_treasures_thumb.png",
+            "class": "",
+            "description": "Best Boutique & Design Hotels In Milan: Where To Stay",
+            "imageBaseUrl": "https://www.crossingmanzoni.it/photos"
+        },
+        "headline": "Culture Treasures",
+        "url": "https://culturetreasures.com/milan-boutique-design-hotels/",
+        "cta_label_en": "Read...",
+        "cta_label_it": "Leggi..."
+    },
+    {
+        "id": "pr-65",
+        "layout": "press-teaser",
+        "order": "65000",
+        "title": "Hotels in Milan that capture the spirit of la dolce vita",
+        "cover": {
+            "filename": "press/roadbook_thumb.png",
+            "class": "",
+            "description": "Hotels in Milan that capture the spirit of la dolce vita",
+            "imageBaseUrl": "https://www.crossingmanzoni.it/photos"
+        },
+        "headline": "Roadbook",
+        "url": "https://roadbook.com/milan/city-guide/hotels-boutique-stays-milan/",
+        "cta_label_en": "Read...",
+        "cta_label_it": "Leggi..."
+    },
+    {
         "id": "pr-64",
         "layout": "press-teaser",
         "order": "64000",
@@ -40,7 +72,8 @@
             "imageBaseUrl": "https://www.crossingmanzoni.it/photos"
         },
         "cta_label_en": "Read...",
-        "cta_label_it": "Leggi..."
+        "cta_label_it": "Leggi...",
+        "url": "https://www.telegraph.co.uk/travel/advice/milan-europe-underrated-january-city-break/"
     },
     {
         "id": "pr-62",

@@ -143,7 +143,6 @@
                                             "title": "FOR DINNER",
                                             "childs": [
                                                 "eat_16",
-                                                "eat_17",
                                                 "eat_18",
                                                 "eat_19",
                                                 "eat_20",
@@ -261,12 +260,6 @@
                                             "gmaps": "https://www.google.com/maps/place/Via+Castelfidardo,+2,+20121+Milano+MI/@45.4780913,9.1859061,17z/data=!3m1!4b1!4m6!3m5!1s0x4786c6cab514abdb:0xfce4fc1241f9a943!8m2!3d45.4780876!4d9.188481!16s%2Fg%2F11csf63skc?entry=ttu",
                                             "description": "A well-known restaurant around since 1909, which makes traditional Milanese cuisine its strength. Well-kept environment, with large mirrors and many flowers. The \"dressed\" cutlet with cherry tomatoes and arugula and veal ossobuco with saffron risotto are unmissable."
                                         },
-                                        "eat_17": {
-                                            "title": "Antico Ristorante Boeucc",
-                                            "address": "Piazza Belgioioso 2",
-                                            "gmaps": "https://www.google.com/maps/place/Piazza+Belgioioso,+2,+20121+Milano+MI/@45.4675956,9.1899774,17z/data=!3m1!4b1!4m6!3m5!1s0x4786c6b1d0e9fb53:0xd9ec52801c3f3697!8m2!3d45.4675919!4d9.1925523!16s%2Fg%2F11bw42x8wk?entry=ttu",
-                                            "description": "Boasting more than three hundred years of history, it can be considered a piece of the city’s memorabilia, with an atmosphere from the late 1800s and a kitchen run in the old-fashioned way with typical Milanese dishes and traditional recipes. Try the risotto with frogs, nerves, brains, and sweetbreads."
-                                        },
                                         "eat_18": {
                                             "title": "La Brisa",
                                             "address": "Via Brisa 15",
@@ -321,12 +314,6 @@
                                             "gmaps": "https://www.google.com/maps/place/Via+Brera,+2,+20121+Milano+MI/@45.4694792,9.1855862,17z/data=!3m1!4b1!4m6!3m5!1s0x4786c6b2f7e4fe5f:0x779a2d7bb7d93efd!8m2!3d45.4694755!4d9.1881611!16s%2Fg%2F11c5n8knpj?entry=ttu",
                                             "description": "One of the most famous vintage and second hand fashion stores around. Pieces range from American costume jewellery to French couture, to Made in Italy, to European brands."
                                         },
-                                        "shop_5": {
-                                            "title": "SLOWEAR MAN",
-                                            "address": "Via Solferino 18",
-                                            "gmaps": "https://www.google.com/maps/place/Via+Solferino,+18,+20121+Milano+MI/@45.4747421,9.1851006,17z/data=!3m1!4b1!4m6!3m5!1s0x4786c6b4d62ebb25:0xc1d682edd57b831!8m2!3d45.4747384!4d9.1876755!16s%2Fg%2F11c12mlth0?entry=ttu",
-                                            "description": "Clothing, accessories, and lifestyle: a smart casual and informal style for timeless elegance."
-                                        },
                                         "art_1": {
                                             "title": "ROSSANA ORLANDI",
                                             "address": "Via Matteo Bandello 14",
@@ -339,11 +326,29 @@
                                             "gmaps": "https://www.google.com/maps/place/Via+della+Spiga,+32,+20121+Milano+MI/@45.4708599,9.1938783,17z/data=!3m1!4b1!4m6!3m5!1s0x4786c6b0b9a7c4a9:0x149d5afea5b5b0b8!8m2!3d45.4708562!4d9.1964532!16s%2Fg%2F11cncm71x1?entry=ttu",
                                             "description": "Interested in creations of the past but with an eye to the future, Nina Yashar, the founder of Nilufar gallery, never stops searching for new talents. A point of reference for lovers of historical and contemporary design. You could even go so far as to say a place of worship among collectors, design enthusiasts, and researchers!"
                                         },
-                                        "art_3": {
-                                            "title": "RAW",
-                                            "address": "Corso Magenta 10",
-                                            "gmaps": "https://www.google.com/maps/place/Corso+Magenta,+10,+20121+Milano+MI/@45.4657997,9.1770905,17z/data=!3m1!4b1!4m6!3m5!1s0x4786c153cae11585:0x6135bfc840cc79c!8m2!3d45.465796!4d9.1796654!16s%2Fg%2F11ckqrn4rx?entry=ttu",
-                                            "description": "Cabinet of curiosities where you can rediscover the decorative inspiration for your home or simply get lost (and then find yourself) in a scenario of objects and furnishings ranging from the oldest vintage styles to the most modern and chic designs."
+                                        "art_4": {
+                                            "title": "AVANGUARDIA ANTIQUARIA",
+                                            "address": "Via Luigi Canonica 20",
+                                            "gmaps": "https://www.google.com/maps/search/?api=1&query=AVANGUARDIA+ANTIQUARIA%2C+Via+Luigi+Canonica+20%2C+Milano",
+                                            "description": "A place devoted to the exploration of time: a Milan-based gallery and exhibition space dedicated to art, antiques, modern antiques, and 20th-century design."
+                                        },
+                                        "art_5": {
+                                            "title": "SPAZIO RT",
+                                            "address": "Via Fatebenefratelli 34",
+                                            "gmaps": "https://www.google.com/maps/search/?api=1&query=SPAZIO+RT%2C+Via+Fatebenefratelli+34%2C+Milano",
+                                            "description": "It is a design studio and showroom distinguished by its refined, multi-scale approach—ranging from bespoke interior design to curated contemporary collections, complemented by an exquisite selection of vintage and antique pieces."
+                                        },
+                                        "shop_6": {
+                                            "title": "FRANCESCO MAGLIA",
+                                            "address": "Via Manzoni 23",
+                                            "gmaps": "https://www.google.com/maps/search/?api=1&query=FRANCESCO+MAGLIA%2C+Via+Manzoni+23%2C+Milano",
+                                            "description": "Milan Historic Italian umbrella maker founded in 1854, synonymous with craftsmanship, elegance, and quiet refinement. Each piece is handmade using traditional techniques and precious materials, transforming a functional object into a true style statement."
+                                        },
+                                        "shop_7": {
+                                            "title": "PARAVICINI",
+                                            "address": "Via Nerino 1",
+                                            "gmaps": "https://www.google.com/maps/search/?api=1&query=PARAVICINI%2C+Via+Nerino+1%2C+Milano",
+                                            "description": "A small Milanese atelier dedicated to the art of the table, where hand painted porcelain becomes a form of storytelling. Each piece is unique, often inspired by historical motifs, travel memories, or classic European decorative traditions."
                                         }
                                     }
                                 }
@@ -365,7 +370,8 @@
                                                 "shop_2",
                                                 "shop_3",
                                                 "shop_4",
-                                                "shop_5"
+                                                "shop_6",
+                                                "shop_7"
                                             ]
                                         }
                                     ],
@@ -472,12 +478,6 @@
                                             "gmaps": "https://www.google.com/maps/place/Via+Castelfidardo,+2,+20121+Milano+MI/@45.4780913,9.1859061,17z/data=!3m1!4b1!4m6!3m5!1s0x4786c6cab514abdb:0xfce4fc1241f9a943!8m2!3d45.4780876!4d9.188481!16s%2Fg%2F11csf63skc?entry=ttu",
                                             "description": "A well-known restaurant around since 1909, which makes traditional Milanese cuisine its strength. Well-kept environment, with large mirrors and many flowers. The \"dressed\" cutlet with cherry tomatoes and arugula and veal ossobuco with saffron risotto are unmissable."
                                         },
-                                        "eat_17": {
-                                            "title": "Antico Ristorante Boeucc",
-                                            "address": "Piazza Belgioioso 2",
-                                            "gmaps": "https://www.google.com/maps/place/Piazza+Belgioioso,+2,+20121+Milano+MI/@45.4675956,9.1899774,17z/data=!3m1!4b1!4m6!3m5!1s0x4786c6b1d0e9fb53:0xd9ec52801c3f3697!8m2!3d45.4675919!4d9.1925523!16s%2Fg%2F11bw42x8wk?entry=ttu",
-                                            "description": "Boasting more than three hundred years of history, it can be considered a piece of the city’s memorabilia, with an atmosphere from the late 1800s and a kitchen run in the old-fashioned way with typical Milanese dishes and traditional recipes. Try the risotto with frogs, nerves, brains, and sweetbreads."
-                                        },
                                         "eat_18": {
                                             "title": "La Brisa",
                                             "address": "Via Brisa 15",
@@ -532,12 +532,6 @@
                                             "gmaps": "https://www.google.com/maps/place/Via+Brera,+2,+20121+Milano+MI/@45.4694792,9.1855862,17z/data=!3m1!4b1!4m6!3m5!1s0x4786c6b2f7e4fe5f:0x779a2d7bb7d93efd!8m2!3d45.4694755!4d9.1881611!16s%2Fg%2F11c5n8knpj?entry=ttu",
                                             "description": "One of the most famous vintage and second hand fashion stores around. Pieces range from American costume jewellery to French couture, to Made in Italy, to European brands."
                                         },
-                                        "shop_5": {
-                                            "title": "SLOWEAR MAN",
-                                            "address": "Via Solferino 18",
-                                            "gmaps": "https://www.google.com/maps/place/Via+Solferino,+18,+20121+Milano+MI/@45.4747421,9.1851006,17z/data=!3m1!4b1!4m6!3m5!1s0x4786c6b4d62ebb25:0xc1d682edd57b831!8m2!3d45.4747384!4d9.1876755!16s%2Fg%2F11c12mlth0?entry=ttu",
-                                            "description": "Clothing, accessories, and lifestyle: a smart casual and informal style for timeless elegance."
-                                        },
                                         "art_1": {
                                             "title": "ROSSANA ORLANDI",
                                             "address": "Via Matteo Bandello 14",
@@ -550,11 +544,29 @@
                                             "gmaps": "https://www.google.com/maps/place/Via+della+Spiga,+32,+20121+Milano+MI/@45.4708599,9.1938783,17z/data=!3m1!4b1!4m6!3m5!1s0x4786c6b0b9a7c4a9:0x149d5afea5b5b0b8!8m2!3d45.4708562!4d9.1964532!16s%2Fg%2F11cncm71x1?entry=ttu",
                                             "description": "Interested in creations of the past but with an eye to the future, Nina Yashar, the founder of Nilufar gallery, never stops searching for new talents. A point of reference for lovers of historical and contemporary design. You could even go so far as to say a place of worship among collectors, design enthusiasts, and researchers!"
                                         },
-                                        "art_3": {
-                                            "title": "RAW",
-                                            "address": "Corso Magenta 10",
-                                            "gmaps": "https://www.google.com/maps/place/Corso+Magenta,+10,+20121+Milano+MI/@45.4657997,9.1770905,17z/data=!3m1!4b1!4m6!3m5!1s0x4786c153cae11585:0x6135bfc840cc79c!8m2!3d45.465796!4d9.1796654!16s%2Fg%2F11ckqrn4rx?entry=ttu",
-                                            "description": "Cabinet of curiosities where you can rediscover the decorative inspiration for your home or simply get lost (and then find yourself) in a scenario of objects and furnishings ranging from the oldest vintage styles to the most modern and chic designs."
+                                        "art_4": {
+                                            "title": "AVANGUARDIA ANTIQUARIA",
+                                            "address": "Via Luigi Canonica 20",
+                                            "gmaps": "https://www.google.com/maps/search/?api=1&query=AVANGUARDIA+ANTIQUARIA%2C+Via+Luigi+Canonica+20%2C+Milano",
+                                            "description": "A place devoted to the exploration of time: a Milan-based gallery and exhibition space dedicated to art, antiques, modern antiques, and 20th-century design."
+                                        },
+                                        "art_5": {
+                                            "title": "SPAZIO RT",
+                                            "address": "Via Fatebenefratelli 34",
+                                            "gmaps": "https://www.google.com/maps/search/?api=1&query=SPAZIO+RT%2C+Via+Fatebenefratelli+34%2C+Milano",
+                                            "description": "It is a design studio and showroom distinguished by its refined, multi-scale approach—ranging from bespoke interior design to curated contemporary collections, complemented by an exquisite selection of vintage and antique pieces."
+                                        },
+                                        "shop_6": {
+                                            "title": "FRANCESCO MAGLIA",
+                                            "address": "Via Manzoni 23",
+                                            "gmaps": "https://www.google.com/maps/search/?api=1&query=FRANCESCO+MAGLIA%2C+Via+Manzoni+23%2C+Milano",
+                                            "description": "Milan Historic Italian umbrella maker founded in 1854, synonymous with craftsmanship, elegance, and quiet refinement. Each piece is handmade using traditional techniques and precious materials, transforming a functional object into a true style statement."
+                                        },
+                                        "shop_7": {
+                                            "title": "PARAVICINI",
+                                            "address": "Via Nerino 1",
+                                            "gmaps": "https://www.google.com/maps/search/?api=1&query=PARAVICINI%2C+Via+Nerino+1%2C+Milano",
+                                            "description": "A small Milanese atelier dedicated to the art of the table, where hand painted porcelain becomes a form of storytelling. Each piece is unique, often inspired by historical motifs, travel memories, or classic European decorative traditions."
                                         }
                                     }
                                 }
@@ -574,7 +586,8 @@
                                             "childs": [
                                                 "art_1",
                                                 "art_2",
-                                                "art_3"
+                                                "art_4",
+                                                "art_5"
                                             ]
                                         }
                                     ],
@@ -681,12 +694,6 @@
                                             "gmaps": "https://www.google.com/maps/place/Via+Castelfidardo,+2,+20121+Milano+MI/@45.4780913,9.1859061,17z/data=!3m1!4b1!4m6!3m5!1s0x4786c6cab514abdb:0xfce4fc1241f9a943!8m2!3d45.4780876!4d9.188481!16s%2Fg%2F11csf63skc?entry=ttu",
                                             "description": "A well-known restaurant around since 1909, which makes traditional Milanese cuisine its strength. Well-kept environment, with large mirrors and many flowers. The \"dressed\" cutlet with cherry tomatoes and arugula and veal ossobuco with saffron risotto are unmissable."
                                         },
-                                        "eat_17": {
-                                            "title": "Antico Ristorante Boeucc",
-                                            "address": "Piazza Belgioioso 2",
-                                            "gmaps": "https://www.google.com/maps/place/Piazza+Belgioioso,+2,+20121+Milano+MI/@45.4675956,9.1899774,17z/data=!3m1!4b1!4m6!3m5!1s0x4786c6b1d0e9fb53:0xd9ec52801c3f3697!8m2!3d45.4675919!4d9.1925523!16s%2Fg%2F11bw42x8wk?entry=ttu",
-                                            "description": "Boasting more than three hundred years of history, it can be considered a piece of the city’s memorabilia, with an atmosphere from the late 1800s and a kitchen run in the old-fashioned way with typical Milanese dishes and traditional recipes. Try the risotto with frogs, nerves, brains, and sweetbreads."
-                                        },
                                         "eat_18": {
                                             "title": "La Brisa",
                                             "address": "Via Brisa 15",
@@ -741,12 +748,6 @@
                                             "gmaps": "https://www.google.com/maps/place/Via+Brera,+2,+20121+Milano+MI/@45.4694792,9.1855862,17z/data=!3m1!4b1!4m6!3m5!1s0x4786c6b2f7e4fe5f:0x779a2d7bb7d93efd!8m2!3d45.4694755!4d9.1881611!16s%2Fg%2F11c5n8knpj?entry=ttu",
                                             "description": "One of the most famous vintage and second hand fashion stores around. Pieces range from American costume jewellery to French couture, to Made in Italy, to European brands."
                                         },
-                                        "shop_5": {
-                                            "title": "SLOWEAR MAN",
-                                            "address": "Via Solferino 18",
-                                            "gmaps": "https://www.google.com/maps/place/Via+Solferino,+18,+20121+Milano+MI/@45.4747421,9.1851006,17z/data=!3m1!4b1!4m6!3m5!1s0x4786c6b4d62ebb25:0xc1d682edd57b831!8m2!3d45.4747384!4d9.1876755!16s%2Fg%2F11c12mlth0?entry=ttu",
-                                            "description": "Clothing, accessories, and lifestyle: a smart casual and informal style for timeless elegance."
-                                        },
                                         "art_1": {
                                             "title": "ROSSANA ORLANDI",
                                             "address": "Via Matteo Bandello 14",
@@ -759,11 +760,29 @@
                                             "gmaps": "https://www.google.com/maps/place/Via+della+Spiga,+32,+20121+Milano+MI/@45.4708599,9.1938783,17z/data=!3m1!4b1!4m6!3m5!1s0x4786c6b0b9a7c4a9:0x149d5afea5b5b0b8!8m2!3d45.4708562!4d9.1964532!16s%2Fg%2F11cncm71x1?entry=ttu",
                                             "description": "Interested in creations of the past but with an eye to the future, Nina Yashar, the founder of Nilufar gallery, never stops searching for new talents. A point of reference for lovers of historical and contemporary design. You could even go so far as to say a place of worship among collectors, design enthusiasts, and researchers!"
                                         },
-                                        "art_3": {
-                                            "title": "RAW",
-                                            "address": "Corso Magenta 10",
-                                            "gmaps": "https://www.google.com/maps/place/Corso+Magenta,+10,+20121+Milano+MI/@45.4657997,9.1770905,17z/data=!3m1!4b1!4m6!3m5!1s0x4786c153cae11585:0x6135bfc840cc79c!8m2!3d45.465796!4d9.1796654!16s%2Fg%2F11ckqrn4rx?entry=ttu",
-                                            "description": "Cabinet of curiosities where you can rediscover the decorative inspiration for your home or simply get lost (and then find yourself) in a scenario of objects and furnishings ranging from the oldest vintage styles to the most modern and chic designs."
+                                        "art_4": {
+                                            "title": "AVANGUARDIA ANTIQUARIA",
+                                            "address": "Via Luigi Canonica 20",
+                                            "gmaps": "https://www.google.com/maps/search/?api=1&query=AVANGUARDIA+ANTIQUARIA%2C+Via+Luigi+Canonica+20%2C+Milano",
+                                            "description": "A place devoted to the exploration of time: a Milan-based gallery and exhibition space dedicated to art, antiques, modern antiques, and 20th-century design."
+                                        },
+                                        "art_5": {
+                                            "title": "SPAZIO RT",
+                                            "address": "Via Fatebenefratelli 34",
+                                            "gmaps": "https://www.google.com/maps/search/?api=1&query=SPAZIO+RT%2C+Via+Fatebenefratelli+34%2C+Milano",
+                                            "description": "It is a design studio and showroom distinguished by its refined, multi-scale approach—ranging from bespoke interior design to curated contemporary collections, complemented by an exquisite selection of vintage and antique pieces."
+                                        },
+                                        "shop_6": {
+                                            "title": "FRANCESCO MAGLIA",
+                                            "address": "Via Manzoni 23",
+                                            "gmaps": "https://www.google.com/maps/search/?api=1&query=FRANCESCO+MAGLIA%2C+Via+Manzoni+23%2C+Milano",
+                                            "description": "Milan Historic Italian umbrella maker founded in 1854, synonymous with craftsmanship, elegance, and quiet refinement. Each piece is handmade using traditional techniques and precious materials, transforming a functional object into a true style statement."
+                                        },
+                                        "shop_7": {
+                                            "title": "PARAVICINI",
+                                            "address": "Via Nerino 1",
+                                            "gmaps": "https://www.google.com/maps/search/?api=1&query=PARAVICINI%2C+Via+Nerino+1%2C+Milano",
+                                            "description": "A small Milanese atelier dedicated to the art of the table, where hand painted porcelain becomes a form of storytelling. Each piece is unique, often inspired by historical motifs, travel memories, or classic European decorative traditions."
                                         }
                                     }
                                 }

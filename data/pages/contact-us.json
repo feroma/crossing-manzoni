@@ -48,9 +48,30 @@
                     },
                     "value": {
                         "class": "text-white h4 font-weight-bold",
-                        "content": "<a href=\"tel:+390286891160\">+39 02.86891160</a>"
+                        "content": "<a href=\"tel:+390286891160\">+39 02 86891160</a>"
                     },
                     "icon": "phone"
+                },
+                {
+                    "layout": "contact-item",
+                    "class": [
+                        "py-1"
+                    ],
+                    "tag": "div",
+                    "title": {
+                        "class": "",
+                        "text_class": "text-white text-uppercase",
+                        "content": "Message us"
+                    },
+                    "body": {
+                        "class": "text-gray-2",
+                        "content": "Click here to message us on WhatsApp:"
+                    },
+                    "value": {
+                        "class": "text-white h4 font-weight-bold",
+                        "content": "<a target=\"_blank\" href=\"https://wa.me/390286891160\">+39 02 86891160</a>"
+                    },
+                    "icon": "whatsapp"
                 },
                 {
                     "layout": "contact-item",
@@ -69,7 +90,7 @@
                     },
                     "value": {
                         "class": "text-white h4 font-weight-bold",
-                        "content": "<a href=\"https://www.google.com/maps/place/Via+Gerolamo+Morone,+6,+20121+Milano+MI/@45.4683436,9.1924316,17z/data=!3m1!4b1!4m6!3m5!1s0x4786c6b1ea692f47:0x56f70fe97b711acb!8m2!3d45.4683436!4d9.1924316!16s%2Fg%2F11c3q4klvl?entry=ttu\" target=\"_blank\">Via Gerolamo Morone, 6<br>\r\n\t                  20121 - Milano - Italy</a>"
+                        "content": "<a href=\"https://www.google.com/maps/place/Via+Gerolamo+Morone,+6,+20121+Milano+MI/@45.4683436,9.1924316,17z/data=!3m1!4b1!4m6!3m5!1s0x4786c6b1ea692f47:0x56f70fe97b711acb!8m2!3d45.4683436!4d9.1924316!16s%2Fg%2F11c3q4klvl?entry=ttu\" target=\"_blank\">Via Gerolamo Morone, 6<br>\r\n\t                  20121 - Milan - Italy</a>"
                     },
                     "icon": "pin"
                 },

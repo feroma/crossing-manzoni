@@ -80,29 +80,24 @@
 
             <div class="col-12 border-top py-2">
               <div class="text-center text-sm-right text-white pb-5 pb-sm-3">
-                Copyright Crossing Manzoni - All right reserved -  P.IVA.: 05950050871 - <nuxt-link to="privacy">
-                Privacy Policy
-              </nuxt-link>
-                - <a href="#" class="company-details-toggle" :class="{ opened: companyDetailsOpen }" @click="toggleCompanyDetails">Company Details </a>
+                <template v-if="currentLang === 'it'">
+                  Copyright Crossing Manzoni – Tutti i diritti riservati – P.IVA 05950050871 – <nuxt-link to="/it/privacy">Privacy Policy</nuxt-link>
+                  – <a href="#" class="company-details-toggle" :class="{ opened: companyDetailsOpen }" @click="toggleCompanyDetails">Dati societari</a>
+                </template>
+                <template v-else>
+                  Copyright Crossing Manzoni - All rights reserved - P.IVA 05950050871 - <nuxt-link to="/privacy">Privacy Policy</nuxt-link>
+                  - <a href="#" class="company-details-toggle" :class="{ opened: companyDetailsOpen }" @click="toggleCompanyDetails">Company Details</a>
+                </template>
               </div>
               <div ref="companyDetails" class="company-details text-white text-right">
                 <p>
-                  <strong>Luxury House S.r.l.</strong><br>
+                  <strong>Via Morone 6 s.r.l.</strong><br>
                   Via Villalba 2 – 95024 Acireale (CT)<br>
-                  REA - CT - 301284<br> Registro d'impresa Sud Est Sicilia<br>
-
+                  P.IVA: 05950050871 – Registro d'impresa Sud Est Sicilia<br>
+                  REA – CT – 450450<br>
                 </p>
                 <ul class="list-unstyled">
-
-
-
-<!--                  <li><strong>Crossing Manzoni:</strong> <span>CIN IT015146B4CBIQTWEY</span></li>-->
-                  <li><strong>Crossing Condotti:</strong> <span>CIN IT058091B4TGH49IP7</span></li>
-                  <li><strong>Crossing Corso:</strong> <span>CIN IT058091C2X4WJ8ECY</span></li>
-                  <li><strong>Casa Crossing:</strong> <span>CIN IT058091B4MWC5CQSF</span></li>
-<!--                  <li><strong>Crossing The Rock:</strong> <span>CIN IT087004B4DDUYF933</span></li>-->
-
-
+                  <li><strong>Crossing Manzoni:</strong> <span>CIN IT015146B4CBIQTWEY</span></li>
                 </ul>
 
             </div>

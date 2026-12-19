@@ -89,22 +89,44 @@
                     "layout": "ratings",
                     "items": [
                         {
-                            "title": "Tripadvisor",
-                            "body": "Eccellente",
+                            "title": "MrandMrsSmith",
+                            "body": "4.5 su 5",
                             "image": {
-                                "id": "1",
-                                "filename": "tripadvisor-rating.svg",
-                                "description": "Tripadvisor Excellent 5 stars"
-                            }
+                                "description": "MrandMrsSmith 4.5 su 5"
+                            },
+                            "score": "4,5"
+                        },
+                        {
+                            "title": "Tablethotels",
+                            "body": "19.1 su 20",
+                            "image": {
+                                "description": "Tablethotels 19.1 su 20"
+                            },
+                            "score": "19,1"
                         },
                         {
                             "title": "Booking",
-                            "body": "Eccezionale",
+                            "body": "9.2 Eccellente",
                             "image": {
-                                "id": "2",
-                                "filename": "booking-rating.svg",
-                                "description": "Booking Exceptional 9.8"
-                            }
+                                "description": "Booking 9.2 Eccellente"
+                            },
+                            "score": "9,2"
+                        },
+                        {
+                            "title": "Expedia",
+                            "body": "9.4 Eccezionale",
+                            "image": {
+                                "description": "Expedia 9.4 Eccezionale"
+                            },
+                            "score": "9,4"
+                        },
+                        {
+                            "title": "Tripadvisor",
+                            "body": "Eccellente",
+                            "image": {
+                                "description": "Tripadvisor Eccellente – 5 pallini su 5"
+                            },
+                            "dots": 5
                         }
                     ]
                 }

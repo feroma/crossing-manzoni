@@ -48,9 +48,30 @@
                     },
                     "value": {
                         "class": "text-white h4 font-weight-bold",
-                        "content": "<a href=\"tel:+390286891160\">+39 02.86891160</a>"
+                        "content": "<a href=\"tel:+390286891160\">+39 02 86891160</a>"
                     },
                     "icon": "phone"
+                },
+                {
+                    "layout": "contact-item",
+                    "class": [
+                        "py-1"
+                    ],
+                    "tag": "div",
+                    "title": {
+                        "class": "",
+                        "text_class": "text-white text-uppercase",
+                        "content": "Contattateci"
+                    },
+                    "body": {
+                        "class": "text-gray-2",
+                        "content": "Clicca qui per contattarci su WhatsApp:"
+                    },
+                    "value": {
+                        "class": "text-white h4 font-weight-bold",
+                        "content": "<a target=\"_blank\" href=\"https://wa.me/390286891160\">+39 02 86891160</a>"
+                    },
+                    "icon": "whatsapp"
                 },
                 {
                     "layout": "contact-item",
