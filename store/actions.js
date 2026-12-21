@@ -1,43 +1,39 @@
-//import Cookie from 'js-cookie'
+import { callLocalApi } from '~/data'
 
-//import {BToast, BToaster} from "bootstrap-vue"
+// Stesso ritardo che usava l'interceptor axios prima di togliere il loading screen
+const loadingDelayMs = 1000
+
 const actions = {
 
-  async nuxtServerInit ({commit}, {$axios}) {
-    //console.log($axios)
-    let payload = {
-      action: 'get_main_navigation',
-      isSsr: true,
-      args: {}
-    }
-    const mainNav = await $axios.$post("", payload)
+  async nuxtServerInit ({ commit }) {
+    const mainNav = await callLocalApi({ action: 'get_main_navigation', isSsr: true })
     commit('UPDATE_NAVIGATION', mainNav)
-   // console.log('nuxtServerInit -> getMainNavigation', mainNav)
   },
 
-  callApi (vuexContext, payload) {
+  /**
+   * Prima chiamava il middleware PHP; ora legge i contenuti da ~/data.
+   * Il parametro isSsr determina se far apparire il loading screen.
+   */
+  callApi ({ commit }, payload) {
+    if (!payload.isSsr) {
+      payload.isSsr = false
+      commit('SET_LOADING_STATUS', true)
+    }
 
-    console.log('callApi PAYLOAD', payload)
-
-
-    //il parametro isSsr determina se far apparire il loading screen
-    if (!payload.isSsr) payload.isSsr = false
-
-    return this.$axios
-      .$post(
-        '',
-        payload
-      )
+    return callLocalApi(payload)
       .then(data => {
-        console.log('callApiNew > response', data)
+        setTimeout(() => {
+          commit('SET_LOADING_STATUS', false)
+          if (data && data.error && data.message) {
+            commit('SET_INFO_MODAL', { content: data.message || data.error, show: true })
+          }
+        }, loadingDelayMs)
         return data
       })
       .catch(e => {
-        console.log('callApiNew > error', e)
+        setTimeout(() => commit('SET_LOADING_STATUS', false), loadingDelayMs)
         throw e
       })
-
-
   }
 
 }

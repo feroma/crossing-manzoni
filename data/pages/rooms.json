@@ -1,0 +1,188 @@
+{
+    "sections": [
+        {
+            "layout": "default",
+            "tag": "section",
+            "class": [
+                "header-spacing-section",
+                "bg-gray-5"
+            ]
+        },
+        {
+            "layout": "container",
+            "tag": "section",
+            "class": [
+                "description-section bg-white  pt-3 _py-sm-5"
+            ],
+            "items": [
+                {
+                    "layout": "default",
+                    "tag": "div",
+                    "column": "col-small",
+                    "title": {
+                        "tag": "h1",
+                        "class": "h1 text-center text-gray-5 mb-3 mb-md-4",
+                        "content": "Sojourn Spaces."
+                    },
+                    "body": {
+                        "class": "text-center text-gray-5",
+                        "html": "<p>Crossing Manzoni is situated on the first and second floors of a historical palazzo with a total of six rooms which are spread across the two levels.\r\nThe two rooms are on the first floor (Venezia and Bagutta) have their own living space. When booked together they form a two-bedroom suite called Scala which includes exclusive use of the living/kitchen space.\r\nOn the second floor you will find the concierge, the main common room with kitchenette and four more rooms, two of which are interconnecting.</p>"
+                    }
+                }
+            ]
+        },
+        {
+            "layout": "container",
+            "tag": "section",
+            "class": [
+                "categories-section",
+                "_py-3 _py-lg-5"
+            ],
+            "items": [
+                {
+                    "id": "rc8",
+                    "tid": "rc7",
+                    "label": "Double Twin Deluxe",
+                    "lang": "en",
+                    "desc": "2 Adults + 1 Child",
+                    "image": {
+                        "filename": "double_twin_deluxe.jpg",
+                        "description": "Double Twin Deluxe"
+                    },
+                    "child": [
+                        {
+                            "slug": "/montenapoleone",
+                            "id": "rm12",
+                            "tid": "rm11",
+                            "label": "Montenapoleone",
+                            "lang": "en",
+                            "cat": "rc8",
+                            "thumb": {
+                                "class": "patina-1",
+                                "filename": "thumb_montenapoleone.jpg",
+                                "description": "Montenapoleone"
+                            },
+                            "type": "rooms"
+                        },
+                        {
+                            "slug": "/spiga",
+                            "id": "rm14",
+                            "tid": "rm13",
+                            "label": "Spiga",
+                            "lang": "en",
+                            "cat": "rc8",
+                            "thumb": {
+                                "class": "patina-1",
+                                "filename": "thumb_spiga.jpg",
+                                "description": "Spiga"
+                            },
+                            "type": "rooms"
+                        },
+                        {
+                            "slug": "/venezia",
+                            "id": "rm16",
+                            "tid": "rm15",
+                            "label": "Venezia",
+                            "lang": "en",
+                            "cat": "rc8",
+                            "thumb": {
+                                "class": "patina-1",
+                                "filename": "thumb_venezia.jpg",
+                                "description": "Venezia"
+                            },
+                            "type": "rooms"
+                        }
+                    ],
+                    "layout": "room-category",
+                    "class": "py-3"
+                },
+                {
+                    "id": "rc6",
+                    "tid": "rc5",
+                    "label": "Double Superior",
+                    "lang": "en",
+                    "desc": "2 Adults + 1 Cot",
+                    "image": {
+                        "filename": "double_superior.jpg",
+                        "description": "Double Superior"
+                    },
+                    "child": [
+                        {
+                            "slug": "/borgospesso",
+                            "id": "rm8",
+                            "tid": "rm7",
+                            "label": "Borgospesso",
+                            "lang": "en",
+                            "cat": "rc6",
+                            "thumb": {
+                                "class": "patina-1",
+                                "filename": "thumb_borgospesso.jpg",
+                                "description": "Borgospesso"
+                            },
+                            "type": "rooms"
+                        },
+                        {
+                            "slug": "/manzoni",
+                            "id": "rm6",
+                            "tid": "rm5",
+                            "label": "Manzoni",
+                            "lang": "en",
+                            "cat": "rc6",
+                            "thumb": {
+                                "class": "patina-1",
+                                "filename": "thumb_manzoni.jpg",
+                                "description": "Manzoni"
+                            },
+                            "type": "rooms"
+                        },
+                        {
+                            "slug": "/bagutta",
+                            "id": "rm10",
+                            "tid": "rm9",
+                            "label": "Bagutta",
+                            "lang": "en",
+                            "cat": "rc6",
+                            "thumb": {
+                                "class": "patina-1",
+                                "filename": "thumb_bagutta.jpg",
+                                "description": "Bagutta"
+                            },
+                            "type": "rooms"
+                        }
+                    ],
+                    "layout": "room-category",
+                    "class": "py-3"
+                },
+                {
+                    "id": "rc4",
+                    "tid": "rc3",
+                    "label": "Guest Areas",
+                    "lang": "en",
+                    "desc": "",
+                    "image": {
+                        "filename": "chat_relax.jpg",
+                        "description": "Guest Areas"
+                    },
+                    "child": [
+                        {
+                            "slug": "/chat-relax-area",
+                            "id": "rm4",
+                            "tid": "rm3",
+                            "label": "Chat & Relax Area",
+                            "lang": "en",
+                            "cat": "rc4",
+                            "thumb": {
+                                "class": "patina-1",
+                                "filename": "thumb_relax.jpg",
+                                "description": "Chat & Relax Area"
+                            },
+                            "type": "rooms"
+                        }
+                    ],
+                    "layout": "room-category",
+                    "class": "py-3"
+                }
+            ]
+        }
+    ]
+}

@@ -15,7 +15,8 @@
               class="accordion-header  d-flex align-items-center justify-content-between py-2">
               <div class="accordion-header-col">
                 <img class="accordion-icon mr-2"
-                   :src="ImageBaseUrl+'/'+panel.icon"/>
+                   :src="ImageBaseUrl+'/'+panel.icon"
+                   :alt="panel.icon_alt || ''"/>
               </div>
               <div class="h2 mb-0 accordion-header-col text-center">{{ panel.title }}</div>
               <div class="accordion-toggle accordion-header-col text-right">

@@ -1,4 +1,6 @@
 import Vue from 'vue'
+// Testi alternativi (alt) delle immagini, per lingua: { filename: { it, en } }
+import imageAlts from '~/data/alt.json'
 import gsap from "gsap"
 import ScrollToPlugin from "gsap/ScrollToPlugin"
 import ScrollTrigger from "gsap/ScrollTrigger"
@@ -38,6 +40,38 @@ Vue.mixin({
       }
       //return desc;
 
+    },
+    // Testo semplice da una description HTML: <br> -> ", ", niente tag, entità comuni decodificate
+    htmlToAlt (str) {
+      if (!str) {
+        return ''
+      }
+      return str
+        .replace(/\s*<br\s*\/?>\s*/gi, ', ')
+        .replace(/<[^>]+>/g, '')
+        .replace(/&amp;/g, '&')
+        .replace(/&ndash;/g, '–')
+        .replace(/&nbsp;/g, ' ')
+        .replace(/\s+/g, ' ')
+        .trim()
+    },
+    /**
+     * Alt SEO di un'immagine, nella lingua corrente.
+     * Ordine: campo `alt` dell'item (stringa o { it, en }), poi data/alt.json
+     * cercato per filename, poi il fallback (di solito la description).
+     */
+    imgAlt (item, fallback = '') {
+      if (!item) {
+        return fallback
+      }
+      const lang = this.currentLang || 'en'
+      const pick = alt => typeof alt === 'string' ? alt : (alt[lang] || alt.en || '')
+      if (item.alt) {
+        return pick(item.alt) || fallback
+      }
+      const filename = item.filename || ''
+      const entry = imageAlts[filename] || imageAlts[filename.replace(/^\/+/, '')]
+      return entry ? pick(entry) || fallback : fallback
     },
     clearSlug(fullPath){
       let check = fullPath.slice(-1);
@@ -86,10 +120,8 @@ Vue.mixin({
       return this.$store.getters.getContacts
     },
     ImageBaseUrl () {
-      let development = process.env.NODE_ENV !== 'production'
-      // let base = development ? '/' : '/crossing-manzoni/'
-      //return  development ?  '/photos' : 'https://www.crossingmanzoni.it/photos'
-      return 'https://www.stage72.info/crossing-manzoni/_repo'
+      // definito in nuxt.config.js (env.imageBaseUrl)
+      return process.env.imageBaseUrl
     },
     mediaModal(){
       return this.$store.getters.getMediaModal

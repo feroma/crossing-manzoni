@@ -2,7 +2,7 @@
   <div class="image-frame">
     <picture style="opacity: 0">
       <img
-        :alt="clearDesc(item.description)"
+        :alt="imgAlt(item, clearDesc(item.description))"
         :title="clearDesc(item.description)"
         :src="ImageBaseUrl+'/gallery/'+item.filename"
         @load="imageLoaded"
@@ -48,9 +48,8 @@ export default {
   computed: {
 
     ImageBaseUrl () {
-      let development = process.env.NODE_ENV !== 'production'
-      let base = development ? '/' : '/crossing-manzoni/'
-      return development ? '/photos' : 'https://www.crossingmanzoni.it/photos'
+      // definito in nuxt.config.js (env.imageBaseUrl)
+      return process.env.imageBaseUrl
     }
 
   },

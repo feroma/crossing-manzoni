@@ -1,0 +1,262 @@
+{
+    "options": {
+        "hideCollection": true
+    },
+    "sections": [
+        {
+            "layout": "default",
+            "tag": "section",
+            "class": [
+                "intro-section"
+            ],
+            "items": [
+                {
+                    "layout": "hero",
+                    "tag": "div",
+                    "column": "col-12 col-sm-6 col-lg-4",
+                    "title": {
+                        "tag": "h1",
+                        "class": "text-white text-center mb-2",
+                        "content": "Bagutta"
+                    },
+                    "body": {
+                        "class": "h5 text-center text-white text-uppercase",
+                        "html": "<p>MATRIMONIALE SUPERIOR</p>"
+                    },
+                    "image": {
+                        "filename": "bagutta_01.jpg",
+                        "description": "Bagutta | MATRIMONIALE SUPERIOR",
+                        "class": "patina-1"
+                    },
+                    "book_row": true
+                }
+            ]
+        },
+        {
+            "layout": "container",
+            "tag": "section",
+            "class": [
+                "description-section bg-white  py-3 py-sm-5"
+            ],
+            "items": [
+                {
+                    "layout": "default",
+                    "tag": "div",
+                    "column": "col-12 col-sm-6",
+                    "title": {
+                        "tag": "h2",
+                        "class": "h2 text-center text-gray-5 mb-3 mb-md-4",
+                        "content": "Che colore hanno i sogni?"
+                    },
+                    "body": {
+                        "class": "text-center text-gray-5",
+                        "html": "<p>Uno spazio che incanta e rilassa, un’ode ai toni naturali che ti accoglie e ti farà sentire\r\nimmediatamente a tuo agio non appena varcherai la porta. Bianco, crema e sfumature neutre del\r\nlino, cotone, gesso e pietra si fondono insieme per creare una perfetta armonia cromatica. Le\r\nfinestre si affacciano sul cortile privato, lasciando entrare la luce naturale, elemento che completa\r\nquesta stanza quasi eterea.</p>"
+                    }
+                }
+            ]
+        },
+        {
+            "layout": "grid4",
+            "tag": "section",
+            "class": [
+                "photo-section bg-white _d-none _d-sm-block"
+            ],
+            "items": [
+                {
+                    "filename": "bagutta_02.jpg",
+                    "description": "Bagutta | MATRIMONIALE SUPERIOR"
+                },
+                {
+                    "filename": "bagutta_03.jpg",
+                    "description": "Bagutta | MATRIMONIALE SUPERIOR"
+                }
+            ]
+        },
+        {
+            "layout": "features",
+            "tag": "section",
+            "class": [
+                "features-section bg-white "
+            ],
+            "items": [
+                {
+                    "title": "Ospiti",
+                    "html": "<p>2 Adulti + 1 Baby</p>"
+                },
+                {
+                    "title": "Dimensioni",
+                    "html": "<p>20 mq</p>"
+                },
+                {
+                    "title": "Always Free",
+                    "html": "<p>Bevande, Snacks, Wi-Fi</p>"
+                }
+            ]
+        },
+        {
+            "layout": "grid5",
+            "tag": "section",
+            "class": [
+                "photo-section bg-white py-sm-gutter _d-none _d-sm-block"
+            ],
+            "items": [
+                {
+                    "filename": "bagutta_08.jpg",
+                    "description": "Bagutta | MATRIMONIALE SUPERIOR"
+                },
+                {
+                    "filename": "bagutta_07.jpg",
+                    "description": "Bagutta | MATRIMONIALE SUPERIOR"
+                }
+            ]
+        },
+        {
+            "layout": "grid3",
+            "tag": "section",
+            "class": [
+                "photo-section bg-white py-sm-gutter _d-none _d-sm-block"
+            ],
+            "items": [
+                {
+                    "filename": "bagutta_05.jpg",
+                    "description": "Bagutta | MATRIMONIALE SUPERIOR"
+                },
+                {
+                    "html": "Il bagno è semplice e funzionale, ma sullo stile non scende a compromessi (non dimenticare che\r\nstai soggiornando in una proprietà Crossing, dopotutto!). La tonalità calda del legno connota una\r\nsuperficie disegnata e realizzata per creare una texture piacevole agli occhi e al tatto.",
+                    "class": "sentence-wrapper bordered-bottom"
+                },
+                {
+                    "filename": "bagutta_06.jpg",
+                    "description": "Bagutta | MATRIMONIALE SUPERIOR"
+                }
+            ]
+        },
+        {
+            "layout": "default",
+            "tag": "section",
+            "class": [
+                "planimetry-section bg-white py-3"
+            ],
+            "items": [
+                {
+                    "layout": "default",
+                    "tag": "div",
+                    "column": "col-12",
+                    "cta": {
+                        "label": "Planimetria",
+                        "href": "/planimetrie/Bagutta-Superior-Room-Floor-Plan.jpg",
+                        "class": "text-center",
+                        "target": "_blank"
+                    }
+                }
+            ]
+        },
+        {
+            "layout": "furnitures",
+            "tag": "section",
+            "class": [
+                "furniture-section bg-white  py-2 py-sm-5"
+            ],
+            "title": "In questa stanza",
+            "items_class": "d-flex p-1 p-sm-2 p-xl-3 flex-sm-column align-items-center justify-content-sm-center",
+            "img_class": "pr-2  pr-sm-0 pb-sm-1",
+            "p_class": "text-sm-center mb-0",
+            "items": [
+                {
+                    "id": "1",
+                    "filename": "furniture3_05b.svg",
+                    "description": "Le Corbusier<br>Lampe de Marseille <br>(1949/52)"
+                },
+                {
+                    "id": "2",
+                    "filename": "furniture_n04_02.svg",
+                    "description": "Panca in ferro<br />su disegno"
+                },
+                {
+                    "id": "3",
+                    "filename": "furniture_n04_03.svg",
+                    "description": "Scrittoio in<br />piuma di mogano<br />(1800)"
+                },
+                {
+                    "id": "4",
+                    "filename": "furniture_n04_04.svg",
+                    "description": "Richard Sapper<br>Lampada da tavolo Tizio<br>(1972)"
+                },
+                {
+                    "id": "5",
+                    "filename": "furniture3_01b.svg",
+                    "description": "Charles e Ray Eames<br>Sedia Wire DKW<br>(1950)"
+                },
+                {
+                    "id": "6",
+                    "filename": "furniture_n04_01.svg",
+                    "description": "Comodini in<br>pietra di Comiso<br>su disegno"
+                }
+            ]
+        },
+        {
+            "layout": "art",
+            "class": [
+                "py-3"
+            ],
+            "tag": "section",
+            "title": {
+                "tag": "h2",
+                "class": "text-gray-5 mb-2",
+                "html": "<em>La semplicità è la massima raffinatezza</em> – Leonardo da Vinci"
+            },
+            "image": {
+                "filename": "bagutta_04.jpg",
+                "description": "La semplicità è la massima raffinatezza – Leonardo da Vinci",
+                "class": ""
+            }
+        },
+        {
+            "layout": "amenities",
+            "class": [
+                "amenities-section bg-white  py-2 py-sm-5"
+            ],
+            "tag": "section",
+            "title": "Dotazioni",
+            "items1": [
+                "Letto matrimoniale (170 cm)",
+                "Materasso e cuscini anallergici Simmons",
+                "Asse e ferro da stiro",
+                "TV LCD 50” con SKY canali sport e cinema",
+                "Telefono con linea esterna diretta",
+                "Cassaforte per computer portatile"
+            ],
+            "items2": [
+                "Accesso gratuito a internet Wi-Fi",
+                "Scrittoio",
+                "Riscaldamento e aria condizionata con regolazione autonoma",
+                "Linea cortesia Diptyque",
+                "Accappatoi e Ciabatte",
+                "Asciugacapelli"
+            ],
+            "body": {
+                "class": "text-gray-5 text-center",
+                "html": "<p>Vassoio cortesia in camera con bollitore, una selezione di tè, tisane e biscottini riforniti giornalmente e gratuitamente</p>\r\n<p>Accesso alla <em>kitchenette</em>, accessoriata con macchina Nespresso per caffé e cappuccino, frigorifero rifornito di bevande analcoliche, da cui servirsi liberamente, unitamente a snacks dolci di selezionati produttori artigianali. \r\n</p>"
+            }
+        },
+        {
+            "layout": "room-list",
+            "class": [
+                "room-list-section bg-white py-2"
+            ],
+            "tag": "section",
+            "title": "Vorresti qualcos'altro?",
+            "body": "Esplora un'altra camera"
+        }
+    ],
+    "title": "Our Rooms | Bagutta | Crossing Manzoni",
+    "meta": {
+        "image": "crossing_manzoni_bagutta.jpg",
+        "image_width": 1200,
+        "image_height": 627,
+        "description": "Uno spazio che incanta e rilassa, un’ode ai toni naturali che ti accoglie e ti farà sentire\r\nimmediatamente a tuo agio non appena varcherai la porta. Bianco, crema e sfumature neutre del\r\nlino, cotone, gesso e pietra si fondono insieme per creare una perfetta armonia cromatica. Le\r\nfinestre si affacciano sul cortile privato, lasciando entrare la luce naturale, elemento che completa\r\nquesta stanza quasi eterea.",
+        "og:title": "Our Rooms | Bagutta | Crossing Manzoni",
+        "og:image": "crossing_manzoni_bagutta.jpg",
+        "og:description": "Uno spazio che incanta e rilassa, un’ode ai toni naturali che ti accoglie e ti farà sentire\r\nimmediatamente a tuo agio non appena varcherai la porta. Bianco, crema e sfumature neutre del\r\nlino, cotone, gesso e pietra si fondono insieme per creare una perfetta armonia cromatica. Le\r\nfinestre si affacciano sul cortile privato, lasciando entrare la luce naturale, elemento che completa\r\nquesta stanza quasi eterea."
+    }
+}

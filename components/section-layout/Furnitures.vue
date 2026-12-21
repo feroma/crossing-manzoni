@@ -13,7 +13,7 @@
                  :class = "section.items_class"
                  :key="'item-'+count">
               <img
-                :alt="stripHtml(item.description)"
+                :alt="imgAlt(item, htmlToAlt(item.description))"
                 :title="stripHtml(item.description)"
                 :src="svgSource(item.filename)"
                 :class = "section.img_class"

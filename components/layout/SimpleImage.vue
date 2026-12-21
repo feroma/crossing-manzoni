@@ -3,7 +3,7 @@
     :class="item.link_class??''"
     :to="ctaHref(item.cta)">
     <img
-      :alt="clearDesc(description)"
+      :alt="imgAlt(item, clearDesc(description))"
       :class="item.class??''"
       :title="clearDesc(description)"
       :src="ImageBaseUrl+item.filename">

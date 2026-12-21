@@ -1,0 +1,770 @@
+{
+  "/press_logo/Conde_Nast_Traveler_logo.png": {
+    "it": "Logo Condé Nast Traveller",
+    "en": "Condé Nast Traveller logo"
+  },
+  "/press_logo/ELLE.png": {
+    "it": "Logo ELLE",
+    "en": "ELLE logo"
+  },
+  "/press_logo/T-L_MASTER_LOGO.png": {
+    "it": "Logo Travel + Leisure",
+    "en": "Travel + Leisure logo"
+  },
+  "/press_logo/TBAF_RVB.png": {
+    "it": "Logo Travel by Air France",
+    "en": "Travel by Air France logo"
+  },
+  "/press_logo/The_Guardian.png": {
+    "it": "Logo The Guardian",
+    "en": "The Guardian logo"
+  },
+  "/press_logo/The_Telegraph_logo.png": {
+    "it": "Logo The Telegraph",
+    "en": "The Telegraph logo"
+  },
+  "/press_logo/departureslogo.png": {
+    "it": "Logo Departures",
+    "en": "Departures logo"
+  },
+  "/press_logo/louisvuitton.png": {
+    "it": "Logo Louis Vuitton City Guide",
+    "en": "Louis Vuitton City Guide logo"
+  },
+  "/press_logo/national-geographic-traveler.png": {
+    "it": "Logo National Geographic Traveler",
+    "en": "National Geographic Traveler logo"
+  },
+  "/press_logo/sophisticatedliving.png": {
+    "it": "Logo Sophisticated Living",
+    "en": "Sophisticated Living logo"
+  },
+  "/press_logo/thenytimes_travel.png": {
+    "it": "Logo The New York Times Travel",
+    "en": "The New York Times Travel logo"
+  },
+  "/press_logo/ultratravel-Black_01.png": {
+    "it": "Logo The Telegraph Ultratravel",
+    "en": "The Telegraph Ultratravel logo"
+  },
+  "4b-Montenapoleone-Double-Twin-Deluxe--4_Crossing_Manzoni_0408.jpg": {
+    "it": "Camera Montenapoleone Double Twin Deluxe con portafinestra e pareti grigie, Crossing Manzoni Milano",
+    "en": "Montenapoleone Double Twin Deluxe room with French window and grey walls, Crossing Manzoni Milan"
+  },
+  "5b-Chat-&-Relax-Area-Crossing_Manzoni_64220.jpg": {
+    "it": "Chat & Relax Area con divano bianco e sedia pieghevole in legno, Crossing Manzoni Milano",
+    "en": "Chat & Relax Area with white sofa and wooden folding chair, Crossing Manzoni Milan"
+  },
+  "bagutta_01.jpg": {
+    "it": "Letto vicino alla finestra con tende in lino, camera Bagutta, Crossing Manzoni Milano",
+    "en": "Bed by the window with linen curtains, Bagutta room, Crossing Manzoni Milan"
+  },
+  "bagutta_02.jpg": {
+    "it": "Camera Bagutta con letto matrimoniale, scrittoio antico e stampe incorniciate, Crossing Manzoni Milano",
+    "en": "Bagutta room with double bed, antique writing desk and framed prints, Crossing Manzoni Milan"
+  },
+  "bagutta_03.jpg": {
+    "it": "Lampada Tizio e libri su scrittoio antico, camera Bagutta, Crossing Manzoni Milano",
+    "en": "Tizio lamp and books on an antique writing desk, Bagutta room, Crossing Manzoni Milan"
+  },
+  "bagutta_04.jpg": {
+    "it": "Opera materica circolare bianca su parete beige, camera Bagutta, Crossing Manzoni Milano",
+    "en": "White circular textured artwork on a beige wall, Bagutta room, Crossing Manzoni Milan"
+  },
+  "bagutta_05.jpg": {
+    "it": "Testiera in tessuto, applique bianca e comodino in pietra, camera Bagutta, Crossing Manzoni Milano",
+    "en": "Fabric headboard, white wall lamp and stone bedside table, Bagutta room, Crossing Manzoni Milan"
+  },
+  "bagutta_06.jpg": {
+    "it": "Lavabo in pietra scura con specchio e applique, bagno della camera Bagutta, Crossing Manzoni Milano",
+    "en": "Dark stone basin with mirror and wall lights, Bagutta room bathroom, Crossing Manzoni Milan"
+  },
+  "bagutta_07.jpg": {
+    "it": "Letto matrimoniale sotto un'opera circolare bianca, camera Bagutta, Crossing Manzoni Milano",
+    "en": "Double bed beneath a white circular artwork, Bagutta room, Crossing Manzoni Milan"
+  },
+  "bagutta_08.jpg": {
+    "it": "Scrittoio antico e sedia vicino alla finestra, camera Bagutta, Crossing Manzoni Milano",
+    "en": "Antique writing desk and chair by the window, Bagutta room, Crossing Manzoni Milan"
+  },
+  "benvenuti_al_cross_manzoni.jpg": {
+    "it": "Biglietto \"Benvenuti a Crossing Manzoni\" scritto a mano",
+    "en": "Handwritten \"Welcome to Crossing Manzoni\" card"
+  },
+  "benvenuti_al_cross_manzoni_ENG.jpg": {
+    "it": "Biglietto \"Welcome to Crossing Manzoni\" scritto a mano",
+    "en": "Handwritten \"Welcome to Crossing Manzoni\" card"
+  },
+  "borgospesso_00.jpg": {
+    "it": "Letto con testiera in velluto verde e piatti decorativi alla parete, camera Borgospesso, Crossing Manzoni Milano",
+    "en": "Bed with green velvet headboard and decorative plates on the wall, Borgospesso room, Crossing Manzoni Milan"
+  },
+  "borgospesso_01.jpg": {
+    "it": "Letto con testiera verde e vista sul bagno, camera Borgospesso, Crossing Manzoni Milano",
+    "en": "Bed with green headboard and view into the bathroom, Borgospesso room, Crossing Manzoni Milan"
+  },
+  "borgospesso_02.jpg": {
+    "it": "Bagno con doccia in vetro e lavabo in pietra chiara, camera Borgospesso, Crossing Manzoni Milano",
+    "en": "Bathroom with glass shower and pale stone basin, Borgospesso room, Crossing Manzoni Milan"
+  },
+  "borgospesso_03.jpg": {
+    "it": "Poltrona Acapulco, lampada Gräshoppa e armadio antico, camera Borgospesso, Crossing Manzoni Milano",
+    "en": "Acapulco chair, Gräshoppa floor lamp and antique wardrobe, Borgospesso room, Crossing Manzoni Milan"
+  },
+  "borgospesso_04.jpg": {
+    "it": "Camera Borgospesso luminosa con letto, armadio antico e due finestre, Crossing Manzoni Milano",
+    "en": "Bright Borgospesso room with bed, antique wardrobe and two windows, Crossing Manzoni Milan"
+  },
+  "borgospesso_05.jpg": {
+    "it": "Testa di Moro in ceramica bianca siciliana, camera Borgospesso, Crossing Manzoni Milano",
+    "en": "White Sicilian ceramic Moor's head vase, Borgospesso room, Crossing Manzoni Milan"
+  },
+  "borgospesso_06.jpg": {
+    "it": "Bollitore e tazze sul davanzale vicino alla finestra, camera Borgospesso, Crossing Manzoni Milano",
+    "en": "Kettle and cups on the window ledge, Borgospesso room, Crossing Manzoni Milan"
+  },
+  "borgospesso_07.jpg": {
+    "it": "Piatto antico con incisione di re Childerico, camera Borgospesso, Crossing Manzoni Milano",
+    "en": "Antique plate engraved with King Childeric, Borgospesso room, Crossing Manzoni Milan"
+  },
+  "chat_00.jpg": {
+    "it": "Chat & Relax Area con divano bianco, sedia pieghevole e finestra, Crossing Manzoni Milano",
+    "en": "Chat & Relax Area with white sofa, folding chair and window, Crossing Manzoni Milan"
+  },
+  "chat_01.jpg": {
+    "it": "Angolo colazione con dolci e tazze nascosto dietro un'anta, Chat & Relax Area, Crossing Manzoni Milano",
+    "en": "Breakfast corner with pastries and cups behind a cabinet door, Chat & Relax Area, Crossing Manzoni Milan"
+  },
+  "chat_02.jpg": {
+    "it": "Corridoio con parquet a spina di pesce e porta antica, Crossing Manzoni Milano",
+    "en": "Hallway with herringbone parquet and antique door, Crossing Manzoni Milan"
+  },
+  "chat_03.jpg": {
+    "it": "Ritratto materico a olio di una giovane, Chat & Relax Area, Crossing Manzoni Milano",
+    "en": "Textured oil portrait of a young woman, Chat & Relax Area, Crossing Manzoni Milan"
+  },
+  "chat_04.jpg": {
+    "it": "Mensole con bicchieri, tazze e dolci per la colazione, Chat & Relax Area, Crossing Manzoni Milano",
+    "en": "Shelves with glasses, cups and breakfast pastries, Chat & Relax Area, Crossing Manzoni Milan"
+  },
+  "chat_05.jpg": {
+    "it": "Divano bianco, pouf e sedia pieghevole in legno, Chat & Relax Area, Crossing Manzoni Milano",
+    "en": "White sofa, pouf and wooden folding chair, Chat & Relax Area, Crossing Manzoni Milan"
+  },
+  "chat_06.jpg": {
+    "it": "Sedia pieghevole in legno e tavolini bianchi, Chat & Relax Area, Crossing Manzoni Milano",
+    "en": "Wooden folding chair and white side tables, Chat & Relax Area, Crossing Manzoni Milan"
+  },
+  "chat_07.jpg": {
+    "it": "Applique a due bracci con paralumi bianchi, Chat & Relax Area, Crossing Manzoni Milano",
+    "en": "Two-arm wall lamp with white shades, Chat & Relax Area, Crossing Manzoni Milan"
+  },
+  "chat_08.jpg": {
+    "it": "Testa di cervo in rete metallica bianca sulla parete, Chat & Relax Area, Crossing Manzoni Milano",
+    "en": "White wire-mesh stag head on the wall, Chat & Relax Area, Crossing Manzoni Milan"
+  },
+  "chat_relax.jpg": {
+    "it": "Chat & Relax Area con divano bianco e sedia pieghevole, Crossing Manzoni Milano",
+    "en": "Chat & Relax Area with white sofa and folding chair, Crossing Manzoni Milan"
+  },
+  "collection/condotti_foto.jpg": {
+    "it": "Camera di Crossing Condotti, boutique hotel a Roma",
+    "en": "Room at Crossing Condotti, boutique hotel in Rome"
+  },
+  "collection/rock_foto.jpg": {
+    "it": "Salotto con vista sul mare, Crossing the Rock, villa in Sicilia",
+    "en": "Sea-view lounge at Crossing the Rock, villa in Sicily"
+  },
+  "collection/sea_foto.jpg": {
+    "it": "Barche a vela in una baia dall'acqua turchese, Crossing the Sea",
+    "en": "Sailing boats in a turquoise bay, Crossing the Sea"
+  },
+  "contacts.jpg": {
+    "it": "Donna con un mazzo di eucalipto davanti al viso, contatti Crossing Manzoni Milano",
+    "en": "Woman holding a bunch of eucalyptus in front of her face, contact Crossing Manzoni Milan"
+  },
+  "crossing_manzoni_bagutta.jpg": {
+    "it": "Camera Bagutta con letto matrimoniale e stampe incorniciate, Crossing Manzoni Milano",
+    "en": "Bagutta room with double bed and framed prints, Crossing Manzoni Milan"
+  },
+  "crossing_manzoni_borgospesso.jpg": {
+    "it": "Camera Borgospesso luminosa con letto e armadio antico, Crossing Manzoni Milano",
+    "en": "Bright Borgospesso room with bed and antique wardrobe, Crossing Manzoni Milan"
+  },
+  "crossing_manzoni_manzoni.jpg": {
+    "it": "Camera Manzoni con letto e finestre su via Manzoni, Crossing Manzoni Milano",
+    "en": "Manzoni room with bed and windows onto Via Manzoni, Crossing Manzoni Milan"
+  },
+  "crossing_manzoni_montenapoleone.jpg": {
+    "it": "Camera Montenapoleone con pareti grigie, panca nera e letto matrimoniale, Crossing Manzoni Milano",
+    "en": "Montenapoleone room with grey walls, black bench and double bed, Crossing Manzoni Milan"
+  },
+  "crossing_manzoni_relax_area.jpg": {
+    "it": "Chat & Relax Area con divano bianco e sedia pieghevole in legno, Crossing Manzoni Milano",
+    "en": "Chat & Relax Area with white sofa and wooden folding chair, Crossing Manzoni Milan"
+  },
+  "crossing_manzoni_spiga.jpg": {
+    "it": "Camera Spiga con pareti grigie, poltrona rossa e letto matrimoniale, Crossing Manzoni Milano",
+    "en": "Spiga room with grey walls, red armchair and double bed, Crossing Manzoni Milan"
+  },
+  "crossing_manzoni_venezia.jpg": {
+    "it": "Camera Venezia con letto, specchio tondo e stampe antiche, Crossing Manzoni Milano",
+    "en": "Venezia room with bed, round mirror and antique prints, Crossing Manzoni Milan"
+  },
+  "dicono-di-noi.jpg": {
+    "it": "Taccuino rosso \"Milan\" su un tavolino accanto a una poltrona, Crossing Manzoni Milano",
+    "en": "Red \"Milan\" notebook on a side table next to an armchair, Crossing Manzoni Milan"
+  },
+  "double_superior.jpg": {
+    "it": "Camera Double Superior luminosa con letto e armadio antico, Crossing Manzoni Milano",
+    "en": "Bright Double Superior room with bed and antique wardrobe, Crossing Manzoni Milan"
+  },
+  "double_twin_deluxe.jpg": {
+    "it": "Camera Double Twin Deluxe con pareti grigie e panca nera, Crossing Manzoni Milano",
+    "en": "Double Twin Deluxe room with grey walls and black bench, Crossing Manzoni Milan"
+  },
+  "dove-siamo.jpg": {
+    "it": "Via del centro di Milano vista dall'alto con palazzi storici",
+    "en": "A street in central Milan seen from above, lined with historic buildings"
+  },
+  "facilities.jpg": {
+    "it": "Due caffè e biscotti su un tavolino in marmo nero, Crossing Manzoni Milano",
+    "en": "Two coffees and biscuits on a black marble table, Crossing Manzoni Milan"
+  },
+  "gallery/c1/gallery_c1_01.jpg": {
+    "it": "Via del centro di Milano vista dalla finestra, Crossing Manzoni",
+    "en": "A street in central Milan seen from the window, Crossing Manzoni"
+  },
+  "gallery/c1/gallery_c1_02.jpg": {
+    "it": "Cuscino a sfera e libro aperto sulla panca, Crossing Manzoni Milano",
+    "en": "Ball cushion and open book on the bench, Crossing Manzoni Milan"
+  },
+  "gallery/c1/gallery_c1_03.jpg": {
+    "it": "Uccellino Eames in legno nero su mobile scanalato, Crossing Manzoni Milano",
+    "en": "Black Eames House Bird on a fluted cabinet, Crossing Manzoni Milan"
+  },
+  "gallery/c1/gallery_c1_04.jpg": {
+    "it": "Lavabo in pietra grigia con specchio ovale, Crossing Manzoni Milano",
+    "en": "Grey stone basin with oval mirror, Crossing Manzoni Milan"
+  },
+  "gallery/c1/gallery_c1_05.jpg": {
+    "it": "Sedia in filo metallico e scrittoio con eucalipto, Crossing Manzoni Milano",
+    "en": "Wire chair and writing shelf with eucalyptus, Crossing Manzoni Milan"
+  },
+  "gallery/c1/gallery_c1_06.jpg": {
+    "it": "Scrivania in metallo con bollitore e tazza, Crossing Manzoni Milano",
+    "en": "Metal desk with kettle and cup, Crossing Manzoni Milan"
+  },
+  "gallery/c1/gallery_c1_07.jpg": {
+    "it": "Porta d'epoca bianca con decori geometrici, Crossing Manzoni Milano",
+    "en": "White period door with geometric mouldings, Crossing Manzoni Milan"
+  },
+  "gallery/c1/gallery_c1_08.jpg": {
+    "it": "Dormeuse in velluto rosso e tavolino nero vicino alla finestra, Crossing Manzoni Milano",
+    "en": "Red velvet daybed and black side table by the window, Crossing Manzoni Milan"
+  },
+  "gallery/c1/gallery_c1_09.jpg": {
+    "it": "Natura morta di fiori su parete in tessuto e lampada arancione, Crossing Manzoni Milano",
+    "en": "Floral still life on a fabric wall with an orange lamp, Crossing Manzoni Milan"
+  },
+  "gallery/c1/gallery_c1_10.jpg": {
+    "it": "Bagno con doccia in vetro e lavabo in pietra chiara, Crossing Manzoni Milano",
+    "en": "Bathroom with glass shower and pale stone basin, Crossing Manzoni Milan"
+  },
+  "gallery/c1/gallery_c1_11.jpg": {
+    "it": "Camera luminosa con letto, armadio antico e due finestre, Crossing Manzoni Milano",
+    "en": "Bright bedroom with bed, antique wardrobe and two windows, Crossing Manzoni Milan"
+  },
+  "gallery/c1/gallery_c1_12.jpg": {
+    "it": "Letto con testiera in velluto verde e piatti decorativi, Crossing Manzoni Milano",
+    "en": "Bed with green velvet headboard and decorative plates, Crossing Manzoni Milan"
+  },
+  "gallery/c1/gallery_c1_13.jpg": {
+    "it": "Testa di Moro in ceramica bianca siciliana, Crossing Manzoni Milano",
+    "en": "White Sicilian ceramic Moor's head vase, Crossing Manzoni Milan"
+  },
+  "gallery/c1/gallery_c1_14.jpg": {
+    "it": "Bagno con lavabo in pietra chiara e lampade a sospensione, Crossing Manzoni Milano",
+    "en": "Bathroom with pale stone basin and pendant lights, Crossing Manzoni Milan"
+  },
+  "gallery/c1/gallery_c1_15.jpg": {
+    "it": "Chat & Relax Area con divano bianco e sedia pieghevole, Crossing Manzoni Milano",
+    "en": "Chat & Relax Area with white sofa and folding chair, Crossing Manzoni Milan"
+  },
+  "gallery/c1/gallery_c1_16.jpg": {
+    "it": "Divano bianco e sedia pieghevole in legno vicino alla finestra, Crossing Manzoni Milano",
+    "en": "White sofa and wooden folding chair by the window, Crossing Manzoni Milan"
+  },
+  "gallery/c1/gallery_c1_17.jpg": {
+    "it": "Mensole con bicchieri, tazze e dolci per la colazione, Crossing Manzoni Milano",
+    "en": "Shelves with glasses, cups and breakfast pastries, Crossing Manzoni Milan"
+  },
+  "gallery/c1/gallery_c1_18.jpg": {
+    "it": "Ritratto materico a olio di una giovane, Crossing Manzoni Milano",
+    "en": "Textured oil portrait of a young woman, Crossing Manzoni Milan"
+  },
+  "gallery/c1/gallery_c1_19.jpg": {
+    "it": "Infilata di porte con parquet a spina di pesce, Crossing Manzoni Milano",
+    "en": "Enfilade of doorways with herringbone parquet, Crossing Manzoni Milan"
+  },
+  "gallery/c1/gallery_c1_20.jpg": {
+    "it": "Via del centro storico con palazzi colorati, Milano",
+    "en": "A historic-centre street lined with colourful buildings, Milan"
+  },
+  "gallery/c1/gallery_c1_21.jpg": {
+    "it": "Taccuino rosso \"Milan\" su un tavolino accanto a una poltrona, Crossing Manzoni Milano",
+    "en": "Red \"Milan\" notebook on a side table next to an armchair, Crossing Manzoni Milan"
+  },
+  "gallery/c1/gallery_c1b_01.jpg": {
+    "it": "Camera Bagutta con letto matrimoniale e opera circolare bianca, Crossing Manzoni Milano",
+    "en": "Bagutta room with double bed and white circular artwork, Crossing Manzoni Milan"
+  },
+  "gallery/c1/gallery_c1b_02.jpg": {
+    "it": "Testiera in tessuto e applique bianca, camera Bagutta, Crossing Manzoni Milano",
+    "en": "Fabric headboard and white wall lamp, Bagutta room, Crossing Manzoni Milan"
+  },
+  "gallery/c1/gallery_c1b_03.jpg": {
+    "it": "Libri su Milano su un mobile antico in legno, Crossing Manzoni Milano",
+    "en": "Books about Milan on an antique wooden cabinet, Crossing Manzoni Milan"
+  },
+  "gallery/c1/gallery_c1b_04.jpg": {
+    "it": "Rubinetteria in acciaio della doccia su parete nera, Crossing Manzoni Milano",
+    "en": "Steel shower fittings on a black wall, Crossing Manzoni Milan"
+  },
+  "gallery/c1/gallery_c1b_05.jpg": {
+    "it": "Letto con testiera in velluto e lampada da comodino in ceramica, camera Venezia, Crossing Manzoni Milano",
+    "en": "Bed with velvet headboard and ceramic bedside lamp, Venezia room, Crossing Manzoni Milan"
+  },
+  "gallery/c1/gallery_c1b_06.jpg": {
+    "it": "Cuscini bianchi e applique dorate, camera Venezia, Crossing Manzoni Milano",
+    "en": "White pillows and gold wall lights, Venezia room, Crossing Manzoni Milan"
+  },
+  "gallery/c1/gallery_c1b_07.jpg": {
+    "it": "Applique in ottone a forma di disco, camera Venezia, Crossing Manzoni Milano",
+    "en": "Brass disc wall lights, Venezia room, Crossing Manzoni Milan"
+  },
+  "gallery/c1/gallery_c1b_08.jpg": {
+    "it": "Due stampe antiche colorate di cavalieri con stendardi, camera Venezia, Crossing Manzoni Milano",
+    "en": "Two antique coloured prints of knights with banners, Venezia room, Crossing Manzoni Milan"
+  },
+  "gallery/c2/gallery_c2_01.jpg": {
+    "it": "Camera Montenapoleone con pareti grigie, panca nera e letto matrimoniale, Crossing Manzoni Milano",
+    "en": "Montenapoleone room with grey walls, black bench and double bed, Crossing Manzoni Milan"
+  },
+  "gallery/c2/gallery_c2_02.jpg": {
+    "it": "Letto con cuscini bianchi e portafinestra, camera Montenapoleone, Crossing Manzoni Milano",
+    "en": "Bed with white pillows and French window, Montenapoleone room, Crossing Manzoni Milan"
+  },
+  "gallery/c2/gallery_c2_03.jpg": {
+    "it": "Testiera in tessuto geometrico e stampe incorniciate su parete grigia, Crossing Manzoni Milano",
+    "en": "Geometric fabric headboard and framed prints on a grey wall, Crossing Manzoni Milan"
+  },
+  "gallery/c2/gallery_c2_04.jpg": {
+    "it": "Camera Manzoni con letto, ritratto antico e balcone, Crossing Manzoni Milano",
+    "en": "Manzoni room with bed, antique portrait and balcony, Crossing Manzoni Milan"
+  },
+  "gallery/c2/gallery_c2_05.jpg": {
+    "it": "Letto vicino alla portafinestra con balcone, camera Manzoni, Crossing Manzoni Milano",
+    "en": "Bed by the French window and balcony, Manzoni room, Crossing Manzoni Milan"
+  },
+  "gallery/c2/gallery_c2_06.jpg": {
+    "it": "Testiera in tessuto e applique nera, camera Manzoni, Crossing Manzoni Milano",
+    "en": "Fabric headboard and black wall lamp, Manzoni room, Crossing Manzoni Milan"
+  },
+  "gallery/c2/gallery_c2_07.jpg": {
+    "it": "Libro illustrato e piante su un tavolino nero, Crossing Manzoni Milano",
+    "en": "Illustrated book and plants on a black side table, Crossing Manzoni Milan"
+  },
+  "gallery/c2/gallery_c2_08.jpg": {
+    "it": "Bagno con lavabo scuro e specchio tondo, Crossing Manzoni Milano",
+    "en": "Bathroom with dark basin and round mirror, Crossing Manzoni Milan"
+  },
+  "gallery/c2/gallery_c2_09.jpg": {
+    "it": "Camera Spiga con pareti grigie, dormeuse rossa e letto, Crossing Manzoni Milano",
+    "en": "Spiga room with grey walls, red daybed and bed, Crossing Manzoni Milan"
+  },
+  "gallery/c2/gallery_c2_10.jpg": {
+    "it": "Letto davanti a una nicchia con natura morta di fiori, camera Spiga, Crossing Manzoni Milano",
+    "en": "Bed facing a niche with a floral still life, Spiga room, Crossing Manzoni Milan"
+  },
+  "gallery/c2/gallery_c2_11.jpg": {
+    "it": "Letto e porta aperta sul bagno, camera Spiga, Crossing Manzoni Milano",
+    "en": "Bed and door open onto the bathroom, Spiga room, Crossing Manzoni Milan"
+  },
+  "gallery/c2/gallery_c2_12.jpg": {
+    "it": "Nicchia in pietra chiara con piante e lampada a sospensione, Crossing Manzoni Milano",
+    "en": "Pale stone niche with plants and pendant lamp, Crossing Manzoni Milan"
+  },
+  "gallery/c2/gallery_c2_13.jpg": {
+    "it": "Poltrona Acapulco e lampada Gräshoppa vicino alla finestra, camera Borgospesso, Crossing Manzoni Milano",
+    "en": "Acapulco chair and Gräshoppa floor lamp by the window, Borgospesso room, Crossing Manzoni Milan"
+  },
+  "gallery/c2/gallery_c2_14.jpg": {
+    "it": "Camera Borgospesso con letto e testiera in velluto verde, Crossing Manzoni Milano",
+    "en": "Borgospesso room with bed and green velvet headboard, Crossing Manzoni Milan"
+  },
+  "gallery/c2/gallery_c2_15.jpg": {
+    "it": "Piatti antichi decorativi sopra la testiera verde, camera Borgospesso, Crossing Manzoni Milano",
+    "en": "Antique decorative plates above the green headboard, Borgospesso room, Crossing Manzoni Milan"
+  },
+  "gallery/c2/gallery_c2_16.jpg": {
+    "it": "Doccia con rubinetteria in acciaio e pareti in resina chiara, Crossing Manzoni Milano",
+    "en": "Shower with steel fittings and pale resin walls, Crossing Manzoni Milan"
+  },
+  "gallery/c2/gallery_c2_17.jpg": {
+    "it": "Sedia pieghevole in legno e tavolini, Chat & Relax Area, Crossing Manzoni Milano",
+    "en": "Wooden folding chair and side tables, Chat & Relax Area, Crossing Manzoni Milan"
+  },
+  "gallery/c2/gallery_c2_18.jpg": {
+    "it": "Angolo colazione con dolci dietro un'anta, Crossing Manzoni Milano",
+    "en": "Breakfast corner with pastries behind a cabinet door, Crossing Manzoni Milan"
+  },
+  "gallery/c2/gallery_c2_19.jpg": {
+    "it": "Applique a due bracci con paralumi bianchi, Crossing Manzoni Milano",
+    "en": "Two-arm wall lamp with white shades, Crossing Manzoni Milan"
+  },
+  "gallery/c2/gallery_c2_20.jpg": {
+    "it": "Ritratto antico di dama con cornice dorata su parete grigia, Crossing Manzoni Milano",
+    "en": "Antique portrait of a lady in a gilded frame on a grey wall, Crossing Manzoni Milan"
+  },
+  "gallery/c2/gallery_c2_21.jpg": {
+    "it": "Particolare di cornice e stucchi d'epoca, Crossing Manzoni Milano",
+    "en": "Detail of period cornice and mouldings, Crossing Manzoni Milan"
+  },
+  "gallery/c2/gallery_c2b_01.jpg": {
+    "it": "Camera Bagutta con letto matrimoniale e opera circolare bianca, Crossing Manzoni Milano",
+    "en": "Bagutta room with double bed and white circular artwork, Crossing Manzoni Milan"
+  },
+  "gallery/c2/gallery_c2b_02.jpg": {
+    "it": "Opera materica circolare bianca su parete beige, Crossing Manzoni Milano",
+    "en": "White circular textured artwork on a beige wall, Crossing Manzoni Milan"
+  },
+  "gallery/c2/gallery_c2b_03.jpg": {
+    "it": "Lavabo in pietra scura con specchio, camera Bagutta, Crossing Manzoni Milano",
+    "en": "Dark stone basin with mirror, Bagutta room, Crossing Manzoni Milan"
+  },
+  "gallery/c2/gallery_c2b_04.jpg": {
+    "it": "Camera Venezia con letto, stampe antiche e porta sul bagno, Crossing Manzoni Milano",
+    "en": "Venezia room with bed, antique prints and door to the bathroom, Crossing Manzoni Milan"
+  },
+  "gallery/c2/gallery_c2b_05.jpg": {
+    "it": "Poltrona rossa e tavolino accanto alla libreria, camera Venezia, Crossing Manzoni Milano",
+    "en": "Red armchair and side table beside the bookcase, Venezia room, Crossing Manzoni Milan"
+  },
+  "gallery/c2/gallery_c2b_06.jpg": {
+    "it": "Appendiabiti da parete in ottone di Mathieu Matégot, Crossing Manzoni Milano",
+    "en": "Brass wall coat rack by Mathieu Matégot, Crossing Manzoni Milan"
+  },
+  "gallery/c2/gallery_c2b_07.jpg": {
+    "it": "Bagno con lavabo in pietra grigia e doccia, Crossing Manzoni Milano",
+    "en": "Bathroom with grey stone basin and shower, Crossing Manzoni Milan"
+  },
+  "gallery/c3/gallery_c3_01.jpg": {
+    "it": "Panca imbottita grigia con cuscini a rullo e a sfera, Crossing Manzoni Milano",
+    "en": "Grey upholstered bench with bolster and ball cushions, Crossing Manzoni Milan"
+  },
+  "gallery/c3/gallery_c3_02.jpg": {
+    "it": "Camera Montenapoleone con mobile in legno e uccellino Eames, Crossing Manzoni Milano",
+    "en": "Montenapoleone room with wooden cabinet and Eames House Bird, Crossing Manzoni Milan"
+  },
+  "gallery/c3/gallery_c3_03.jpg": {
+    "it": "Testiera in tessuto geometrico e comodino nero, camera Montenapoleone, Crossing Manzoni Milano",
+    "en": "Geometric fabric headboard and black bedside table, Montenapoleone room, Crossing Manzoni Milan"
+  },
+  "gallery/c3/gallery_c3_04.jpg": {
+    "it": "Opera Mater terra di Alessio Barchitta: due teste in terracotta, Crossing Manzoni Milano",
+    "en": "Mater terra by Alessio Barchitta: two terracotta heads, Crossing Manzoni Milan"
+  },
+  "gallery/c3/gallery_c3_05.jpg": {
+    "it": "Letto matrimoniale sotto un ritratto antico, camera Manzoni, Crossing Manzoni Milano",
+    "en": "Double bed beneath an antique portrait, Manzoni room, Crossing Manzoni Milan"
+  },
+  "gallery/c3/gallery_c3_06.jpg": {
+    "it": "Nicchia con scrittoio, sedia in filo metallico e piante, Crossing Manzoni Milano",
+    "en": "Niche with writing shelf, wire chair and plants, Crossing Manzoni Milan"
+  },
+  "gallery/c3/gallery_c3_07.jpg": {
+    "it": "Ritratto antico a olio di gentiluomo con cornice ovale, camera Manzoni, Crossing Manzoni Milano",
+    "en": "Antique oil portrait of a gentleman in an oval frame, Manzoni room, Crossing Manzoni Milan"
+  },
+  "gallery/c3/gallery_c3_08.jpg": {
+    "it": "Doccia in pietra scura con porta in vetro, Crossing Manzoni Milano",
+    "en": "Dark stone shower with glass door, Crossing Manzoni Milan"
+  },
+  "gallery/c3/gallery_c3_09.jpg": {
+    "it": "Cortile interno con facciate gialle e terrazzi fioriti, Milano",
+    "en": "Inner courtyard with yellow façades and planted terraces, Milan"
+  },
+  "gallery/c3/gallery_c3_10.jpg": {
+    "it": "Nicchia con due nature morte di fiori e angolo caffè, camera Spiga, Crossing Manzoni Milano",
+    "en": "Niche with two floral still lifes and coffee corner, Spiga room, Crossing Manzoni Milan"
+  },
+  "gallery/c3/gallery_c3_11.jpg": {
+    "it": "Lampada da tavolo bianca e scatolina Fornasetti sul comodino, Crossing Manzoni Milano",
+    "en": "White table lamp and Fornasetti box on the bedside table, Crossing Manzoni Milan"
+  },
+  "gallery/c3/gallery_c3_12.jpg": {
+    "it": "Lavabo in pietra chiara con rubinetti in acciaio, Crossing Manzoni Milano",
+    "en": "Pale stone basin with steel taps, Crossing Manzoni Milan"
+  },
+  "gallery/c3/gallery_c3_13.jpg": {
+    "it": "Bollitore e tazze sul davanzale, Crossing Manzoni Milano",
+    "en": "Kettle and cups on the window ledge, Crossing Manzoni Milan"
+  },
+  "gallery/c3/gallery_c3_14.jpg": {
+    "it": "Particolare di parete in intonaco materico bianco, Crossing Manzoni Milano",
+    "en": "Detail of a white textured plaster wall, Crossing Manzoni Milan"
+  },
+  "gallery/c3/gallery_c3_15.jpg": {
+    "it": "Lampade a sospensione in vetro con dettagli in ottone, Crossing Manzoni Milano",
+    "en": "Glass pendant lights with brass details, Crossing Manzoni Milan"
+  },
+  "gallery/c3/gallery_c3_16.jpg": {
+    "it": "Lampada da tavolo e rivista su tavolini bianchi, Chat & Relax Area, Crossing Manzoni Milano",
+    "en": "Table lamp and magazine on white side tables, Chat & Relax Area, Crossing Manzoni Milan"
+  },
+  "gallery/c3/gallery_c3_17.jpg": {
+    "it": "Testa di cervo in rete metallica bianca sulla parete, Crossing Manzoni Milano",
+    "en": "White wire-mesh stag head on the wall, Crossing Manzoni Milan"
+  },
+  "gallery/c3/gallery_c3_18.jpg": {
+    "it": "Vaso in ceramica rossa con anse ondulate, Crossing Manzoni Milano",
+    "en": "Red ceramic vase with wavy handles, Crossing Manzoni Milan"
+  },
+  "gallery/c3/gallery_c3_19.jpg": {
+    "it": "Donna con un mazzo di eucalipto davanti al viso, Crossing Manzoni Milano",
+    "en": "Woman holding a bunch of eucalyptus in front of her face, Crossing Manzoni Milan"
+  },
+  "gallery/c3/gallery_c3b_01.jpg": {
+    "it": "Camera Bagutta con letto matrimoniale e stampe incorniciate, Crossing Manzoni Milano",
+    "en": "Bagutta room with double bed and framed prints, Crossing Manzoni Milan"
+  },
+  "gallery/c3/gallery_c3b_02.jpg": {
+    "it": "Scrittoio antico e sedia vicino alla finestra, camera Bagutta, Crossing Manzoni Milano",
+    "en": "Antique writing desk and chair by the window, Bagutta room, Crossing Manzoni Milan"
+  },
+  "gallery/c3/gallery_c3b_03.jpg": {
+    "it": "Cortile interno con facciate gialle e persiane azzurre, Milano",
+    "en": "Inner courtyard with yellow façades and blue shutters, Milan"
+  },
+  "gallery/c3/gallery_c3b_04.jpg": {
+    "it": "Camera Venezia con letto, specchio tondo e poltrona rossa, Crossing Manzoni Milano",
+    "en": "Venezia room with bed, round mirror and red armchair, Crossing Manzoni Milan"
+  },
+  "gallery/c3/gallery_c3b_05.jpg": {
+    "it": "Specchio tondo con cinghia in pelle e tende in lino, camera Venezia, Crossing Manzoni Milano",
+    "en": "Round leather-strap mirror and linen curtains, Venezia room, Crossing Manzoni Milan"
+  },
+  "gallery/c3/gallery_c3b_06.jpg": {
+    "it": "Letto matrimoniale tra due porte con stampe antiche, camera Venezia, Crossing Manzoni Milano",
+    "en": "Double bed between two doors with antique prints, Venezia room, Crossing Manzoni Milan"
+  },
+  "gallery/c3/gallery_c3b_07.jpg": {
+    "it": "Dettaglio degli interni di Crossing Manzoni Milano",
+    "en": "Interior detail at Crossing Manzoni Milan"
+  },
+  "gallery/c3/gallery_c3b_08.jpg": {
+    "it": "Scatole decorative colorate sul davanzale, Crossing Manzoni Milano",
+    "en": "Colourful decorative boxes on the window ledge, Crossing Manzoni Milan"
+  },
+  "home_01.jpg": {
+    "it": "Camera con letto e portafinestra, Crossing Manzoni Milano",
+    "en": "Bedroom with bed and French window, Crossing Manzoni Milan"
+  },
+  "home_02.jpg": {
+    "it": "Ragazza al sole in una strada di Milano",
+    "en": "Young woman in the sunshine on a Milan street"
+  },
+  "home_03.jpg": {
+    "it": "Panca imbottita grigia con cuscini a rullo e a sfera, Crossing Manzoni Milano",
+    "en": "Grey upholstered bench with bolster and ball cushions, Crossing Manzoni Milan"
+  },
+  "home_04.jpg": {
+    "it": "Opera Mater terra di Alessio Barchitta: due teste in terracotta, Crossing Manzoni Milano",
+    "en": "Mater terra by Alessio Barchitta: two terracotta heads, Crossing Manzoni Milan"
+  },
+  "home_05.jpg": {
+    "it": "Divano bianco e pouf vicino alla finestra, Chat & Relax Area, Crossing Manzoni Milano",
+    "en": "White sofa and pouf by the window, Chat & Relax Area, Crossing Manzoni Milan"
+  },
+  "manzoni_00.jpg": {
+    "it": "Letto vicino alla portafinestra con balcone, camera Manzoni, Crossing Manzoni Milano",
+    "en": "Bed by the French window and balcony, Manzoni room, Crossing Manzoni Milan"
+  },
+  "manzoni_01.jpg": {
+    "it": "Scrivania in metallo con bollitore e tazza, camera Manzoni, Crossing Manzoni Milano",
+    "en": "Metal desk with kettle and cup, Manzoni room, Crossing Manzoni Milan"
+  },
+  "manzoni_02.jpg": {
+    "it": "Camera Manzoni con letto, ritratto antico e sedia in filo metallico, Crossing Manzoni Milano",
+    "en": "Manzoni room with bed, antique portrait and wire chair, Crossing Manzoni Milan"
+  },
+  "manzoni_03.jpg": {
+    "it": "Libro illustrato su Milano su un tavolino nero, camera Manzoni, Crossing Manzoni Milano",
+    "en": "Illustrated book about Milan on a black side table, Manzoni room, Crossing Manzoni Milan"
+  },
+  "manzoni_04.jpg": {
+    "it": "Nicchia con scrittoio e sedia in filo metallico, camera Manzoni, Crossing Manzoni Milano",
+    "en": "Niche with writing shelf and wire chair, Manzoni room, Crossing Manzoni Milan"
+  },
+  "manzoni_05.jpg": {
+    "it": "Testiera in tessuto, applique nera e comodino, camera Manzoni, Crossing Manzoni Milano",
+    "en": "Fabric headboard, black wall lamp and bedside table, Manzoni room, Crossing Manzoni Milan"
+  },
+  "manzoni_06.jpg": {
+    "it": "Bagno con lavabo scuro e specchio tondo, camera Manzoni, Crossing Manzoni Milano",
+    "en": "Bathroom with dark basin and round mirror, Manzoni room, Crossing Manzoni Milan"
+  },
+  "manzoni_07.jpg": {
+    "it": "Doccia in pietra scura con porta in vetro, camera Manzoni, Crossing Manzoni Milano",
+    "en": "Dark stone shower with glass door, Manzoni room, Crossing Manzoni Milan"
+  },
+  "manzoni_08.jpg": {
+    "it": "Particolare di ritratto antico di gentiluomo con gorgiera, camera Manzoni, Crossing Manzoni Milano",
+    "en": "Detail of an antique portrait of a gentleman with a ruff, Manzoni room, Crossing Manzoni Milan"
+  },
+  "milano.jpg": {
+    "it": "Mappa illustrata del centro di Milano con la posizione di Crossing Manzoni",
+    "en": "Illustrated map of central Milan showing the location of Crossing Manzoni"
+  },
+  "milano_galleria_COL.jpg": {
+    "it": "Cupola in vetro della Galleria Vittorio Emanuele II, Milano",
+    "en": "Glass dome of the Galleria Vittorio Emanuele II, Milan"
+  },
+  "montenapoleone.jpg": {
+    "it": "Vista su una via del centro di Milano dalla camera Manzoni Double Superior",
+    "en": "View over a street in central Milan from the Manzoni Double Superior room"
+  },
+  "montenapoleone_01.jpg": {
+    "it": "Panca imbottita grigia ai piedi del letto, camera Montenapoleone, Crossing Manzoni Milano",
+    "en": "Grey upholstered bench at the foot of the bed, Montenapoleone room, Crossing Manzoni Milan"
+  },
+  "montenapoleone_02.jpg": {
+    "it": "Uccellino Eames in legno nero su mobile scanalato, camera Montenapoleone, Crossing Manzoni Milano",
+    "en": "Black Eames House Bird on a fluted cabinet, Montenapoleone room, Crossing Manzoni Milan"
+  },
+  "montenapoleone_03.jpg": {
+    "it": "Camera Montenapoleone con pareti grigie, panca nera e letto matrimoniale, Crossing Manzoni Milano",
+    "en": "Montenapoleone room with grey walls, black bench and double bed, Crossing Manzoni Milan"
+  },
+  "montenapoleone_04.jpg": {
+    "it": "Opera Mater terra di Alessio Barchitta: due teste in terracotta, camera Montenapoleone, Crossing Manzoni Milano",
+    "en": "Mater terra by Alessio Barchitta: two terracotta heads, Montenapoleone room, Crossing Manzoni Milan"
+  },
+  "montenapoleone_05.jpg": {
+    "it": "Cuscino a sfera e libro aperto sulla panca, camera Montenapoleone, Crossing Manzoni Milano",
+    "en": "Ball cushion and open book on the bench, Montenapoleone room, Crossing Manzoni Milan"
+  },
+  "montenapoleone_06.jpg": {
+    "it": "Mobile in legno con uccellino Eames vicino alla finestra, camera Montenapoleone, Crossing Manzoni Milano",
+    "en": "Wooden cabinet with Eames House Bird by the window, Montenapoleone room, Crossing Manzoni Milan"
+  },
+  "montenapoleone_07.jpg": {
+    "it": "Testiera in tessuto geometrico e comodino nero, camera Montenapoleone, Crossing Manzoni Milano",
+    "en": "Geometric fabric headboard and black bedside table, Montenapoleone room, Crossing Manzoni Milan"
+  },
+  "montenapoleone_08.jpg": {
+    "it": "Lavabo in pietra grigia con specchio ovale, camera Montenapoleone, Crossing Manzoni Milano",
+    "en": "Grey stone basin with oval mirror, Montenapoleone room, Crossing Manzoni Milan"
+  },
+  "servizi.jpg": {
+    "it": "Cuscini in lino bianco sul letto, Crossing Manzoni Milano",
+    "en": "White linen pillows on the bed, Crossing Manzoni Milan"
+  },
+  "spiga_00.jpg": {
+    "it": "Letto davanti a una nicchia con natura morta di fiori, camera Spiga, Crossing Manzoni Milano",
+    "en": "Bed facing a niche with a floral still life, Spiga room, Crossing Manzoni Milan"
+  },
+  "spiga_02.jpg": {
+    "it": "Nicchia con due nature morte di fiori e angolo caffè, camera Spiga, Crossing Manzoni Milano",
+    "en": "Niche with two floral still lifes and coffee corner, Spiga room, Crossing Manzoni Milan"
+  },
+  "spiga_03.jpg": {
+    "it": "Lampada da tavolo bianca sul comodino nero, camera Spiga, Crossing Manzoni Milano",
+    "en": "White table lamp on the black bedside table, Spiga room, Crossing Manzoni Milan"
+  },
+  "spiga_04.jpg": {
+    "it": "Letto e porta aperta sul bagno, camera Spiga, Crossing Manzoni Milano",
+    "en": "Bed and door open onto the bathroom, Spiga room, Crossing Manzoni Milan"
+  },
+  "spiga_05.jpg": {
+    "it": "Bagno con doccia in vetro e lavabo in pietra chiara, camera Spiga, Crossing Manzoni Milano",
+    "en": "Bathroom with glass shower and pale stone basin, Spiga room, Crossing Manzoni Milan"
+  },
+  "spiga_06.jpg": {
+    "it": "Dormeuse in velluto rosso e tavolino nero vicino alla finestra, camera Spiga, Crossing Manzoni Milano",
+    "en": "Red velvet daybed and black side table by the window, Spiga room, Crossing Manzoni Milan"
+  },
+  "spiga_07.jpg": {
+    "it": "Camera Spiga con pareti grigie, dormeuse rossa e letto matrimoniale, Crossing Manzoni Milano",
+    "en": "Spiga room with grey walls, red daybed and double bed, Crossing Manzoni Milan"
+  },
+  "spiga_08.jpg": {
+    "it": "Due nature morte antiche di fiori, camera Spiga, Crossing Manzoni Milano",
+    "en": "Two antique floral still lifes, Spiga room, Crossing Manzoni Milan"
+  },
+  "thumb_bagutta.jpg": {
+    "it": "Camera Bagutta, Crossing Manzoni Milano",
+    "en": "Bagutta room, Crossing Manzoni Milan"
+  },
+  "thumb_borgospesso.jpg": {
+    "it": "Camera Borgospesso, Crossing Manzoni Milano",
+    "en": "Borgospesso room, Crossing Manzoni Milan"
+  },
+  "thumb_manzoni.jpg": {
+    "it": "Camera Manzoni, Crossing Manzoni Milano",
+    "en": "Manzoni room, Crossing Manzoni Milan"
+  },
+  "thumb_montenapoleone.jpg": {
+    "it": "Camera Montenapoleone, Crossing Manzoni Milano",
+    "en": "Montenapoleone room, Crossing Manzoni Milan"
+  },
+  "thumb_relax.jpg": {
+    "it": "Chat & Relax Area, Crossing Manzoni Milano",
+    "en": "Chat & Relax Area, Crossing Manzoni Milan"
+  },
+  "thumb_spiga.jpg": {
+    "it": "Camera Spiga, Crossing Manzoni Milano",
+    "en": "Spiga room, Crossing Manzoni Milan"
+  },
+  "thumb_venezia.jpg": {
+    "it": "Camera Venezia, Crossing Manzoni Milano",
+    "en": "Venezia room, Crossing Manzoni Milan"
+  },
+  "venezia_01.jpg": {
+    "it": "Specchio tondo con cinghia in pelle e tende in lino, camera Venezia, Crossing Manzoni Milano",
+    "en": "Round leather-strap mirror and linen curtains, Venezia room, Crossing Manzoni Milan"
+  },
+  "venezia_02.jpg": {
+    "it": "Camera Venezia con letto, specchio tondo e poltrona rossa, Crossing Manzoni Milano",
+    "en": "Venezia room with bed, round mirror and red armchair, Crossing Manzoni Milan"
+  },
+  "venezia_03.jpg": {
+    "it": "Libreria con bollitore, vasi in ceramica e lampada, camera Venezia, Crossing Manzoni Milano",
+    "en": "Bookcase with kettle, ceramic vases and lamp, Venezia room, Crossing Manzoni Milan"
+  },
+  "venezia_04.jpg": {
+    "it": "Appendiabiti da parete in ottone, camera Venezia, Crossing Manzoni Milano",
+    "en": "Brass wall coat rack, Venezia room, Crossing Manzoni Milan"
+  },
+  "venezia_05.jpg": {
+    "it": "Cuscini bianchi e applique dorate, camera Venezia, Crossing Manzoni Milano",
+    "en": "White pillows and gold wall lights, Venezia room, Crossing Manzoni Milan"
+  },
+  "venezia_06.jpg": {
+    "it": "Letto, stampe antiche e porta aperta sul bagno, camera Venezia, Crossing Manzoni Milano",
+    "en": "Bed, antique prints and door open onto the bathroom, Venezia room, Crossing Manzoni Milan"
+  },
+  "venezia_07.jpg": {
+    "it": "Bagno con lavabo in pietra grigia, camera Venezia, Crossing Manzoni Milano",
+    "en": "Bathroom with grey stone basin, Venezia room, Crossing Manzoni Milan"
+  },
+  "venezia_08.jpg": {
+    "it": "Letto con testiera in velluto e lampada in ceramica, camera Venezia, Crossing Manzoni Milano",
+    "en": "Bed with velvet headboard and ceramic lamp, Venezia room, Crossing Manzoni Milan"
+  },
+  "venezia_09.jpg": {
+    "it": "Due stampe antiche colorate di cavalieri con stendardi, camera Venezia, Crossing Manzoni Milano",
+    "en": "Two antique coloured prints of knights with banners, Venezia room, Crossing Manzoni Milan"
+  }
+}

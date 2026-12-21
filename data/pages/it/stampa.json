@@ -1,0 +1,1944 @@
+{
+    "options": {
+        "hideCollection": true
+    },
+    "sections": [
+        {
+            "layout": "press-grid",
+            "tag": "section",
+            "class": [
+                "press-grid-section"
+            ],
+            "items": [
+                {
+                    "id": "pr-66",
+                    "layout": "press-teaser",
+                    "order": "66000",
+                    "title": "Best Boutique & Design Hotels In Milan: Where To Stay",
+                    "cover": {
+                        "filename": "press/culture_treasures_thumb.png",
+                        "class": "",
+                        "description": "Best Boutique & Design Hotels In Milan: Where To Stay",
+                        "imageBaseUrl": "https://www.crossingmanzoni.it/photos",
+                        "alt": {
+                            "it": "Culture Treasures – Best Boutique & Design Hotels In Milan: Where To Stay, rassegna stampa Crossing Manzoni",
+                            "en": "Culture Treasures – Best Boutique & Design Hotels In Milan: Where To Stay, Crossing Manzoni in the press"
+                        }
+                    },
+                    "headline": "Culture Treasures",
+                    "url": "https://culturetreasures.com/milan-boutique-design-hotels/",
+                    "cta_label_en": "Read...",
+                    "cta_label_it": "Leggi..."
+                },
+                {
+                    "id": "pr-65",
+                    "layout": "press-teaser",
+                    "order": "65000",
+                    "title": "Hotels in Milan that capture the spirit of la dolce vita",
+                    "cover": {
+                        "filename": "press/roadbook_thumb.png",
+                        "class": "",
+                        "description": "Hotels in Milan that capture the spirit of la dolce vita",
+                        "imageBaseUrl": "https://www.crossingmanzoni.it/photos",
+                        "alt": {
+                            "it": "Roadbook – Hotels in Milan that capture the spirit of la dolce vita, rassegna stampa Crossing Manzoni",
+                            "en": "Roadbook – Hotels in Milan that capture the spirit of la dolce vita, Crossing Manzoni in the press"
+                        }
+                    },
+                    "headline": "Roadbook",
+                    "url": "https://roadbook.com/milan/city-guide/hotels-boutique-stays-milan/",
+                    "cta_label_en": "Read...",
+                    "cta_label_it": "Leggi..."
+                },
+                {
+                    "id": "pr-64",
+                    "layout": "press-teaser",
+                    "order": "64000",
+                    "title": "Icons and Innovation in Hospitality",
+                    "cover": {
+                        "filename": "press/core_thumb.png",
+                        "class": "",
+                        "description": "Icons and Innovation in Hospitality",
+                        "imageBaseUrl": "https://www.crossingmanzoni.it/photos",
+                        "alt": {
+                            "it": "The Core – Icons and Innovation in Hospitality, rassegna stampa Crossing Manzoni",
+                            "en": "The Core – Icons and Innovation in Hospitality, Crossing Manzoni in the press"
+                        }
+                    },
+                    "headline": "The Core",
+                    "image": {
+                        "filename": "press/telegraph_2026.jpg",
+                        "class": "",
+                        "description": "Icons and Innovation in Hospitality",
+                        "imageBaseUrl": "https://www.crossingmanzoni.it/photos",
+                        "alt": {
+                            "it": "Articolo The Core: Icons and Innovation in Hospitality",
+                            "en": "The Core article: Icons and Innovation in Hospitality"
+                        }
+                    },
+                    "url": "https://drive.google.com/file/d/1oqjbYa5Z6o8umsnmn4MbXnZIcKjys0G9/view",
+                    "cta_label_en": "Read...",
+                    "cta_label_it": "Leggi..."
+                },
+                {
+                    "id": "pr-63",
+                    "layout": "press-teaser",
+                    "order": "63000",
+                    "title": "Why Milan is Europe's most underrated January city break",
+                    "cover": {
+                        "filename": "press/telegraph_travel_thumb.png",
+                        "class": "",
+                        "description": "Why Milan is Europe's most underrated January city break",
+                        "imageBaseUrl": "https://www.crossingmanzoni.it/photos",
+                        "alt": {
+                            "it": "Telegraph Travel – Why Milan is Europe's most underrated January city break, rassegna stampa Crossing Manzoni",
+                            "en": "Telegraph Travel – Why Milan is Europe's most underrated January city break, Crossing Manzoni in the press"
+                        }
+                    },
+                    "headline": "Telegraph Travel",
+                    "image": {
+                        "filename": "press/telegraph_2026.jpg",
+                        "class": "",
+                        "description": "Why Milan is Europe's most underrated January city break",
+                        "imageBaseUrl": "https://www.crossingmanzoni.it/photos",
+                        "alt": {
+                            "it": "Articolo Telegraph Travel: Why Milan is Europe's most underrated January city break",
+                            "en": "Telegraph Travel article: Why Milan is Europe's most underrated January city break"
+                        }
+                    },
+                    "cta_label_en": "Read...",
+                    "cta_label_it": "Leggi...",
+                    "url": "https://www.telegraph.co.uk/travel/advice/milan-europe-underrated-january-city-break/"
+                },
+                {
+                    "id": "pr-62",
+                    "layout": "press-teaser",
+                    "order": "62000",
+                    "title": "The 25 Most Fashionable Hotels In Milan",
+                    "cover": {
+                        "filename": "press/zoe_thumb.png",
+                        "class": "",
+                        "description": "The 25 Most Fashionable Hotels In Milan",
+                        "imageBaseUrl": "https://www.crossingmanzoni.it/photos",
+                        "alt": {
+                            "it": "Zoe Report – The 25 Most Fashionable Hotels In Milan, rassegna stampa Crossing Manzoni",
+                            "en": "Zoe Report – The 25 Most Fashionable Hotels In Milan, Crossing Manzoni in the press"
+                        }
+                    },
+                    "headline": "Zoe Report",
+                    "image": {
+                        "filename": "press/tzr_2026.jpg",
+                        "class": "",
+                        "description": "The 25 Most Fashionable Hotels In Milan",
+                        "imageBaseUrl": "https://www.crossingmanzoni.it/photos",
+                        "alt": {
+                            "it": "Articolo Zoe Report: The 25 Most Fashionable Hotels In Milan",
+                            "en": "Zoe Report article: The 25 Most Fashionable Hotels In Milan"
+                        }
+                    },
+                    "cta_label_en": "Read...",
+                    "cta_label_it": "Leggi..."
+                },
+                {
+                    "id": "pr-61",
+                    "layout": "press-teaser",
+                    "order": "61000",
+                    "title": "Your guide to the ultimate weekend in Milan. How to have a molto chic weekend in the Italian style capital.",
+                    "cover": {
+                        "filename": "press/the_standard_thumb.png",
+                        "class": "",
+                        "description": "Your guide to the ultimate weekend in Milan. How to have a molto chic weekend in the Italian style capital.",
+                        "imageBaseUrl": "https://www.crossingmanzoni.it/photos",
+                        "alt": {
+                            "it": "The Standard – Your guide to the ultimate weekend in Milan. How to have a molto chic weekend in the Italian style capital, rassegna stampa Crossing Manzoni",
+                            "en": "The Standard – Your guide to the ultimate weekend in Milan. How to have a molto chic weekend in the Italian style capital, Crossing Manzoni in the press"
+                        }
+                    },
+                    "headline": "The Standard",
+                    "image": {
+                        "filename": "press/the_standard_2026.jpg",
+                        "class": "",
+                        "description": "Your guide to the ultimate weekend in Milan. How to have a molto chic weekend in the Italian style capital.",
+                        "imageBaseUrl": "https://www.crossingmanzoni.it/photos",
+                        "alt": {
+                            "it": "Articolo The Standard: Your guide to the ultimate weekend in Milan. How to have a molto chic weekend in the Italian style capital",
+                            "en": "The Standard article: Your guide to the ultimate weekend in Milan. How to have a molto chic weekend in the Italian style capital"
+                        }
+                    },
+                    "cta_label_en": "Read...",
+                    "cta_label_it": "Leggi..."
+                },
+                {
+                    "id": "pr-605",
+                    "layout": "press-teaser",
+                    "order": "60500",
+                    "title": "Roma a City Full of Charme",
+                    "cover": {
+                        "filename": "press/forum_thumb.png",
+                        "class": "",
+                        "description": "Roma a City Full of Charme",
+                        "imageBaseUrl": "https://www.crossingmanzoni.it/photos",
+                        "alt": {
+                            "it": "Forum – Roma a City Full of Charme, rassegna stampa Crossing Manzoni",
+                            "en": "Forum – Roma a City Full of Charme, Crossing Manzoni in the press"
+                        }
+                    },
+                    "headline": "Forum",
+                    "image": {
+                        "filename": "press/forum_2026.jpg",
+                        "class": "",
+                        "description": "Roma a City Full of Charme",
+                        "imageBaseUrl": "https://www.crossingmanzoni.it/photos",
+                        "alt": {
+                            "it": "Articolo Forum: Roma a City Full of Charme",
+                            "en": "Forum article: Roma a City Full of Charme"
+                        }
+                    },
+                    "url": "https://online.fliphtml5.com/bgoba/gzac/#p=65",
+                    "cta_label_en": "Read...",
+                    "cta_label_it": "Leggi..."
+                },
+                {
+                    "id": "pr-60",
+                    "layout": "press-teaser",
+                    "order": "60000",
+                    "title": "Hôtel Crossing Manzoni – Milan, le luxe discret d’un tout petit hôtel",
+                    "cover": {
+                        "filename": "press/voyager_magazine.png",
+                        "class": "",
+                        "description": "Hôtel Crossing Manzoni – Milan, le luxe discret d’un tout petit hôtel",
+                        "imageBaseUrl": "https://www.crossingmanzoni.it/photos",
+                        "alt": {
+                            "it": "Voyager Magazine – Hôtel Crossing Manzoni – Milan, le luxe discret d’un tout petit hôtel, rassegna stampa Crossing Manzoni",
+                            "en": "Voyager Magazine – Hôtel Crossing Manzoni – Milan, le luxe discret d’un tout petit hôtel, Crossing Manzoni in the press"
+                        }
+                    },
+                    "headline": "Voyager Magazine",
+                    "image": {
+                        "filename": "press/voyager-magazine.jpg",
+                        "class": "",
+                        "description": "Hôtel Crossing Manzoni – Milan, le luxe discret d’un tout petit hôtel",
+                        "imageBaseUrl": "https://www.crossingmanzoni.it/photos",
+                        "alt": {
+                            "it": "Articolo Voyager Magazine: Hôtel Crossing Manzoni – Milan, le luxe discret d’un tout petit hôtel",
+                            "en": "Voyager Magazine article: Hôtel Crossing Manzoni – Milan, le luxe discret d’un tout petit hôtel"
+                        }
+                    },
+                    "cta_label_en": "Read...",
+                    "cta_label_it": "Leggi..."
+                },
+                {
+                    "id": "pr-59",
+                    "layout": "press-teaser",
+                    "order": "59000",
+                    "title": "I Picked the Best Milan Hotels for Design-Addicted Travelers...",
+                    "cover": {
+                        "filename": "press/liveingetc_thumb.png",
+                        "class": "",
+                        "description": "I Picked the Best Milan Hotels for Design-Addicted Travelers...",
+                        "imageBaseUrl": "https://www.crossingmanzoni.it/photos",
+                        "alt": {
+                            "it": "Livingetc – I Picked the Best Milan Hotels for Design-Addicted Travelers, rassegna stampa Crossing Manzoni",
+                            "en": "Livingetc – I Picked the Best Milan Hotels for Design-Addicted Travelers, Crossing Manzoni in the press"
+                        }
+                    },
+                    "headline": "Livingetc",
+                    "image": {
+                        "filename": "press/03_livingetc-features-best-milan-hotels.jpg",
+                        "class": "",
+                        "description": "I Picked the Best Milan Hotels for Design-Addicted Travelers...",
+                        "imageBaseUrl": "https://www.crossingmanzoni.it/photos",
+                        "alt": {
+                            "it": "Articolo Livingetc: I Picked the Best Milan Hotels for Design-Addicted Travelers",
+                            "en": "Livingetc article: I Picked the Best Milan Hotels for Design-Addicted Travelers"
+                        }
+                    },
+                    "cta_label_en": "Read...",
+                    "cta_label_it": "Leggi..."
+                },
+                {
+                    "id": "pr-58",
+                    "layout": "press-teaser",
+                    "order": "58000",
+                    "title": "PRIVATISSIMO!",
+                    "cover": {
+                        "filename": "press/elle_deco_thumb.jpg",
+                        "class": "",
+                        "description": "PRIVATISSIMO!",
+                        "imageBaseUrl": "https://www.crossingmanzoni.it/photos",
+                        "alt": {
+                            "it": "Elle Traveller – PRIVATISSIMO!, rassegna stampa Crossing Manzoni",
+                            "en": "Elle Traveller – PRIVATISSIMO!, Crossing Manzoni in the press"
+                        }
+                    },
+                    "headline": "Elle Traveller",
+                    "image": {
+                        "filename": "press/04_elle_traveller.jpg",
+                        "class": "",
+                        "description": "PRIVATISSIMO!",
+                        "imageBaseUrl": "https://www.crossingmanzoni.it/photos",
+                        "alt": {
+                            "it": "Articolo Elle Traveller: PRIVATISSIMO!",
+                            "en": "Elle Traveller article: PRIVATISSIMO!"
+                        }
+                    },
+                    "cta_label_en": "Read...",
+                    "cta_label_it": "Leggi..."
+                },
+                {
+                    "id": "pr-57",
+                    "layout": "press-teaser",
+                    "order": "57000",
+                    "title": " Crossing Manzoni Milan - For those in the know",
+                    "cover": {
+                        "filename": "press/zoo_thumb.jpg",
+                        "class": "",
+                        "description": " Crossing Manzoni Milan - For those in the know",
+                        "imageBaseUrl": "https://www.crossingmanzoni.it/photos",
+                        "alt": {
+                            "it": "Condé Nast Traveller – Crossing Manzoni Milan - For those in the know, rassegna stampa Crossing Manzoni",
+                            "en": "Condé Nast Traveller – Crossing Manzoni Milan - For those in the know, Crossing Manzoni in the press"
+                        }
+                    },
+                    "headline": "Condé Nast Traveller",
+                    "image": {
+                        "filename": "press/zoo1.jpg",
+                        "class": "",
+                        "description": " Crossing Manzoni Milan - For those in the know",
+                        "imageBaseUrl": "https://www.crossingmanzoni.it/photos",
+                        "alt": {
+                            "it": "Articolo Condé Nast Traveller: Crossing Manzoni Milan - For those in the know",
+                            "en": "Condé Nast Traveller article: Crossing Manzoni Milan - For those in the know"
+                        }
+                    },
+                    "cta_label_en": "Read...",
+                    "cta_label_it": "Leggi..."
+                },
+                {
+                    "id": "pr-56",
+                    "layout": "press-teaser",
+                    "order": "56000",
+                    "title": "The best Milan hotels",
+                    "cover": {
+                        "filename": "press/traveller_thumbnail_1.png",
+                        "class": "",
+                        "description": "The best Milan hotels",
+                        "imageBaseUrl": "https://www.crossingmanzoni.it/photos",
+                        "alt": {
+                            "it": "Condé Nast Traveller – The best Milan hotels, rassegna stampa Crossing Manzoni",
+                            "en": "Condé Nast Traveller – The best Milan hotels, Crossing Manzoni in the press"
+                        }
+                    },
+                    "headline": "Condé Nast Traveller",
+                    "image": {
+                        "filename": "press/travellers_2.jpg",
+                        "class": "",
+                        "description": "The best Milan hotels",
+                        "imageBaseUrl": "https://www.crossingmanzoni.it/photos",
+                        "alt": {
+                            "it": "Articolo Condé Nast Traveller: The best Milan hotels",
+                            "en": "Condé Nast Traveller article: The best Milan hotels"
+                        }
+                    },
+                    "cta_label_en": "Read...",
+                    "cta_label_it": "Leggi..."
+                },
+                {
+                    "id": "pr-55",
+                    "layout": "press-teaser",
+                    "order": "55000",
+                    "title": "The Best Hotels in Milan, From Grand Palazzos to Design-Forward Boutiques",
+                    "cover": {
+                        "filename": "press/vogue2_thumb.jpg",
+                        "class": "",
+                        "description": "The Best Hotels in Milan, From Grand Palazzos to Design-Forward Boutiques",
+                        "imageBaseUrl": "https://www.crossingmanzoni.it/photos",
+                        "alt": {
+                            "it": "The Best Hotels in Milan, From Grand Palazzos to Design-Forward Boutiques, rassegna stampa Crossing Manzoni",
+                            "en": "The Best Hotels in Milan, From Grand Palazzos to Design-Forward Boutiques, Crossing Manzoni in the press"
+                        }
+                    },
+                    "headline": "",
+                    "image": {
+                        "filename": "press/vogue_2_milan.jpg",
+                        "class": "",
+                        "description": "The Best Hotels in Milan, From Grand Palazzos to Design-Forward Boutiques",
+                        "imageBaseUrl": "https://www.crossingmanzoni.it/photos",
+                        "alt": {
+                            "it": "The Best Hotels in Milan, From Grand Palazzos to Design-Forward Boutiques",
+                            "en": "The Best Hotels in Milan, From Grand Palazzos to Design-Forward Boutiques"
+                        }
+                    },
+                    "cta_label_en": "Read...",
+                    "cta_label_it": "Leggi..."
+                },
+                {
+                    "id": "pr-54",
+                    "layout": "press-teaser",
+                    "order": "54000",
+                    "title": "Crossing Manzoni: vive el centro de la moda y el diseño en Milán",
+                    "cover": {
+                        "filename": "press/elle_deco_thumb.jpg",
+                        "class": "",
+                        "description": "Crossing Manzoni: vive el centro de la moda y el diseño en Milán",
+                        "imageBaseUrl": "https://www.crossingmanzoni.it/photos",
+                        "alt": {
+                            "it": "Crossing Manzoni: vive el centro de la moda y el diseño en Milán, rassegna stampa Crossing Manzoni",
+                            "en": "Crossing Manzoni: vive el centro de la moda y el diseño en Milán, Crossing Manzoni in the press"
+                        }
+                    },
+                    "headline": "",
+                    "image": {
+                        "filename": "press/elle_deco.jpg",
+                        "class": "",
+                        "description": "Crossing Manzoni: vive el centro de la moda y el diseño en Milán",
+                        "imageBaseUrl": "https://www.crossingmanzoni.it/photos",
+                        "alt": {
+                            "it": "Crossing Manzoni: vive el centro de la moda y el diseño en Milán",
+                            "en": "Crossing Manzoni: vive el centro de la moda y el diseño en Milán"
+                        }
+                    },
+                    "cta_label_en": "Read...",
+                    "cta_label_it": "Leggi..."
+                },
+                {
+                    "id": "pr-53",
+                    "layout": "press-teaser",
+                    "order": "53000",
+                    "title": "Localized Luxuriating",
+                    "cover": {
+                        "filename": "press/sofisticated_living_thumb.png",
+                        "class": "",
+                        "description": "Localized Luxuriating",
+                        "imageBaseUrl": "https://www.crossingmanzoni.it/photos",
+                        "alt": {
+                            "it": "Sofisticated Living – Localized Luxuriating, rassegna stampa Crossing Manzoni",
+                            "en": "Sofisticated Living – Localized Luxuriating, Crossing Manzoni in the press"
+                        }
+                    },
+                    "headline": "Sofisticated Living",
+                    "image": {
+                        "filename": "press/living.jpg",
+                        "class": "",
+                        "description": "Localized Luxuriating",
+                        "imageBaseUrl": "https://www.crossingmanzoni.it/photos",
+                        "alt": {
+                            "it": "Articolo Sofisticated Living: Localized Luxuriating",
+                            "en": "Sofisticated Living article: Localized Luxuriating"
+                        }
+                    },
+                    "cta_label_en": "Read...",
+                    "cta_label_it": "Leggi..."
+                },
+                {
+                    "id": "pr-52",
+                    "layout": "press-teaser",
+                    "order": "52000",
+                    "title": "Rome-the Eternal City",
+                    "cover": {
+                        "filename": "press/evening_post_thumb.png",
+                        "class": "",
+                        "description": "Rome-the Eternal City",
+                        "imageBaseUrl": "https://www.crossingmanzoni.it/photos",
+                        "alt": {
+                            "it": "Rome-the Eternal City, rassegna stampa Crossing Manzoni",
+                            "en": "Rome-the Eternal City, Crossing Manzoni in the press"
+                        }
+                    },
+                    "headline": "",
+                    "image": {
+                        "filename": "press/Evening-post-cover.jpg",
+                        "class": "",
+                        "description": "Rome-the Eternal City",
+                        "imageBaseUrl": "https://www.crossingmanzoni.it/photos",
+                        "alt": {
+                            "it": "Rome-the Eternal City",
+                            "en": "Rome-the Eternal City"
+                        }
+                    },
+                    "cta_label_en": "Read...",
+                    "cta_label_it": "Leggi..."
+                },
+                {
+                    "id": "pr-51",
+                    "layout": "press-teaser",
+                    "order": "51000",
+                    "title": "Charm,discretion and character",
+                    "cover": {
+                        "filename": "press/travel_by_airfrance_thumb.png",
+                        "class": "",
+                        "description": "Charm,discretion and character",
+                        "imageBaseUrl": "https://www.crossingmanzoni.it/photos",
+                        "alt": {
+                            "it": "Charm,discretion and character, rassegna stampa Crossing Manzoni",
+                            "en": "Charm,discretion and character, Crossing Manzoni in the press"
+                        }
+                    },
+                    "headline": "",
+                    "image": {
+                        "filename": "press/airfrance_cover.jpg",
+                        "class": "",
+                        "description": "Charm,discretion and character",
+                        "imageBaseUrl": "https://www.crossingmanzoni.it/photos",
+                        "alt": {
+                            "it": "Charm,discretion and character",
+                            "en": "Charm,discretion and character"
+                        }
+                    },
+                    "cta_label_en": "Read...",
+                    "cta_label_it": "Leggi..."
+                },
+                {
+                    "id": "pr-50",
+                    "layout": "press-teaser",
+                    "order": "50000",
+                    "title": "Louis Vuitton City Guide",
+                    "cover": {
+                        "filename": "press/louisvuitton_guide_thumb.png",
+                        "class": "",
+                        "description": "Louis Vuitton City Guide",
+                        "imageBaseUrl": "https://www.crossingmanzoni.it/photos",
+                        "alt": {
+                            "it": "Louis Vuitton City Guide, rassegna stampa Crossing Manzoni",
+                            "en": "Louis Vuitton City Guide, Crossing Manzoni in the press"
+                        }
+                    },
+                    "headline": "",
+                    "image": {
+                        "filename": "press/louis-vuitton_guide_cover.jpg",
+                        "class": "",
+                        "description": "Louis Vuitton City Guide",
+                        "imageBaseUrl": "https://www.crossingmanzoni.it/photos",
+                        "alt": {
+                            "it": "Louis Vuitton City Guide",
+                            "en": "Louis Vuitton City Guide"
+                        }
+                    },
+                    "cta_label_en": "Read...",
+                    "cta_label_it": "Leggi..."
+                },
+                {
+                    "id": "pr-49",
+                    "layout": "press-teaser",
+                    "order": "49000",
+                    "title": "Glamour unter Stermen",
+                    "cover": {
+                        "filename": "press/reise_thumb.png",
+                        "class": "",
+                        "description": "Glamour unter Stermen",
+                        "imageBaseUrl": "https://www.crossingmanzoni.it/photos",
+                        "alt": {
+                            "it": "Glamour unter Stermen, rassegna stampa Crossing Manzoni",
+                            "en": "Glamour unter Stermen, Crossing Manzoni in the press"
+                        }
+                    },
+                    "headline": "",
+                    "image": {
+                        "filename": "press/reise_cover.jpg",
+                        "class": "",
+                        "description": "Glamour unter Stermen",
+                        "imageBaseUrl": "https://www.crossingmanzoni.it/photos",
+                        "alt": {
+                            "it": "Glamour unter Stermen",
+                            "en": "Glamour unter Stermen"
+                        }
+                    },
+                    "cta_label_en": "Read...",
+                    "cta_label_it": "Leggi..."
+                },
+                {
+                    "id": "pr-48",
+                    "layout": "press-teaser",
+                    "order": "48000",
+                    "title": "Short List",
+                    "cover": {
+                        "filename": "press/timeout_thumb.png",
+                        "class": "",
+                        "description": "Short List",
+                        "imageBaseUrl": "https://www.crossingmanzoni.it/photos",
+                        "alt": {
+                            "it": "Short List, rassegna stampa Crossing Manzoni",
+                            "en": "Short List, Crossing Manzoni in the press"
+                        }
+                    },
+                    "headline": "",
+                    "image": {
+                        "filename": "press/timeout_cover.jpg",
+                        "class": "",
+                        "description": "Short List",
+                        "imageBaseUrl": "https://www.crossingmanzoni.it/photos",
+                        "alt": {
+                            "it": "Short List",
+                            "en": "Short List"
+                        }
+                    },
+                    "cta_label_en": "Read...",
+                    "cta_label_it": "Leggi..."
+                },
+                {
+                    "id": "pr-47",
+                    "layout": "press-teaser",
+                    "order": "47000",
+                    "title": "Top 10: hotels in Rome",
+                    "cover": {
+                        "filename": "press/telegraph_thumb.png",
+                        "class": "",
+                        "description": "Top 10: hotels in Rome",
+                        "imageBaseUrl": "https://www.crossingmanzoni.it/photos",
+                        "alt": {
+                            "it": "Top 10: hotels in Rome, rassegna stampa Crossing Manzoni",
+                            "en": "Top 10: hotels in Rome, Crossing Manzoni in the press"
+                        }
+                    },
+                    "headline": "",
+                    "image": {
+                        "filename": "press/telegraph_uk-cover.jpg",
+                        "class": "",
+                        "description": "Top 10: hotels in Rome",
+                        "imageBaseUrl": "https://www.crossingmanzoni.it/photos",
+                        "alt": {
+                            "it": "Top 10: hotels in Rome",
+                            "en": "Top 10: hotels in Rome"
+                        }
+                    },
+                    "cta_label_en": "Read...",
+                    "cta_label_it": "Leggi..."
+                },
+                {
+                    "id": "pr-46",
+                    "layout": "press-teaser",
+                    "order": "46000",
+                    "title": "A love affair with Rome",
+                    "cover": {
+                        "filename": "press/ultratravel_thumb.png",
+                        "class": "",
+                        "description": "A love affair with Rome",
+                        "imageBaseUrl": "https://www.crossingmanzoni.it/photos",
+                        "alt": {
+                            "it": "A love affair with Rome, rassegna stampa Crossing Manzoni",
+                            "en": "A love affair with Rome, Crossing Manzoni in the press"
+                        }
+                    },
+                    "headline": "",
+                    "image": {
+                        "filename": "press/ultra_travel_cover.jpg",
+                        "class": "",
+                        "description": "A love affair with Rome",
+                        "imageBaseUrl": "https://www.crossingmanzoni.it/photos",
+                        "alt": {
+                            "it": "A love affair with Rome",
+                            "en": "A love affair with Rome"
+                        }
+                    },
+                    "cta_label_en": "Read...",
+                    "cta_label_it": "Leggi..."
+                },
+                {
+                    "id": "pr-45",
+                    "layout": "press-teaser",
+                    "order": "45000",
+                    "title": "Rome and the Amalfi Coast",
+                    "cover": {
+                        "filename": "press/bisous_magazine.png",
+                        "class": "",
+                        "description": "Rome and the Amalfi Coast",
+                        "imageBaseUrl": "https://www.crossingmanzoni.it/photos",
+                        "alt": {
+                            "it": "Rome and the Amalfi Coast, rassegna stampa Crossing Manzoni",
+                            "en": "Rome and the Amalfi Coast, Crossing Manzoni in the press"
+                        }
+                    },
+                    "headline": "",
+                    "image": {
+                        "filename": "press/bisous_cover.jpg",
+                        "class": "",
+                        "description": "Rome and the Amalfi Coast",
+                        "imageBaseUrl": "https://www.crossingmanzoni.it/photos",
+                        "alt": {
+                            "it": "Rome and the Amalfi Coast",
+                            "en": "Rome and the Amalfi Coast"
+                        }
+                    },
+                    "cta_label_en": "Read...",
+                    "cta_label_it": "Leggi..."
+                },
+                {
+                    "id": "pr-44",
+                    "layout": "press-teaser",
+                    "order": "44000",
+                    "title": "Carnet d'Adresse",
+                    "cover": {
+                        "filename": "press/IO_donna_thumbnail.png",
+                        "class": "",
+                        "description": "Carnet d'Adresse",
+                        "imageBaseUrl": "https://www.crossingmanzoni.it/photos",
+                        "alt": {
+                            "it": "Carnet d'Adresse, rassegna stampa Crossing Manzoni",
+                            "en": "Carnet d'Adresse, Crossing Manzoni in the press"
+                        }
+                    },
+                    "headline": "",
+                    "image": {
+                        "filename": "press/io_donna.jpg",
+                        "class": "",
+                        "description": "Carnet d'Adresse",
+                        "imageBaseUrl": "https://www.crossingmanzoni.it/photos",
+                        "alt": {
+                            "it": "Carnet d'Adresse",
+                            "en": "Carnet d'Adresse"
+                        }
+                    },
+                    "cta_label_en": "Read...",
+                    "cta_label_it": "Leggi..."
+                },
+                {
+                    "id": "pr-43",
+                    "layout": "press-teaser",
+                    "order": "43000",
+                    "title": "Roman Holiday",
+                    "cover": {
+                        "filename": "press/adobe_quatar_thumbnail.png",
+                        "class": "",
+                        "description": "Roman Holiday",
+                        "imageBaseUrl": "https://www.crossingmanzoni.it/photos",
+                        "alt": {
+                            "it": "Roman Holiday, rassegna stampa Crossing Manzoni",
+                            "en": "Roman Holiday, Crossing Manzoni in the press"
+                        }
+                    },
+                    "headline": "",
+                    "image": {
+                        "filename": "press/abode_cover.jpg",
+                        "class": "",
+                        "description": "Roman Holiday",
+                        "imageBaseUrl": "https://www.crossingmanzoni.it/photos",
+                        "alt": {
+                            "it": "Roman Holiday",
+                            "en": "Roman Holiday"
+                        }
+                    },
+                    "cta_label_en": "Read...",
+                    "cta_label_it": "Leggi..."
+                },
+                {
+                    "id": "pr-42",
+                    "layout": "press-teaser",
+                    "order": "42000",
+                    "title": "Babymoon Inspiration",
+                    "cover": {
+                        "filename": "press/yahoo_travel_thumbnail.png",
+                        "class": "",
+                        "description": "Babymoon Inspiration",
+                        "imageBaseUrl": "https://www.crossingmanzoni.it/photos",
+                        "alt": {
+                            "it": "Babymoon Inspiration, rassegna stampa Crossing Manzoni",
+                            "en": "Babymoon Inspiration, Crossing Manzoni in the press"
+                        }
+                    },
+                    "headline": "",
+                    "image": {
+                        "filename": "press/yahoo_cover.jpg",
+                        "class": "",
+                        "description": "Babymoon Inspiration",
+                        "imageBaseUrl": "https://www.crossingmanzoni.it/photos",
+                        "alt": {
+                            "it": "Babymoon Inspiration",
+                            "en": "Babymoon Inspiration"
+                        }
+                    },
+                    "cta_label_en": "Read...",
+                    "cta_label_it": "Leggi..."
+                },
+                {
+                    "id": "pr-41",
+                    "layout": "press-teaser",
+                    "order": "41000",
+                    "title": "City to city Rome",
+                    "cover": {
+                        "filename": "press/scottish_wedding-directory_thumbnail.png",
+                        "class": "",
+                        "description": "City to city Rome",
+                        "imageBaseUrl": "https://www.crossingmanzoni.it/photos",
+                        "alt": {
+                            "it": "City to city Rome, rassegna stampa Crossing Manzoni",
+                            "en": "City to city Rome, Crossing Manzoni in the press"
+                        }
+                    },
+                    "headline": "",
+                    "image": {
+                        "filename": "press/scottish_cover.jpg",
+                        "class": "",
+                        "description": "City to city Rome",
+                        "imageBaseUrl": "https://www.crossingmanzoni.it/photos",
+                        "alt": {
+                            "it": "City to city Rome",
+                            "en": "City to city Rome"
+                        }
+                    },
+                    "cta_label_en": "Read...",
+                    "cta_label_it": "Leggi..."
+                },
+                {
+                    "id": "pr-40",
+                    "layout": "press-teaser",
+                    "order": "40000",
+                    "title": "Crossing the Rock, Sicily",
+                    "cover": {
+                        "filename": "press/traveller_thumbnail.png",
+                        "class": "",
+                        "description": "Crossing the Rock, Sicily",
+                        "imageBaseUrl": "https://www.crossingmanzoni.it/photos",
+                        "alt": {
+                            "it": "Crossing the Rock, Sicily, rassegna stampa Crossing Manzoni",
+                            "en": "Crossing the Rock, Sicily, Crossing Manzoni in the press"
+                        }
+                    },
+                    "headline": "",
+                    "image": {
+                        "filename": "press/conde_nast_2013_Cover.jpg",
+                        "class": "",
+                        "description": "Crossing the Rock, Sicily",
+                        "imageBaseUrl": "https://www.crossingmanzoni.it/photos",
+                        "alt": {
+                            "it": "Crossing the Rock, Sicily",
+                            "en": "Crossing the Rock, Sicily"
+                        }
+                    },
+                    "cta_label_en": "Read...",
+                    "cta_label_it": "Leggi..."
+                },
+                {
+                    "id": "pr-39",
+                    "layout": "press-teaser",
+                    "order": "39000",
+                    "title": "Cambio di Residence",
+                    "cover": {
+                        "filename": "press/dove_thumb.png",
+                        "class": "",
+                        "description": "Cambio di Residence",
+                        "imageBaseUrl": "https://www.crossingmanzoni.it/photos",
+                        "alt": {
+                            "it": "Dove – Cambio di Residence, rassegna stampa Crossing Manzoni",
+                            "en": "Dove – Cambio di Residence, Crossing Manzoni in the press"
+                        }
+                    },
+                    "headline": "Dove",
+                    "image": {
+                        "filename": "press/dove_cover.jpg",
+                        "class": "",
+                        "description": "Cambio di Residence",
+                        "imageBaseUrl": "https://www.crossingmanzoni.it/photos",
+                        "alt": {
+                            "it": "Articolo Dove: Cambio di Residence",
+                            "en": "Dove article: Cambio di Residence"
+                        }
+                    },
+                    "cta_label_en": "Read...",
+                    "cta_label_it": "Leggi..."
+                },
+                {
+                    "id": "pr-38",
+                    "layout": "press-teaser",
+                    "order": "38000",
+                    "title": "Rome Sweet Rome",
+                    "cover": {
+                        "filename": "press/national_geographic_thumb.png",
+                        "class": "",
+                        "description": "Rome Sweet Rome",
+                        "imageBaseUrl": "https://www.crossingmanzoni.it/photos",
+                        "alt": {
+                            "it": "National Geographic Traveller – Rome Sweet Rome, rassegna stampa Crossing Manzoni",
+                            "en": "National Geographic Traveller – Rome Sweet Rome, Crossing Manzoni in the press"
+                        }
+                    },
+                    "headline": "National Geographic Traveller",
+                    "image": {
+                        "filename": "press/traveler-paris_cover.jpg",
+                        "class": "",
+                        "description": "Rome Sweet Rome",
+                        "imageBaseUrl": "https://www.crossingmanzoni.it/photos",
+                        "alt": {
+                            "it": "Articolo National Geographic Traveller: Rome Sweet Rome",
+                            "en": "National Geographic Traveller article: Rome Sweet Rome"
+                        }
+                    },
+                    "cta_label_en": "Read...",
+                    "cta_label_it": "Leggi..."
+                },
+                {
+                    "id": "pr-37",
+                    "layout": "press-teaser",
+                    "order": "37000",
+                    "title": "Four ways to do Sicily",
+                    "cover": {
+                        "filename": "press/departures_thumb.png",
+                        "class": "",
+                        "description": "Four ways to do Sicily",
+                        "imageBaseUrl": "https://www.crossingmanzoni.it/photos",
+                        "alt": {
+                            "it": "Departures – Four ways to do Sicily, rassegna stampa Crossing Manzoni",
+                            "en": "Departures – Four ways to do Sicily, Crossing Manzoni in the press"
+                        }
+                    },
+                    "headline": "Departures",
+                    "image": {
+                        "filename": "press/departures-mediterraneo_cover.jpg",
+                        "class": "",
+                        "description": "Four ways to do Sicily",
+                        "imageBaseUrl": "https://www.crossingmanzoni.it/photos",
+                        "alt": {
+                            "it": "Articolo Departures: Four ways to do Sicily",
+                            "en": "Departures article: Four ways to do Sicily"
+                        }
+                    },
+                    "cta_label_en": "Read...",
+                    "cta_label_it": "Leggi..."
+                },
+                {
+                    "id": "pr-36",
+                    "layout": "press-teaser",
+                    "order": "36000",
+                    "title": "Perfect place to stay, eat and explore",
+                    "cover": {
+                        "filename": "press/timeout_thumb_0.png",
+                        "class": "",
+                        "description": "Perfect place to stay, eat and explore",
+                        "imageBaseUrl": "https://www.crossingmanzoni.it/photos",
+                        "alt": {
+                            "it": "Perfect place to stay, eat and explore, rassegna stampa Crossing Manzoni",
+                            "en": "Perfect place to stay, eat and explore, Crossing Manzoni in the press"
+                        }
+                    },
+                    "headline": "",
+                    "image": {
+                        "filename": "press/timeout_cover2.jpg",
+                        "class": "",
+                        "description": "Perfect place to stay, eat and explore",
+                        "imageBaseUrl": "https://www.crossingmanzoni.it/photos",
+                        "alt": {
+                            "it": "Perfect place to stay, eat and explore",
+                            "en": "Perfect place to stay, eat and explore"
+                        }
+                    },
+                    "cta_label_en": "Read...",
+                    "cta_label_it": "Leggi..."
+                },
+                {
+                    "id": "pr-35",
+                    "layout": "press-teaser",
+                    "order": "35000",
+                    "title": "Why go? To play house in a grand Roman palace",
+                    "cover": {
+                        "filename": "press/red_online_thumb.png",
+                        "class": "",
+                        "description": "Why go? To play house in a grand Roman palace",
+                        "imageBaseUrl": "https://www.crossingmanzoni.it/photos",
+                        "alt": {
+                            "it": "Why go? To play house in a grand Roman palace, rassegna stampa Crossing Manzoni",
+                            "en": "Why go? To play house in a grand Roman palace, Crossing Manzoni in the press"
+                        }
+                    },
+                    "headline": "",
+                    "image": {
+                        "filename": "press/redonline_cover.jpg",
+                        "class": "",
+                        "description": "Why go? To play house in a grand Roman palace",
+                        "imageBaseUrl": "https://www.crossingmanzoni.it/photos",
+                        "alt": {
+                            "it": "Why go? To play house in a grand Roman palace",
+                            "en": "Why go? To play house in a grand Roman palace"
+                        }
+                    },
+                    "cta_label_en": "Read...",
+                    "cta_label_it": "Leggi..."
+                },
+                {
+                    "id": "pr-34",
+                    "layout": "press-teaser",
+                    "order": "34000",
+                    "title": "Watching the sun rise from the sea-facing terrace",
+                    "cover": {
+                        "filename": "press/travel_the_sunday_times_thumb.png",
+                        "class": "",
+                        "description": "Watching the sun rise from the sea-facing terrace",
+                        "imageBaseUrl": "https://www.crossingmanzoni.it/photos",
+                        "alt": {
+                            "it": "Watching the sun rise from the sea-facing terrace, rassegna stampa Crossing Manzoni",
+                            "en": "Watching the sun rise from the sea-facing terrace, Crossing Manzoni in the press"
+                        }
+                    },
+                    "headline": "",
+                    "image": {
+                        "filename": "press/travel_cover.jpg",
+                        "class": "",
+                        "description": "Watching the sun rise from the sea-facing terrace",
+                        "imageBaseUrl": "https://www.crossingmanzoni.it/photos",
+                        "alt": {
+                            "it": "Watching the sun rise from the sea-facing terrace",
+                            "en": "Watching the sun rise from the sea-facing terrace"
+                        }
+                    },
+                    "cta_label_en": "Read...",
+                    "cta_label_it": "Leggi..."
+                },
+                {
+                    "id": "pr-33",
+                    "layout": "press-teaser",
+                    "order": "33000",
+                    "title": "A home-from-home in Rome, Crossing Condotti is like having your own apartment in the heart of the city",
+                    "cover": {
+                        "filename": "press/elle_thumb.png",
+                        "class": "",
+                        "description": "A home-from-home in Rome, Crossing Condotti is like having your own apartment in the heart of the city",
+                        "imageBaseUrl": "https://www.crossingmanzoni.it/photos",
+                        "alt": {
+                            "it": "Elle – A home-from-home in Rome, Crossing Condotti is like having your own apartment in the heart of the city, rassegna stampa Crossing Manzoni",
+                            "en": "Elle – A home-from-home in Rome, Crossing Condotti is like having your own apartment in the heart of the city, Crossing Manzoni in the press"
+                        }
+                    },
+                    "headline": "Elle",
+                    "image": {
+                        "filename": "press/elleuk-n_cover.jpg",
+                        "class": "",
+                        "description": "A home-from-home in Rome, Crossing Condotti is like having your own apartment in the heart of the city",
+                        "imageBaseUrl": "https://www.crossingmanzoni.it/photos",
+                        "alt": {
+                            "it": "Articolo Elle: A home-from-home in Rome, Crossing Condotti is like having your own apartment in the heart of the city",
+                            "en": "Elle article: A home-from-home in Rome, Crossing Condotti is like having your own apartment in the heart of the city"
+                        }
+                    },
+                    "cta_label_en": "Read...",
+                    "cta_label_it": "Leggi..."
+                },
+                {
+                    "id": "pr-32",
+                    "layout": "press-teaser",
+                    "order": "32000",
+                    "title": "10 best serviced apartments in Rome",
+                    "cover": {
+                        "filename": "press/the_guardian_thumb.png",
+                        "class": "",
+                        "description": "10 best serviced apartments in Rome",
+                        "imageBaseUrl": "https://www.crossingmanzoni.it/photos",
+                        "alt": {
+                            "it": "10 best serviced apartments in Rome, rassegna stampa Crossing Manzoni",
+                            "en": "10 best serviced apartments in Rome, Crossing Manzoni in the press"
+                        }
+                    },
+                    "headline": "",
+                    "image": {
+                        "filename": "press/guardian-uk_cover.jpg",
+                        "class": "",
+                        "description": "10 best serviced apartments in Rome",
+                        "imageBaseUrl": "https://www.crossingmanzoni.it/photos",
+                        "alt": {
+                            "it": "10 best serviced apartments in Rome",
+                            "en": "10 best serviced apartments in Rome"
+                        }
+                    },
+                    "cta_label_en": "Read...",
+                    "cta_label_it": "Leggi..."
+                },
+                {
+                    "id": "pr-31",
+                    "layout": "press-teaser",
+                    "order": "31000",
+                    "title": "4 hot spots in Rome",
+                    "cover": {
+                        "filename": "press/travel%20%2B%20leisure_thumb.png",
+                        "class": "",
+                        "description": "4 hot spots in Rome",
+                        "imageBaseUrl": "https://www.crossingmanzoni.it/photos",
+                        "alt": {
+                            "it": "Travel + Leisure – 4 hot spots in Rome, rassegna stampa Crossing Manzoni",
+                            "en": "Travel + Leisure – 4 hot spots in Rome, Crossing Manzoni in the press"
+                        }
+                    },
+                    "headline": "Travel + Leisure",
+                    "image": {
+                        "filename": "press/travelandleisure_cover.jpg",
+                        "class": "",
+                        "description": "4 hot spots in Rome",
+                        "imageBaseUrl": "https://www.crossingmanzoni.it/photos",
+                        "alt": {
+                            "it": "Articolo Travel + Leisure: 4 hot spots in Rome",
+                            "en": "Travel + Leisure article: 4 hot spots in Rome"
+                        }
+                    },
+                    "cta_label_en": "Read...",
+                    "cta_label_it": "Leggi..."
+                },
+                {
+                    "id": "pr-30",
+                    "layout": "press-teaser",
+                    "order": "30000",
+                    "title": "The no. 1 Homes Magazine",
+                    "cover": {
+                        "filename": "press/livingetc_thumb.png",
+                        "class": "",
+                        "description": "The no. 1 Homes Magazine",
+                        "imageBaseUrl": "https://www.crossingmanzoni.it/photos",
+                        "alt": {
+                            "it": "The no. 1 Homes Magazine, rassegna stampa Crossing Manzoni",
+                            "en": "The no. 1 Homes Magazine, Crossing Manzoni in the press"
+                        }
+                    },
+                    "headline": "",
+                    "image": {
+                        "filename": "press/livingetc_cover.jpg",
+                        "class": "",
+                        "description": "The no. 1 Homes Magazine",
+                        "imageBaseUrl": "https://www.crossingmanzoni.it/photos",
+                        "alt": {
+                            "it": "The no. 1 Homes Magazine",
+                            "en": "The no. 1 Homes Magazine"
+                        }
+                    },
+                    "cta_label_en": "Read...",
+                    "cta_label_it": "Leggi..."
+                },
+                {
+                    "id": "pr-29",
+                    "layout": "press-teaser",
+                    "order": "29000",
+                    "title": "10 new elegant italians",
+                    "cover": {
+                        "filename": "press/traveller_thumbnail_0.png",
+                        "class": "",
+                        "description": "10 new elegant italians",
+                        "imageBaseUrl": "https://www.crossingmanzoni.it/photos",
+                        "alt": {
+                            "it": "Condé Nast Traveller – 10 new elegant italians, rassegna stampa Crossing Manzoni",
+                            "en": "Condé Nast Traveller – 10 new elegant italians, Crossing Manzoni in the press"
+                        }
+                    },
+                    "headline": "Condé Nast Traveller",
+                    "image": {
+                        "filename": "press/condenast_20103_cover.jpg",
+                        "class": "",
+                        "description": "10 new elegant italians",
+                        "imageBaseUrl": "https://www.crossingmanzoni.it/photos",
+                        "alt": {
+                            "it": "Articolo Condé Nast Traveller: 10 new elegant italians",
+                            "en": "Condé Nast Traveller article: 10 new elegant italians"
+                        }
+                    },
+                    "cta_label_en": "Read...",
+                    "cta_label_it": "Leggi..."
+                },
+                {
+                    "id": "pr-28",
+                    "layout": "press-teaser",
+                    "order": "28000",
+                    "title": "Luxe",
+                    "cover": {
+                        "filename": "press/luxe_thumb.png",
+                        "class": "",
+                        "description": "Luxe",
+                        "imageBaseUrl": "https://www.crossingmanzoni.it/photos",
+                        "alt": {
+                            "it": "Luxe, rassegna stampa Crossing Manzoni",
+                            "en": "Luxe, Crossing Manzoni in the press"
+                        }
+                    },
+                    "headline": "",
+                    "image": {
+                        "filename": "press/luxe_cover.jpg",
+                        "class": "",
+                        "description": "Luxe",
+                        "imageBaseUrl": "https://www.crossingmanzoni.it/photos",
+                        "alt": {
+                            "it": "Luxe",
+                            "en": "Luxe"
+                        }
+                    },
+                    "cta_label_en": "Read...",
+                    "cta_label_it": "Leggi..."
+                },
+                {
+                    "id": "pr-27",
+                    "layout": "press-teaser",
+                    "order": "27000",
+                    "title": "A spasso in centro",
+                    "cover": {
+                        "filename": "press/traveller_thumbnail_1.png",
+                        "class": "",
+                        "description": "A spasso in centro",
+                        "imageBaseUrl": "https://www.crossingmanzoni.it/photos",
+                        "alt": {
+                            "it": "Condé Nast Traveller – A spasso in centro, rassegna stampa Crossing Manzoni",
+                            "en": "Condé Nast Traveller – A spasso in centro, Crossing Manzoni in the press"
+                        }
+                    },
+                    "headline": "Condé Nast Traveller",
+                    "image": {
+                        "filename": "press/condenast2_4_cover.jpg",
+                        "class": "",
+                        "description": "A spasso in centro",
+                        "imageBaseUrl": "https://www.crossingmanzoni.it/photos",
+                        "alt": {
+                            "it": "Articolo Condé Nast Traveller: A spasso in centro",
+                            "en": "Condé Nast Traveller article: A spasso in centro"
+                        }
+                    },
+                    "cta_label_en": "Read...",
+                    "cta_label_it": "Leggi..."
+                },
+                {
+                    "id": "pr-26",
+                    "layout": "press-teaser",
+                    "order": "26000",
+                    "title": "B&B di lusso",
+                    "cover": {
+                        "filename": "press/louisvuitton_guide_thumb_0.png",
+                        "class": "",
+                        "description": "B&B di lusso",
+                        "imageBaseUrl": "https://www.crossingmanzoni.it/photos",
+                        "alt": {
+                            "it": "Louis Vuitton City Guide – B&B di lusso, rassegna stampa Crossing Manzoni",
+                            "en": "Louis Vuitton City Guide – B&B di lusso, Crossing Manzoni in the press"
+                        }
+                    },
+                    "headline": "Louis Vuitton City Guide",
+                    "image": {
+                        "filename": "press/vuitton_2_cover.jpg",
+                        "class": "",
+                        "description": "B&B di lusso",
+                        "imageBaseUrl": "https://www.crossingmanzoni.it/photos",
+                        "alt": {
+                            "it": "Articolo Louis Vuitton City Guide: B&B di lusso",
+                            "en": "Louis Vuitton City Guide article: B&B di lusso"
+                        }
+                    },
+                    "cta_label_en": "Read...",
+                    "cta_label_it": "Leggi..."
+                },
+                {
+                    "id": "pr-25",
+                    "layout": "press-teaser",
+                    "order": "25000",
+                    "title": "Rome en 3 jours",
+                    "cover": {
+                        "filename": "press/saveurs_thumb.png",
+                        "class": "",
+                        "description": "Rome en 3 jours",
+                        "imageBaseUrl": "https://www.crossingmanzoni.it/photos",
+                        "alt": {
+                            "it": "Rome en 3 jours, rassegna stampa Crossing Manzoni",
+                            "en": "Rome en 3 jours, Crossing Manzoni in the press"
+                        }
+                    },
+                    "headline": "",
+                    "image": {
+                        "filename": "press/saveurs_cover.jpg",
+                        "class": "",
+                        "description": "Rome en 3 jours",
+                        "imageBaseUrl": "https://www.crossingmanzoni.it/photos",
+                        "alt": {
+                            "it": "Rome en 3 jours",
+                            "en": "Rome en 3 jours"
+                        }
+                    },
+                    "cta_label_en": "Read...",
+                    "cta_label_it": "Leggi..."
+                },
+                {
+                    "id": "pr-24",
+                    "layout": "press-teaser",
+                    "order": "24000",
+                    "title": "New comers",
+                    "cover": {
+                        "filename": "press/food%20and%20travel_thumb.png",
+                        "class": "",
+                        "description": "New comers",
+                        "imageBaseUrl": "https://www.crossingmanzoni.it/photos",
+                        "alt": {
+                            "it": "New comers, rassegna stampa Crossing Manzoni",
+                            "en": "New comers, Crossing Manzoni in the press"
+                        }
+                    },
+                    "headline": "",
+                    "image": {
+                        "filename": "press/food_travel_cover.jpg",
+                        "class": "",
+                        "description": "New comers",
+                        "imageBaseUrl": "https://www.crossingmanzoni.it/photos",
+                        "alt": {
+                            "it": "New comers",
+                            "en": "New comers"
+                        }
+                    },
+                    "cta_label_en": "Read...",
+                    "cta_label_it": "Leggi..."
+                },
+                {
+                    "id": "pr-23",
+                    "layout": "press-teaser",
+                    "order": "23000",
+                    "title": "Tutta Europa in B&B",
+                    "cover": {
+                        "filename": "press/traveller_thumbnail_2.png",
+                        "class": "",
+                        "description": "Tutta Europa in B&B",
+                        "imageBaseUrl": "https://www.crossingmanzoni.it/photos",
+                        "alt": {
+                            "it": "Condé Nast Traveller – Tutta Europa in B&B, rassegna stampa Crossing Manzoni",
+                            "en": "Condé Nast Traveller – Tutta Europa in B&B, Crossing Manzoni in the press"
+                        }
+                    },
+                    "headline": "Condé Nast Traveller",
+                    "image": {
+                        "filename": "press/traveller2_cover.jpg",
+                        "class": "",
+                        "description": "Tutta Europa in B&B",
+                        "imageBaseUrl": "https://www.crossingmanzoni.it/photos",
+                        "alt": {
+                            "it": "Articolo Condé Nast Traveller: Tutta Europa in B&B",
+                            "en": "Condé Nast Traveller article: Tutta Europa in B&B"
+                        }
+                    },
+                    "cta_label_en": "Read...",
+                    "cta_label_it": "Leggi..."
+                },
+                {
+                    "id": "pr-22",
+                    "layout": "press-teaser",
+                    "order": "22000",
+                    "title": "Sogni d'oro",
+                    "cover": {
+                        "filename": "press/departures_thumb_1.png",
+                        "class": "",
+                        "description": "Sogni d'oro",
+                        "imageBaseUrl": "https://www.crossingmanzoni.it/photos",
+                        "alt": {
+                            "it": "Departures – Sogni d'oro, rassegna stampa Crossing Manzoni",
+                            "en": "Departures – Sogni d'oro, Crossing Manzoni in the press"
+                        }
+                    },
+                    "headline": "Departures",
+                    "image": {
+                        "filename": "press/departures23.jpg",
+                        "class": "",
+                        "description": "Sogni d'oro",
+                        "imageBaseUrl": "https://www.crossingmanzoni.it/photos",
+                        "alt": {
+                            "it": "Articolo Departures: Sogni d'oro",
+                            "en": "Departures article: Sogni d'oro"
+                        }
+                    },
+                    "cta_label_en": "Read...",
+                    "cta_label_it": "Leggi..."
+                },
+                {
+                    "id": "pr-21",
+                    "layout": "press-teaser",
+                    "order": "21000",
+                    "title": "Two Minutes Guides",
+                    "cover": {
+                        "filename": "press/ryanair_thumb.png",
+                        "class": "",
+                        "description": "Two Minutes Guides",
+                        "imageBaseUrl": "https://www.crossingmanzoni.it/photos",
+                        "alt": {
+                            "it": "Two Minutes Guides, rassegna stampa Crossing Manzoni",
+                            "en": "Two Minutes Guides, Crossing Manzoni in the press"
+                        }
+                    },
+                    "headline": "",
+                    "image": {
+                        "filename": "press/ryanair_cover.jpg",
+                        "class": "",
+                        "description": "Two Minutes Guides",
+                        "imageBaseUrl": "https://www.crossingmanzoni.it/photos",
+                        "alt": {
+                            "it": "Two Minutes Guides",
+                            "en": "Two Minutes Guides"
+                        }
+                    },
+                    "cta_label_en": "Read...",
+                    "cta_label_it": "Leggi..."
+                },
+                {
+                    "id": "pr-20",
+                    "layout": "press-teaser",
+                    "order": "20000",
+                    "title": "The cheap chic generation",
+                    "cover": {
+                        "filename": "press/traveller_thumbnail_3.png",
+                        "class": "",
+                        "description": "The cheap chic generation",
+                        "imageBaseUrl": "https://www.crossingmanzoni.it/photos",
+                        "alt": {
+                            "it": "Condé Nast Traveller – The cheap chic generation, rassegna stampa Crossing Manzoni",
+                            "en": "Condé Nast Traveller – The cheap chic generation, Crossing Manzoni in the press"
+                        }
+                    },
+                    "headline": "Condé Nast Traveller",
+                    "image": {
+                        "filename": "press/condenast6_cover.jpg",
+                        "class": "",
+                        "description": "The cheap chic generation",
+                        "imageBaseUrl": "https://www.crossingmanzoni.it/photos",
+                        "alt": {
+                            "it": "Articolo Condé Nast Traveller: The cheap chic generation",
+                            "en": "Condé Nast Traveller article: The cheap chic generation"
+                        }
+                    },
+                    "cta_label_en": "Read...",
+                    "cta_label_it": "Leggi..."
+                },
+                {
+                    "id": "pr-19",
+                    "layout": "press-teaser",
+                    "order": "19000",
+                    "title": "Crossing Condotti, Rome",
+                    "cover": {
+                        "filename": "press/telegraph_thumb_0.png",
+                        "class": "",
+                        "description": "Crossing Condotti, Rome",
+                        "imageBaseUrl": "https://www.crossingmanzoni.it/photos",
+                        "alt": {
+                            "it": "The Telegraph – Crossing Condotti, Rome, rassegna stampa Crossing Manzoni",
+                            "en": "The Telegraph – Crossing Condotti, Rome, Crossing Manzoni in the press"
+                        }
+                    },
+                    "headline": "The Telegraph",
+                    "image": {
+                        "filename": "press/sundaytelegraph2_cover.jpg",
+                        "class": "",
+                        "description": "Crossing Condotti, Rome",
+                        "imageBaseUrl": "https://www.crossingmanzoni.it/photos",
+                        "alt": {
+                            "it": "Articolo The Telegraph: Crossing Condotti, Rome",
+                            "en": "The Telegraph article: Crossing Condotti, Rome"
+                        }
+                    },
+                    "cta_label_en": "Read...",
+                    "cta_label_it": "Leggi..."
+                },
+                {
+                    "id": "pr-18",
+                    "layout": "press-teaser",
+                    "order": "18000",
+                    "title": "Italy's Top 3 boutique hotel",
+                    "cover": {
+                        "filename": "press/fashion%26beauty%20thumb.png",
+                        "class": "",
+                        "description": "Italy's Top 3 boutique hotel",
+                        "imageBaseUrl": "https://www.crossingmanzoni.it/photos",
+                        "alt": {
+                            "it": "Italy's Top 3 boutique hotel, rassegna stampa Crossing Manzoni",
+                            "en": "Italy's Top 3 boutique hotel, Crossing Manzoni in the press"
+                        }
+                    },
+                    "headline": "",
+                    "image": {
+                        "filename": "press/fashion&beauty.jpg",
+                        "class": "",
+                        "description": "Italy's Top 3 boutique hotel",
+                        "imageBaseUrl": "https://www.crossingmanzoni.it/photos",
+                        "alt": {
+                            "it": "Italy's Top 3 boutique hotel",
+                            "en": "Italy's Top 3 boutique hotel"
+                        }
+                    },
+                    "cta_label_en": "Read...",
+                    "cta_label_it": "Leggi..."
+                },
+                {
+                    "id": "pr-17",
+                    "layout": "press-teaser",
+                    "order": "17000",
+                    "title": "Crossing Condotti, Rome. An interview with Carlotta Puglisi",
+                    "cover": {
+                        "filename": "press/an%20affair%20with%20italy%20thumb.png",
+                        "class": "",
+                        "description": "Crossing Condotti, Rome. An interview with Carlotta Puglisi",
+                        "imageBaseUrl": "https://www.crossingmanzoni.it/photos",
+                        "alt": {
+                            "it": "Crossing Condotti, Rome. An interview with Carlotta Puglisi, rassegna stampa Crossing Manzoni",
+                            "en": "Crossing Condotti, Rome. An interview with Carlotta Puglisi, Crossing Manzoni in the press"
+                        }
+                    },
+                    "headline": "",
+                    "image": {
+                        "filename": "press/affair.jpg",
+                        "class": "",
+                        "description": "Crossing Condotti, Rome. An interview with Carlotta Puglisi",
+                        "imageBaseUrl": "https://www.crossingmanzoni.it/photos",
+                        "alt": {
+                            "it": "Crossing Condotti, Rome. An interview with Carlotta Puglisi",
+                            "en": "Crossing Condotti, Rome. An interview with Carlotta Puglisi"
+                        }
+                    },
+                    "cta_label_en": "Read...",
+                    "cta_label_it": "Leggi..."
+                },
+                {
+                    "id": "pr-16",
+                    "layout": "press-teaser",
+                    "order": "16000",
+                    "title": "Ultimate city guides",
+                    "cover": {
+                        "filename": "press/the%20sunday%20times%20traverl%20thumb.png",
+                        "class": "",
+                        "description": "Ultimate city guides",
+                        "imageBaseUrl": "https://www.crossingmanzoni.it/photos",
+                        "alt": {
+                            "it": "Ultimate city guides, rassegna stampa Crossing Manzoni",
+                            "en": "Ultimate city guides, Crossing Manzoni in the press"
+                        }
+                    },
+                    "headline": "",
+                    "image": {
+                        "filename": "press/sundaytimes.jpg",
+                        "class": "",
+                        "description": "Ultimate city guides",
+                        "imageBaseUrl": "https://www.crossingmanzoni.it/photos",
+                        "alt": {
+                            "it": "Ultimate city guides",
+                            "en": "Ultimate city guides"
+                        }
+                    },
+                    "cta_label_en": "Read...",
+                    "cta_label_it": "Leggi..."
+                },
+                {
+                    "id": "pr-15",
+                    "layout": "press-teaser",
+                    "order": "15000",
+                    "title": "Das Gourmet und Lifestyle Magazin",
+                    "cover": {
+                        "filename": "press/eat%26travel%20thumb.png",
+                        "class": "",
+                        "description": "Das Gourmet und Lifestyle Magazin",
+                        "imageBaseUrl": "https://www.crossingmanzoni.it/photos",
+                        "alt": {
+                            "it": "Das Gourmet und Lifestyle Magazin, rassegna stampa Crossing Manzoni",
+                            "en": "Das Gourmet und Lifestyle Magazin, Crossing Manzoni in the press"
+                        }
+                    },
+                    "headline": "",
+                    "image": {
+                        "filename": "press/eat&travel.jpg",
+                        "class": "",
+                        "description": "Das Gourmet und Lifestyle Magazin",
+                        "imageBaseUrl": "https://www.crossingmanzoni.it/photos",
+                        "alt": {
+                            "it": "Das Gourmet und Lifestyle Magazin",
+                            "en": "Das Gourmet und Lifestyle Magazin"
+                        }
+                    },
+                    "cta_label_en": "Read...",
+                    "cta_label_it": "Leggi..."
+                },
+                {
+                    "id": "pr-14",
+                    "layout": "press-teaser",
+                    "order": "14000",
+                    "title": "Guide hotels",
+                    "cover": {
+                        "filename": "press/elle_thumb%20senza%20uk%20copia.png",
+                        "class": "",
+                        "description": "Guide hotels",
+                        "imageBaseUrl": "https://www.crossingmanzoni.it/photos",
+                        "alt": {
+                            "it": "Elle – Guide hotels, rassegna stampa Crossing Manzoni",
+                            "en": "Elle – Guide hotels, Crossing Manzoni in the press"
+                        }
+                    },
+                    "headline": "Elle",
+                    "image": {
+                        "filename": "press/elle.jpg",
+                        "class": "",
+                        "description": "Guide hotels",
+                        "imageBaseUrl": "https://www.crossingmanzoni.it/photos",
+                        "alt": {
+                            "it": "Articolo Elle: Guide hotels",
+                            "en": "Elle article: Guide hotels"
+                        }
+                    },
+                    "cta_label_en": "Read...",
+                    "cta_label_it": "Leggi..."
+                },
+                {
+                    "id": "pr-13",
+                    "layout": "press-teaser",
+                    "order": "13000",
+                    "title": "For the Moment. Value Propositions",
+                    "cover": {
+                        "filename": "press/01_press%20review%20loghi%20new.png",
+                        "class": "",
+                        "description": "For the Moment. Value Propositions",
+                        "imageBaseUrl": "https://www.crossingmanzoni.it/photos",
+                        "alt": {
+                            "it": "The New York Times – For the Moment. Value Propositions, rassegna stampa Crossing Manzoni",
+                            "en": "The New York Times – For the Moment. Value Propositions, Crossing Manzoni in the press"
+                        }
+                    },
+                    "headline": "The New York Times",
+                    "image": {
+                        "filename": "press/times.jpg",
+                        "class": "",
+                        "description": "For the Moment. Value Propositions",
+                        "imageBaseUrl": "https://www.crossingmanzoni.it/photos",
+                        "alt": {
+                            "it": "Articolo The New York Times: For the Moment. Value Propositions",
+                            "en": "The New York Times article: For the Moment. Value Propositions"
+                        }
+                    },
+                    "cta_label_en": "Read...",
+                    "cta_label_it": "Leggi..."
+                },
+                {
+                    "id": "pr-12",
+                    "layout": "press-teaser",
+                    "order": "12000",
+                    "title": "A new generation of hotels and resturants",
+                    "cover": {
+                        "filename": "press/sherman%27s%20travel%20thumb.png",
+                        "class": "",
+                        "description": "A new generation of hotels and resturants",
+                        "imageBaseUrl": "https://www.crossingmanzoni.it/photos",
+                        "alt": {
+                            "it": "A new generation of hotels and resturants, rassegna stampa Crossing Manzoni",
+                            "en": "A new generation of hotels and resturants, Crossing Manzoni in the press"
+                        }
+                    },
+                    "headline": "",
+                    "image": {
+                        "filename": "press/sherman_travel.jpg",
+                        "class": "",
+                        "description": "A new generation of hotels and resturants",
+                        "imageBaseUrl": "https://www.crossingmanzoni.it/photos",
+                        "alt": {
+                            "it": "A new generation of hotels and resturants",
+                            "en": "A new generation of hotels and resturants"
+                        }
+                    },
+                    "cta_label_en": "Read...",
+                    "cta_label_it": "Leggi..."
+                },
+                {
+                    "id": "pr-11",
+                    "layout": "press-teaser",
+                    "order": "11000",
+                    "title": "Elegancia Imperial",
+                    "cover": {
+                        "filename": "press/volta%20ao%20mundo.png",
+                        "class": "",
+                        "description": "Elegancia Imperial",
+                        "imageBaseUrl": "https://www.crossingmanzoni.it/photos",
+                        "alt": {
+                            "it": "Elegancia Imperial, rassegna stampa Crossing Manzoni",
+                            "en": "Elegancia Imperial, Crossing Manzoni in the press"
+                        }
+                    },
+                    "headline": "",
+                    "image": {
+                        "filename": "press/capavm.jpg",
+                        "class": "",
+                        "description": "Elegancia Imperial",
+                        "imageBaseUrl": "https://www.crossingmanzoni.it/photos",
+                        "alt": {
+                            "it": "Elegancia Imperial",
+                            "en": "Elegancia Imperial"
+                        }
+                    },
+                    "cta_label_en": "Read...",
+                    "cta_label_it": "Leggi..."
+                },
+                {
+                    "id": "pr-10",
+                    "layout": "press-teaser",
+                    "order": "10000",
+                    "title": "Boutique Hotels",
+                    "cover": {
+                        "filename": "press/reuters%20thmb.png",
+                        "class": "",
+                        "description": "Boutique Hotels",
+                        "imageBaseUrl": "https://www.crossingmanzoni.it/photos",
+                        "alt": {
+                            "it": "Boutique Hotels, rassegna stampa Crossing Manzoni",
+                            "en": "Boutique Hotels, Crossing Manzoni in the press"
+                        }
+                    },
+                    "headline": "",
+                    "image": {
+                        "filename": "press/reuters.jpg",
+                        "class": "",
+                        "description": "Boutique Hotels",
+                        "imageBaseUrl": "https://www.crossingmanzoni.it/photos",
+                        "alt": {
+                            "it": "Boutique Hotels",
+                            "en": "Boutique Hotels"
+                        }
+                    },
+                    "cta_label_en": "Read...",
+                    "cta_label_it": "Leggi..."
+                },
+                {
+                    "id": "pr-9",
+                    "layout": "press-teaser",
+                    "order": "9000",
+                    "title": "Crossing Condotti, Rome",
+                    "cover": {
+                        "filename": "press/baazar%20thumb.png",
+                        "class": "",
+                        "description": "Crossing Condotti, Rome",
+                        "imageBaseUrl": "https://www.crossingmanzoni.it/photos",
+                        "alt": {
+                            "it": "Crossing Condotti, Rome, rassegna stampa Crossing Manzoni",
+                            "en": "Crossing Condotti, Rome, Crossing Manzoni in the press"
+                        }
+                    },
+                    "headline": "",
+                    "image": {
+                        "filename": "press/harperbazaar.jpg",
+                        "class": "",
+                        "description": "Crossing Condotti, Rome",
+                        "imageBaseUrl": "https://www.crossingmanzoni.it/photos",
+                        "alt": {
+                            "it": "Crossing Condotti, Rome",
+                            "en": "Crossing Condotti, Rome"
+                        }
+                    },
+                    "cta_label_en": "Read...",
+                    "cta_label_it": "Leggi..."
+                },
+                {
+                    "id": "pr-8",
+                    "layout": "press-teaser",
+                    "order": "8000",
+                    "title": "Crossing Condotti, classicità e tecnologia nel cuore della capitale",
+                    "cover": {
+                        "filename": "press/insideart_thumb.png",
+                        "class": "",
+                        "description": "Crossing Condotti, classicità e tecnologia nel cuore della capitale",
+                        "imageBaseUrl": "https://www.crossingmanzoni.it/photos",
+                        "alt": {
+                            "it": "Crossing Condotti, classicità e tecnologia nel cuore della capitale, rassegna stampa Crossing Manzoni",
+                            "en": "Crossing Condotti, classicità e tecnologia nel cuore della capitale, Crossing Manzoni in the press"
+                        }
+                    },
+                    "headline": "",
+                    "image": {
+                        "filename": "press/insideart2.jpg",
+                        "class": "",
+                        "description": "Crossing Condotti, classicità e tecnologia nel cuore della capitale",
+                        "imageBaseUrl": "https://www.crossingmanzoni.it/photos",
+                        "alt": {
+                            "it": "Crossing Condotti, classicità e tecnologia nel cuore della capitale",
+                            "en": "Crossing Condotti, classicità e tecnologia nel cuore della capitale"
+                        }
+                    },
+                    "cta_label_en": "Read...",
+                    "cta_label_it": "Leggi..."
+                },
+                {
+                    "id": "pr-7",
+                    "layout": "press-teaser",
+                    "order": "7000",
+                    "title": "Home from Home",
+                    "cover": {
+                        "filename": "press/the%20sunday%20telegraph_thumb.png",
+                        "class": "",
+                        "description": "Home from Home",
+                        "imageBaseUrl": "https://www.crossingmanzoni.it/photos",
+                        "alt": {
+                            "it": "Home from Home, rassegna stampa Crossing Manzoni",
+                            "en": "Home from Home, Crossing Manzoni in the press"
+                        }
+                    },
+                    "headline": "",
+                    "image": {
+                        "filename": "press/sundaytelegraph_img.jpg",
+                        "class": "",
+                        "description": "Home from Home",
+                        "imageBaseUrl": "https://www.crossingmanzoni.it/photos",
+                        "alt": {
+                            "it": "Home from Home",
+                            "en": "Home from Home"
+                        }
+                    },
+                    "cta_label_en": "Read...",
+                    "cta_label_it": "Leggi..."
+                },
+                {
+                    "id": "pr-6",
+                    "layout": "press-teaser",
+                    "order": "6000",
+                    "title": "A Roma siete di Casa",
+                    "cover": {
+                        "filename": "press/viaggi%20e%20sapori_thumb.png",
+                        "class": "",
+                        "description": "A Roma siete di Casa",
+                        "imageBaseUrl": "https://www.crossingmanzoni.it/photos",
+                        "alt": {
+                            "it": "A Roma siete di Casa, rassegna stampa Crossing Manzoni",
+                            "en": "A Roma siete di Casa, Crossing Manzoni in the press"
+                        }
+                    },
+                    "headline": "",
+                    "image": {
+                        "filename": "press/viaggi_e_sapori_img.jpg",
+                        "class": "",
+                        "description": "A Roma siete di Casa",
+                        "imageBaseUrl": "https://www.crossingmanzoni.it/photos",
+                        "alt": {
+                            "it": "A Roma siete di Casa",
+                            "en": "A Roma siete di Casa"
+                        }
+                    },
+                    "cta_label_en": "Read...",
+                    "cta_label_it": "Leggi..."
+                },
+                {
+                    "id": "pr-5",
+                    "layout": "press-teaser",
+                    "order": "5000",
+                    "title": "Where to stay",
+                    "cover": {
+                        "filename": "press/horizon_thumb.png",
+                        "class": "",
+                        "description": "Where to stay",
+                        "imageBaseUrl": "https://www.crossingmanzoni.it/photos",
+                        "alt": {
+                            "it": "Where to stay, rassegna stampa Crossing Manzoni",
+                            "en": "Where to stay, Crossing Manzoni in the press"
+                        }
+                    },
+                    "headline": "",
+                    "image": {
+                        "filename": "press/horizon_2013_img.jpg",
+                        "class": "",
+                        "description": "Where to stay",
+                        "imageBaseUrl": "https://www.crossingmanzoni.it/photos",
+                        "alt": {
+                            "it": "Where to stay",
+                            "en": "Where to stay"
+                        }
+                    },
+                    "cta_label_en": "Read...",
+                    "cta_label_it": "Leggi..."
+                },
+                {
+                    "id": "pr-4",
+                    "layout": "press-teaser",
+                    "order": "4000",
+                    "title": "Crossing Condotti, Rome",
+                    "cover": {
+                        "filename": "press/Age_traveller_thumb.png",
+                        "class": "",
+                        "description": "Crossing Condotti, Rome",
+                        "imageBaseUrl": "https://www.crossingmanzoni.it/photos",
+                        "alt": {
+                            "it": "Crossing Condotti, Rome, rassegna stampa Crossing Manzoni",
+                            "en": "Crossing Condotti, Rome, Crossing Manzoni in the press"
+                        }
+                    },
+                    "headline": "",
+                    "image": {
+                        "filename": "press/saturdayage_img.jpg",
+                        "class": "",
+                        "description": "Crossing Condotti, Rome",
+                        "imageBaseUrl": "https://www.crossingmanzoni.it/photos",
+                        "alt": {
+                            "it": "Crossing Condotti, Rome",
+                            "en": "Crossing Condotti, Rome"
+                        }
+                    },
+                    "cta_label_en": "Read...",
+                    "cta_label_it": "Leggi..."
+                },
+                {
+                    "id": "pr-3",
+                    "layout": "press-teaser",
+                    "order": "3000",
+                    "title": "Rome",
+                    "cover": {
+                        "filename": "press/the_jerseylife_thumb.png",
+                        "class": "",
+                        "description": "Rome",
+                        "imageBaseUrl": "https://www.crossingmanzoni.it/photos",
+                        "alt": {
+                            "it": "Rome, rassegna stampa Crossing Manzoni",
+                            "en": "Rome, Crossing Manzoni in the press"
+                        }
+                    },
+                    "headline": "",
+                    "image": {
+                        "filename": "press/jerseylife2_img.jpg",
+                        "class": "",
+                        "description": "Rome",
+                        "imageBaseUrl": "https://www.crossingmanzoni.it/photos",
+                        "alt": {
+                            "it": "Rome",
+                            "en": "Rome"
+                        }
+                    },
+                    "cta_label_en": "Read...",
+                    "cta_label_it": "Leggi..."
+                },
+                {
+                    "id": "pr-2",
+                    "layout": "press-teaser",
+                    "order": "2000",
+                    "title": "WG de Luxe",
+                    "cover": {
+                        "filename": "press/traveller%27s%20world_thumb.png",
+                        "class": "",
+                        "description": "WG de Luxe",
+                        "imageBaseUrl": "https://www.crossingmanzoni.it/photos",
+                        "alt": {
+                            "it": "WG de Luxe, rassegna stampa Crossing Manzoni",
+                            "en": "WG de Luxe, Crossing Manzoni in the press"
+                        }
+                    },
+                    "headline": "",
+                    "image": {
+                        "filename": "press/travellersworld_img.jpg",
+                        "class": "",
+                        "description": "WG de Luxe",
+                        "imageBaseUrl": "https://www.crossingmanzoni.it/photos",
+                        "alt": {
+                            "it": "WG de Luxe",
+                            "en": "WG de Luxe"
+                        }
+                    },
+                    "cta_label_en": "Read...",
+                    "cta_label_it": "Leggi..."
+                },
+                {
+                    "id": "pr-1",
+                    "layout": "press-teaser",
+                    "order": "1000",
+                    "title": "Dolce far niente in Der Villa Crossing The Rock",
+                    "cover": {
+                        "filename": "press/zurich_thumb.png",
+                        "class": "",
+                        "description": "Dolce far niente in Der Villa Crossing The Rock",
+                        "imageBaseUrl": "https://www.crossingmanzoni.it/photos",
+                        "alt": {
+                            "it": "Dolce far niente in Der Villa Crossing The Rock, rassegna stampa Crossing Manzoni",
+                            "en": "Dolce far niente in Der Villa Crossing The Rock, Crossing Manzoni in the press"
+                        }
+                    },
+                    "headline": "",
+                    "image": {
+                        "filename": "press/zurich_img.jpg",
+                        "class": "",
+                        "description": "Dolce far niente in Der Villa Crossing The Rock",
+                        "imageBaseUrl": "https://www.crossingmanzoni.it/photos",
+                        "alt": {
+                            "it": "Dolce far niente in Der Villa Crossing The Rock",
+                            "en": "Dolce far niente in Der Villa Crossing The Rock"
+                        }
+                    },
+                    "cta_label_en": "Read...",
+                    "cta_label_it": "Leggi..."
+                }
+            ]
+        }
+    ]
+}

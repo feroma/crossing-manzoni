@@ -2,7 +2,8 @@
   <div class="team-item d-flex flex-column flex-sm-row
    align-items-sm-center py-2">
     <img class="team-icon mr-sm-2 mb-2"
-         :src="ImageBaseUrl+'/'+item.icon"/>
+         :src="ImageBaseUrl+'/'+item.icon"
+         :alt="item.icon_alt || ''"/>
     <div class="team-item-info pb-4">
       <div
         v-if="item.title"

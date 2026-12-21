@@ -1,0 +1,121 @@
+{
+    "sections": [
+        {
+            "layout": "contacts",
+            "tag": "section",
+            "class": [
+                "intro-section  bg-gray-6"
+            ],
+            "column": "col-12 col-sm-9 \r\n\tcol-md-8 offset-md-1  \r\n\tcol-lg-6 offset-lg-2 \r\n\tpy-5  px-2 px-md-5 \r\n\tpt-md-min\r\n\td-flex flex-column justify-content-center",
+            "second_column": "colum-bg bg-gray-3\r\n\tcol-md-3 \r\n\tcol-lg-4  \r\n\tpx-2 pt-3 pt-md-5 order-md-2",
+            "image": {
+                "filename": "contacts.jpg",
+                "description": "Contattateci",
+                "class": "img-center"
+            },
+            "items": [
+                {
+                    "layout": "default",
+                    "tag": "div",
+                    "column": "",
+                    "class": [
+                        "pr-lg-5"
+                    ],
+                    "title": {
+                        "tag": "h1",
+                        "class": "h1 text-white mb-3 mb-md-4",
+                        "content": "Contattateci, non siate timidi!"
+                    },
+                    "body": {
+                        "class": "text-gray-1",
+                        "html": "<p>Passate a trovarci, telefonateci, mandateci un messaggio. Vi aiuteremo a pianificare il vostro soggiorno e ci prenderemo cura delle vostre richieste. \r\nQuesta è la parte divertente del nostro lavoro! </p>"
+                    }
+                },
+                {
+                    "layout": "contact-item",
+                    "class": [
+                        "py-1"
+                    ],
+                    "tag": "div",
+                    "title": {
+                        "class": "",
+                        "text_class": "text-white text-uppercase",
+                        "content": "TELEFONATECI"
+                    },
+                    "body": {
+                        "class": "text-gray-2",
+                        "content": "Clicca qui per telefonarci:"
+                    },
+                    "value": {
+                        "class": "text-white h4 font-weight-bold",
+                        "content": "<a href=\"tel:+390286891160\">+39 02 86891160</a>"
+                    },
+                    "icon": "phone"
+                },
+                {
+                    "layout": "contact-item",
+                    "class": [
+                        "py-1"
+                    ],
+                    "tag": "div",
+                    "title": {
+                        "class": "",
+                        "text_class": "text-white text-uppercase",
+                        "content": "Contattateci"
+                    },
+                    "body": {
+                        "class": "text-gray-2",
+                        "content": "Clicca qui per contattarci su WhatsApp:"
+                    },
+                    "value": {
+                        "class": "text-white h4 font-weight-bold",
+                        "content": "<a target=\"_blank\" href=\"https://wa.me/390286891160\">+39 02 86891160</a>"
+                    },
+                    "icon": "whatsapp"
+                },
+                {
+                    "layout": "contact-item",
+                    "class": [
+                        "py-1"
+                    ],
+                    "tag": "div",
+                    "title": {
+                        "class": "",
+                        "text_class": "text-white text-uppercase",
+                        "content": "DOVE TROVARCI"
+                    },
+                    "body": {
+                        "class": "text-gray-2",
+                        "content": "Clicca qui per vedere dove siamo:"
+                    },
+                    "value": {
+                        "class": "text-white h4 font-weight-bold",
+                        "content": "<a href=\"https://www.google.com/maps/place/Via+Gerolamo+Morone,+6,+20121+Milano+MI/@45.4683436,9.1924316,17z/data=!3m1!4b1!4m6!3m5!1s0x4786c6b1ea692f47:0x56f70fe97b711acb!8m2!3d45.4683436!4d9.1924316!16s%2Fg%2F11c3q4klvl?entry=ttu\" target=\"_blank\">Via Gerolamo Morone, 6<br>\r\n\t                  20121 - Milano - Italia</a>"
+                    },
+                    "icon": "pin"
+                },
+                {
+                    "layout": "contact-item",
+                    "class": [
+                        "py-1"
+                    ],
+                    "tag": "div",
+                    "title": {
+                        "class": "",
+                        "text_class": "text-white text-uppercase",
+                        "content": "SCRIVETECI"
+                    },
+                    "body": {
+                        "class": "text-gray-2",
+                        "content": "Clicca qui per inviarci una email:"
+                    },
+                    "value": {
+                        "class": "text-white h4 font-weight-bold",
+                        "content": "<a href=\"mailto:info@crossingmanzoni.com\">info@crossingmanzoni.com</a>"
+                    },
+                    "icon": "email"
+                }
+            ]
+        }
+    ]
+}
